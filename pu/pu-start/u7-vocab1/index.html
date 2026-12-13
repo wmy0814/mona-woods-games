@@ -1091,8 +1091,16 @@ function handleSentenceResult(item, isCorrect) {
   }
 }
 
+// ====== 第 4/5/6 关：独立游戏页 ======
+// 这三关是满幅真游戏（SVG 精灵 + 音效 + 粒子），各自独立成页，这里只做入口跳转。
+var GAME_PAGES = { 4: 'u7-sample', 5: 'u7-park', 6: 'u7-theater' };
+function goGame(level) {
+  location.href = '../' + GAME_PAGES[level] + '/index.html';
+}
+
 // ====== 开始游戏 ======
 function startGame(level) {
+  if (GAME_PAGES[level]) { goGame(level); return; }
   currentLevel = level;
   wrongItems = [];
   answered = false;
