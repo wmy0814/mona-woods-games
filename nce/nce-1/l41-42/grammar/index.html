@@ -145,6 +145,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
 
 .opt-row{display:grid; gap:.75rem;}
 .opt-row.three{grid-template-columns:repeat(3,minmax(0,1fr));}
+.opt-row.two{grid-template-columns:repeat(2,minmax(0,1fr));}
 .opt-row.four{grid-template-columns:repeat(4,minmax(0,1fr));}
 .opt-row.four .opt{font-size:1.32rem;}
 .opt-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem;}
@@ -217,6 +218,9 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
 .l9-retry .fb-exp{background:rgba(255,255,255,.7);}
 .l9-retry .btn-primary{display:block; margin-left:auto;}
 .l9-step2{margin-top:1rem; animation:popIn .22s ease-out;}
+.tok.pick{border-color:var(--teal-dk); background:var(--teal-soft); box-shadow:0 0 0 3px rgba(45,212,191,.28); opacity:1;}
+.tok.ok{border-color:#38A169; background:var(--green-soft); color:var(--green-ink); opacity:1;}
+.tok.bad{border-color:#E53E3E; background:var(--red-soft); color:#9B2C2C; opacity:1;}
 
 .feedback{margin-top:1.05rem; border-radius:14px; padding:1.05rem 1.2rem 1.15rem; border:2px solid; animation:popIn .2s ease-out;}
 .feedback.ok{background:var(--green-soft); border-color:var(--teal);}
@@ -462,6 +466,17 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
       prep.parts = raw.parts.map(function(p){
         return typeof p === "string" ? p : {opts: p.opts.slice(), ans: p.ans};
       });
+      /* 整句所有部分都能点：固定部分拆成单个词块；槽位的改法选项每轮洗牌后弹出 */
+      prep.disp = raw.parts.map(function(p){ return typeof p === "string" ? null : shuffle(p.opts.slice(), rng); });
+      prep.split = raw.parts.map(function(p){
+        if (typeof p !== "string") return null;
+        const words = [];
+        p.split(/\s+/).forEach(function(w){
+          if (!w) return;
+          if (/^[.,?!;:'"]+$/.test(w) && words.length) words[words.length - 1] += w; else words.push(w);
+        });
+        return words;
+      });
     } else if (lv === 9){
       prep.fixes = shuffle(raw.fixes, rng);
     }
@@ -556,7 +571,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
   const ui = {
     view: "home", levelId: null, isReview: false, round: [], idx: 0, results: [],
     answered: false, last: null, picked: null, newStars: null,
-    l7Sel: [], l8Idx: [], l9Stage: 1, l9Fix: null, l9WrongChip: null, l9Misses: 0, _scroll: false
+    l7Sel: [], l8Idx: [], l8Pick: null, l8Retry: null, l8Misses: 0, l9Stage: 1, l9Fix: null, l9WrongChip: null, l9Misses: 0, _scroll: false
   };
 
   function save(){ storageSet(STORAGE_KEY, JSON.stringify(state)); }
@@ -587,6 +602,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
   function resetQuestionState(){
     ui.answered = false; ui.last = null; ui.picked = null;
     ui.l7Sel = []; ui.l8Idx = [];
+    ui.l8Pick = null; ui.l8Retry = null; ui.l8Misses = 0;
     ui.l9Stage = 1; ui.l9Fix = null; ui.l9WrongChip = null; ui.l9Misses = 0;
     const prep = ui.round[ui.idx];
     if (prep && prep.level === 8){
@@ -626,7 +642,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     const ct = correctText || answerText(prep.level, raw);
     ui.answered = true;
     ui.last = {correct: correct, userText: userText, correctText: ct, exp: raw.exp, head: head || null};
-    ui.results.push({prep: prep, level: prep.level, correct: correct, userText: userText, correctText: ct, exp: raw.exp, misses: prep.level === 9 ? ui.l9Misses : 0});
+    ui.results.push({prep: prep, level: prep.level, correct: correct, userText: userText, correctText: ct, exp: raw.exp, misses: (prep.level === 8 || prep.level === 9) ? ui.l8Misses + ui.l9Misses : 0});
   }
   function pickOption(val){
     if (ui.answered) return;
@@ -656,23 +672,62 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     finishQuestion(ev.correct, ev.userText, ev.correctText);
     ui._scroll = true; render();
   }
-  function l8Cycle(si){
-    if (ui.answered) return;
-    const prep = ui.round[ui.idx];
-    if (prep.level !== 8) return;
+  function l8SlotIndex(prep, pi){
+    let si = -1;
+    for (let i = 0; i <= pi; i++){ if (typeof prep.parts[i] !== "string") si++; }
+    return si;
+  }
+  function l8Vals(prep){
     const slots = prep.parts.filter(function(p){ return typeof p !== "string"; });
-    if (!slots[si]) return;
-    ui.l8Idx[si] = (ui.l8Idx[si] + 1) % slots[si].opts.length;
-    render();
+    return slots.map(function(s, i){ return s.opts[ui.l8Idx[i] || 0]; });
+  }
+  /* 点句子里的任意词块：要改的 → 弹出改法选项；不用改的 → 不判题，提示「再想想」后回到原题 */
+  function l8Click(pi, word){
+    if (ui.answered || ui.l8Retry || ui.l8Pick !== null) return;
+    const prep = ui.round[ui.idx];
+    if (!prep || prep.level !== 8) return;
+    if (typeof prep.parts[pi] === "string"){
+      const wrong = word != null ? String(word) : prep.split[pi].join(" ");
+      ui.l8Misses++;
+      ui.l8Retry = {kind: "nochange", text: wrong};
+      ui._scroll = true; render();
+      return;
+    }
+    ui.l8Pick = pi;
+    ui._scroll = true; render();
+  }
+  function l8Back(){
+    if (ui.answered || !ui.l8Retry) return;
+    ui.l8Retry = null;
+    render(); scrollTop();
+  }
+  function l8Choose(val){
+    if (ui.answered || ui.l8Retry || ui.l8Pick === null) return;
+    const prep = ui.round[ui.idx];
+    if (!prep || prep.level !== 8) return;
+    const pi = ui.l8Pick, raw = prep.raw, part = raw.parts[pi];
+    const oi = part.opts.indexOf(val);
+    if (oi === -1) return;
+    ui.l8Pick = null;
+    if (oi === 0){ render(); scrollTop(); return; }            /* 选回原词 = 这里保持不变 */
+    if (val === part.ans){ ui.l8Idx[l8SlotIndex(prep, pi)] = oi; render(); scrollTop(); return; }
+    const vals = l8Vals(prep);                                  /* 改法选错才判错（与第 9 关第二步同口径） */
+    vals[l8SlotIndex(prep, pi)] = val;
+    finishQuestion(false, partsToSentence(raw.parts, vals), answerText(8, raw), "❌ 这个改法不对");
+    ui._scroll = true; render();
   }
   function l8Submit(){
-    if (ui.answered) return;
+    if (ui.answered || ui.l8Retry || ui.l8Pick !== null) return;
     const prep = ui.round[ui.idx];
-    if (prep.level !== 8) return;
-    const slots = prep.parts.filter(function(p){ return typeof p !== "string"; });
-    const vals = slots.map(function(s, i){ return s.opts[ui.l8Idx[i] || 0]; });
-    const ev = evaluate(8, prep, vals);
-    finishQuestion(ev.correct, ev.userText, ev.correctText);
+    if (!prep || prep.level !== 8) return;
+    const ev = evaluate(8, prep, l8Vals(prep));
+    if (ev.correct){
+      finishQuestion(true, ev.userText, ev.correctText);
+      ui._scroll = true; render();
+      return;
+    }
+    ui.l8Misses++;
+    ui.l8Retry = {kind: "incomplete", text: ""};
     ui._scroll = true; render();
   }
   function l9Click(idx){
@@ -885,21 +940,54 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
         + ((!ui.answered && remaining.length === 0) ? '<div class="action-row"><button class="btn-primary" data-action="l7-submit">检查这句 ✓</button></div>' : "");
     }
     if (lv === 8){
+      /* 整句所有词块外观一致、都能点，不提示哪些需要改 */
       let si = 0;
-      const partsHTML = raw.parts.map(function(p){
-        if (typeof p === "string") return '<span class="fixed eng">' + esc(p) + '</span>';
-        const cur = ui.l8Idx[si] != null ? ui.l8Idx[si] : 0;
-        const val = p.opts[cur];
-        const cls = ui.answered ? (val === p.ans ? " correct" : " wrong") : "";
-        const btn = '<button class="slot' + cls + ' eng" data-action="l8-cycle" data-slot="' + si + '"' + (ui.answered ? " disabled" : "") + '><span>' + esc(val) + '</span><span class="cyc" aria-hidden="true">↻</span></button>';
+      const locked = ui.answered || !!ui.l8Retry || ui.l8Pick !== null;
+      const partsHTML = raw.parts.map(function(p, pi){
+        if (typeof p === "string"){
+          return prep.split[pi].map(function(w, wi){
+            let cls = "tok eng";
+            if (ui.l8Pick === pi) cls += " pick"; else if (locked) cls += " dim";
+            return '<button class="' + cls + '" data-action="l8-chip" data-part="' + pi + '" data-word="' + wi + '"' + (locked ? " disabled" : "") + '>' + esc(w) + '</button>';
+          }).join("");
+        }
+        const val = p.opts[ui.l8Idx[si] || 0];
+        let cls = "tok eng", dis = locked ? " disabled" : "";
+        if (ui.answered) cls += val === p.ans ? " ok" : " bad";
+        else if (ui.l8Pick === pi) cls += " pick";
+        else if (val === p.ans && p.ans !== p.opts[0]) { cls += " ok"; dis = " disabled"; }
+        else if (locked) cls += " dim";
+        const btn = '<button class="' + cls + '" data-action="l8-chip" data-part="' + pi + '"' + dis + '>' + esc(val) + '</button>';
         si++;
         return btn;
-      }).join(" ");
-      return '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">🪄</span></div>'
+      }).join("");
+      const missNote = ui.l8Misses > 0 ? ' <span class="l9-miss">已选错 ' + ui.l8Misses + ' 次</span>' : "";
+      let h = '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">🪄</span></div>'
         + '<div class="q-orig"><span class="lbl">原句</span><span class="eng">' + esc(raw.orig) + '</span></div>'
-        + '<div class="q-inst"><span class="lbl">任务</span><b>' + esc(raw.inst) + '</b><span class="hint">点带 ↻ 的词块切换，看看哪些地方需要联动变化</span></div>'
-        + '<div class="transform-box eng">' + partsHTML + '</div>'
-        + (!ui.answered ? '<div class="action-row"><button class="btn-primary" data-action="l8-submit">确认变身 ✨</button></div>' : "");
+        + '<div class="q-inst"><span class="lbl">任务</span><b>' + esc(raw.inst) + '</b><span class="hint">每个词块都能点。点你认为要改的词块，再从弹出的选项里选出正确改法</span></div>'
+        + '<div class="q-ask strong">先找出需要改的地方，全部改完后再点「确认变身」' + missNote + '</div>'
+        + '<div class="l9-sentence">' + partsHTML + '</div>';
+      if (ui.l8Retry){
+        h += '<div class="l9-retry" id="feedback">'
+          + (ui.l8Retry.kind === "nochange"
+              ? '<div class="fb-title">🤔 「' + esc(ui.l8Retry.text) + '」这部分不用改，再想想</div><div class="fb-exp">这里本来就对。回到原题，把整句话重新读一遍，想想任务要求改的是哪些地方。</div>'
+              : '<div class="fb-title">🤔 变身还没完成，再想想</div><div class="fb-exp">还有需要改的地方没改到。回到原题，对照「任务」把每个词块再检查一遍（已经改对的地方会保留）。</div>')
+          + '<button class="btn-primary" data-action="l8-back">回到原题 🪄</button>'
+          + '</div>';
+      }
+      if (ui.l8Pick !== null){
+        const pi = ui.l8Pick, part = raw.parts[pi];
+        const optsHTML = prep.disp[pi].map(function(o){
+          return '<button class="opt" data-action="l8-choose" data-value="' + esc(o) + '"><span class="eng">' + esc(o) + '</span></button>';
+        }).join("");
+        h += '<div class="l9-step2">'
+          + '<div class="q-ask strong">选出正确的改法，替换高亮的「' + esc(prep.split[pi] ? prep.split[pi].join(" ") : part.opts[ui.l8Idx[l8SlotIndex(prep, pi)] || 0]) + '」（选回原词 = 这里保持不变）</div>'
+          + '<div class="opt-row ' + (prep.disp[pi].length >= 4 ? "four" : (prep.disp[pi].length === 2 ? "two" : "three")) + '">' + optsHTML + '</div></div>';
+      }
+      if (!ui.answered && !ui.l8Retry && ui.l8Pick === null){
+        h += '<div class="action-row"><button class="btn-primary" data-action="l8-submit">确认变身 ✨</button></div>';
+      }
+      return h;
     }
     if (lv === 9){
       const chipsHTML = raw.tokens.map(function(t, i){
@@ -1002,12 +1090,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
       }
       h += '</div>';
     }
-    if (lv === 9 && totalMisses > 0) h += '<div class="res-chips" style="margin-top:-.5rem"><span class="res-chip review-note">本轮找茬时选错 <b>' + totalMisses + '</b> 次（不影响星级，但说明找错的眼力还要练）</span></div>';
+    if ((lv === 8 || lv === 9) && totalMisses > 0) h += '<div class="res-chips" style="margin-top:-.5rem"><span class="res-chip review-note">本轮' + (lv === 8 ? "变身时" : "找茬时") + '选错 <b>' + totalMisses + '</b> 次（不影响星级，但说明找错的眼力还要练）</span></div>';
     if (errs.length){
       h += '<div class="err-head">📌 本轮错题回看（' + errs.length + ' 题）</div><div class="err-list">';
       errs.forEach(function(r, i){
         h += '<div class="err-item">'
-          + '<div class="err-q"><span class="err-badge">错题 ' + (i + 1) + '</span>' + (r.misses ? '<span class="err-miss">找茬时选错 ' + r.misses + ' 次</span>' : "") + '<span class="eq eng">' + esc(promptText(r.level, r.prep.raw)) + '</span></div>'
+          + '<div class="err-q"><span class="err-badge">错题 ' + (i + 1) + '</span>' + (r.misses ? '<span class="err-miss">' + (r.level === 8 ? "变身时" : "找茬时") + '选错 ' + r.misses + ' 次</span>' : "") + '<span class="eq eng">' + esc(promptText(r.level, r.prep.raw)) + '</span></div>'
           + '<div class="err-line"><span class="err-yours">你的答案：<span class="eng">' + esc(r.userText) + '</span></span>'
           + '<span class="err-right">正确答案：<span class="eng">' + esc(r.correctText) + '</span></span></div>'
           + '<div class="err-exp">💡 ' + esc(r.exp) + '</div>'
@@ -1061,7 +1149,9 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     if (action === "l7-pick"){ l7Pick(Number(target.getAttribute("data-chip"))); return; }
     if (action === "l7-unpick"){ l7Unpick(Number(target.getAttribute("data-pos"))); return; }
     if (action === "l7-submit"){ l7Submit(); return; }
-    if (action === "l8-cycle"){ l8Cycle(Number(target.getAttribute("data-slot"))); return; }
+    if (action === "l8-chip"){ l8Click(Number(target.getAttribute("data-part")), target.textContent); return; }
+    if (action === "l8-choose"){ l8Choose(target.getAttribute("data-value")); return; }
+    if (action === "l8-back"){ l8Back(); return; }
     if (action === "l8-submit"){ l8Submit(); return; }
     if (action === "l9-chip"){ l9Click(Number(target.getAttribute("data-idx"))); return; }
     if (action === "l9-fix"){ l9Fix(target.getAttribute("data-value")); return; }
@@ -1087,7 +1177,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     totalStarsEarned: totalStarsEarned, seenCountAll: seenCountAll,
     startRound: startRound, retryRound: retryRound, reviewWrong: reviewWrong,
     pickOption: pickOption, l7Pick: l7Pick, l7Unpick: l7Unpick, l7Submit: l7Submit,
-    l8Cycle: l8Cycle, l8Submit: l8Submit, l9Click: l9Click, l9Fix: l9Fix, l9Back: l9Back, nextQuestion: nextQuestion,
+    l8Click: l8Click, l8Choose: l8Choose, l8Back: l8Back, l8Submit: l8Submit, l9Click: l9Click, l9Fix: l9Fix, l9Back: l9Back, nextQuestion: nextQuestion,
     viewHome: viewHome, viewLevel: viewLevel, viewResult: viewResult, feedbackHTML: feedbackHTML,
     getState: function(){ return state; },
     setState: function(s){ state = sanitizeState(s); },
