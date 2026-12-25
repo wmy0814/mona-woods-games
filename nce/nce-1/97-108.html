@@ -1,0 +1,1191 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>新概念一册 L97-108 · 阶段复习 · 3D互动课件</title>
+<style>
+:root{
+  --bg:#0F2B46; --bg2:#123A5C; --card:#FFFFFF; --card2:#F7FAFC;
+  --purple:#2DD4BF; --purple2:#1FB8A3; --gold:#C05621; --pink:#ED8936;
+  --green:#0E9F6E; --red:#E53E3E; --cyan:#2B6CB0;
+  --text:#1E293B; --dim:#718096; --line:#E2E8F0;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html,body{height:100%;}
+body{
+  font-family:"Microsoft YaHei","PingFang SC",system-ui,sans-serif;
+  background:radial-gradient(1200px 800px at 70% -10%, #134E4A 0%, var(--bg) 55%);
+  color:var(--text); overflow-x:hidden;
+}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(2px 2px at 12% 22%,rgba(255,255,255,.5) 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 34% 68%,rgba(255,255,255,.35) 50%,transparent 51%),
+  radial-gradient(2px 2px at 58% 12%,rgba(255,255,255,.4) 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 78% 44%,rgba(255,255,255,.3) 50%,transparent 51%),
+  radial-gradient(2px 2px at 88% 82%,rgba(255,255,255,.4) 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 22% 88%,rgba(255,255,255,.3) 50%,transparent 51%),
+  radial-gradient(1.5px 1.5px at 66% 74%,rgba(255,255,255,.25) 50%,transparent 51%);
+}
+.stage{position:relative;z-index:1;}
+
+/* ===== 顶栏 ===== */
+.topbar{position:sticky;top:0;z-index:50;display:flex;align-items:center;gap:8px;flex-wrap:wrap;
+  padding:10px 18px;background:rgba(7,20,34,.85);backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(255,255,255,.15);}
+.logo{font-weight:800;font-size:17px;background:linear-gradient(90deg,#2DD4BF,#4FD1C5);
+  -webkit-background-clip:text;background-clip:text;color:transparent;margin-right:8px;white-space:nowrap;}
+.navbtn{border:1px solid rgba(255,255,255,.22);background:rgba(255,255,255,.08);color:#CBD5E0;
+  padding:6px 13px;border-radius:999px;cursor:pointer;font-size:13px;transition:.2s;white-space:nowrap;}
+.navbtn:hover{color:#fff;background:rgba(255,255,255,.18);transform:translateY(-1px);}
+.navbtn.active{color:#0F2B46;background:linear-gradient(90deg,var(--purple),#1FB8A3);
+  border-color:transparent;box-shadow:0 4px 14px rgba(45,212,191,.4);}
+
+/* ===== 屏幕切换 ===== */
+.screen{display:none;max-width:1180px;margin:0 auto;padding:26px 20px 70px;animation:screenIn .45s ease both;}
+.screen.show{display:block;}
+@keyframes screenIn{from{opacity:0;transform:translateY(18px) scale(.985);}to{opacity:1;transform:none;}}
+
+/* ===== 首页 3D 轮转 ===== */
+.hero{text-align:center;padding-top:14px;}
+.hero .kicker{letter-spacing:.35em;color:#90CDF4;font-size:13px;text-transform:uppercase;}
+.hero h1{font-size:clamp(26px,4.2vw,44px);margin:10px 0 6px;font-weight:900;
+  background:linear-gradient(90deg,#2DD4BF,#4FD1C5 45%,#FBBF24);
+  -webkit-background-clip:text;background-clip:text;color:transparent;}
+.hero .sub{color:#CBD5E0;font-size:15px;line-height:1.7;}
+.scene3d{perspective:1300px;height:400px;margin-top:26px;position:relative;}
+.ring{position:absolute;inset:0;transform-style:preserve-3d;animation:spin 36s linear infinite;}
+.scene3d.paused .ring{animation-play-state:paused;}
+@keyframes spin{from{transform:rotateY(0deg);}to{transform:rotateY(360deg);}}
+.ring .face{
+  position:absolute;top:50%;left:50%;width:210px;height:250px;margin:-125px 0 0 -105px;
+  border-radius:18px;padding:16px;cursor:pointer;
+  background:linear-gradient(160deg,var(--card2),var(--card));
+  border:1px solid var(--line);backface-visibility:visible;
+  box-shadow:0 14px 40px rgba(0,0,0,.45),inset 0 0 30px rgba(45,212,191,.10);
+  transition:transform .3s,box-shadow .3s;
+  display:flex;flex-direction:column;justify-content:center;gap:8px;text-align:center;
+}
+.ring .face:hover{box-shadow:0 14px 50px rgba(45,212,191,.5);border-color:var(--purple);}
+.ring .face .num{font-size:12px;color:var(--gold);letter-spacing:.2em;}
+.ring .face .ttl{font-size:18px;font-weight:800;line-height:1.35;}
+.ring .face .en{font-size:12px;color:var(--dim);line-height:1.5;}
+.ring .face .ico{font-size:32px;}
+.hint{color:#A0AEC0;font-size:13px;margin-top:6px;}
+.hero .btnrow{margin-top:20px;display:flex;gap:14px;justify-content:center;flex-wrap:wrap;}
+.bigbtn{padding:12px 30px;border:none;border-radius:14px;cursor:pointer;font-size:16px;font-weight:700;
+  color:#fff;background:linear-gradient(90deg,var(--purple),#1FB8A3);box-shadow:0 8px 24px rgba(45,212,191,.45);transition:.2s;}
+.bigbtn:hover{transform:translateY(-2px) scale(1.03);}
+.bigbtn.ghost{background:transparent;border:1.5px solid var(--purple);box-shadow:none;color:var(--purple2);}
+
+/* ===== 考点总览（导航枢纽） ===== */
+h2.sec{font-size:26px;font-weight:900;color:#fff;margin:8px 0 18px;display:flex;align-items:center;gap:10px;}
+h2.sec .bar{width:6px;height:26px;border-radius:3px;background:linear-gradient(var(--purple),var(--pink));}
+.ovgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(252px,1fr));gap:16px;margin-top:16px;}
+.ovcard{cursor:pointer;position:relative;}
+.ovcard .go{position:absolute;top:12px;right:14px;color:var(--gold);font-size:13px;opacity:.75;}
+.ovcard .stars{color:var(--gold);letter-spacing:2px;font-size:13px;margin-top:6px;}
+.examtable{width:100%;border-collapse:collapse;background:var(--card);border-radius:14px;overflow:hidden;
+  box-shadow:0 10px 30px rgba(0,0,0,.35);font-size:14px;}
+.examtable th{background:#2DD4BF;padding:10px 12px;text-align:left;color:#0F2B46;}
+.examtable td{padding:9px 12px;border-top:1px solid var(--line);color:var(--dim);}
+.examtable td:first-child{color:var(--text);font-weight:700;}
+.pill{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;margin:2px 3px 2px 0;
+  background:rgba(45,212,191,.14);color:#17877A;border:1px solid rgba(45,212,191,.4);}
+
+/* ===== 模块页通用 ===== */
+.modhead{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:6px;}
+.modhead .tag{font-size:13px;color:#FBBF24;border:1px solid rgba(251,191,36,.5);
+  padding:3px 12px;border-radius:999px;background:rgba(251,191,36,.12);}
+.modhead h2{font-size:28px;font-weight:900;color:#fff;}
+.modhead .en{color:#A0AEC0;font-size:14px;}
+.modsub{color:#A0AEC0;font-size:14px;margin-bottom:22px;line-height:1.7;}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px;}
+.tilt{background:linear-gradient(160deg,var(--card2),var(--card));border:1px solid var(--line);
+  border-radius:16px;padding:18px;transition:transform .25s,box-shadow .25s,border-color .25s;
+  transform-style:preserve-3d;will-change:transform;box-shadow:0 10px 26px rgba(0,0,0,.35);}
+.tilt:hover{border-color:var(--purple);box-shadow:0 16px 42px rgba(45,212,191,.35);}
+.tilt h3{font-size:16px;margin-bottom:8px;color:var(--purple2);}
+.tilt p,.tilt li{font-size:14px;color:var(--dim);line-height:1.85;}
+.tilt b{color:var(--text);}
+.tilt .en{color:#3182CE;font-style:italic;}
+.tilt .zh{color:var(--gold);}
+.rule{background:rgba(45,212,191,.14);border-left:3px solid var(--purple);padding:8px 12px;
+  border-radius:0 10px 10px 0;margin-top:8px;font-size:13.5px;color:var(--text);line-height:1.8;}
+
+/* ===== 例句精讲 ===== */
+.exlist{list-style:none;}
+.exlist li{padding:11px 4px;border-bottom:1px dashed var(--line);font-size:14.5px;line-height:1.9;}
+.exlist li:last-child{border-bottom:none;}
+.exlist .sent{color:#3182CE;font-style:italic;font-size:15px;}
+.exlist .sent b{color:var(--gold);}
+.exlist .zhline{color:var(--gold);font-size:13px;margin-top:2px;}
+.exlist .why{color:var(--dim);font-size:13px;margin-top:2px;}
+
+/* ===== 互动演示区 ===== */
+.demo{margin-top:26px;background:var(--card);border:1px solid var(--line);
+  border-radius:18px;padding:20px;box-shadow:0 10px 26px rgba(0,0,0,.3);}
+.demo h3{color:#1FB8A3;font-size:16px;margin-bottom:12px;}
+.btn{border:none;border-radius:10px;padding:8px 16px;cursor:pointer;font-size:14px;font-weight:700;
+  color:#0F2B46;background:linear-gradient(90deg,var(--purple),#1FB8A3);transition:.2s;margin:4px 6px 4px 0;}
+.btn:hover{transform:translateY(-1px);box-shadow:0 6px 16px rgba(45,212,191,.4);}
+.btn.ghost2{background:transparent;border:1px solid var(--purple);color:var(--purple2);box-shadow:none;}
+.btn.active{background:linear-gradient(90deg,var(--gold),#C05621);color:#221503;}
+
+/* 配对游戏 */
+.pairwrap{display:flex;gap:26px;justify-content:center;flex-wrap:wrap;margin-top:10px;}
+.paircol{display:flex;flex-direction:column;gap:10px;min-width:150px;}
+.pairchip{padding:10px 18px;border-radius:12px;cursor:pointer;text-align:center;font-size:15px;font-weight:700;
+  background:var(--card2);border:1.5px solid var(--line);transition:.2s;color:var(--text);}
+.pairchip:hover{border-color:var(--purple);}
+.pairchip.sel{border-color:var(--gold);color:var(--gold);box-shadow:0 0 12px rgba(251,191,36,.3);}
+.pairchip.ok{background:rgba(14,159,110,.16);border-color:var(--green);color:var(--green);}
+.pairchip.bad{background:rgba(229,62,62,.14);border-color:var(--red);color:var(--red);animation:shake .4s;}
+@keyframes shake{25%{transform:translateX(-5px);}50%{transform:translateX(5px);}75%{transform:translateX(-3px);}}
+.pairmsg{text-align:center;margin-top:14px;font-size:14px;color:var(--dim);min-height:20px;}
+.phasebar{text-align:center;margin-bottom:4px;}
+
+/* 转述机 / 三胞胎转换器 */
+.machine{display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin-top:8px;}
+.mbox{padding:14px 18px;border-radius:14px;font-size:15px;line-height:1.6;min-width:220px;max-width:330px;}
+.mbox.in{background:rgba(43,108,176,.1);border:1.5px solid rgba(43,108,176,.45);color:#2B6CB0;}
+.mbox.out{background:rgba(14,159,110,.1);border:1.5px solid rgba(14,159,110,.45);color:#276749;}
+.machine .gear{font-size:34px;display:inline-block;}
+.machine.working .gear{animation:gearspin 1s ease;}
+@keyframes gearspin{from{transform:rotate(0);}to{transform:rotate(360deg);}}
+.mnote{margin-top:12px;color:var(--dim);font-size:13px;line-height:1.9;min-height:20px;text-align:center;}
+.mnote .hl{color:var(--gold);}
+
+/* 反意疑问句尾巴 */
+.qtail{background:var(--card2);border:1px solid var(--line);border-radius:12px;padding:14px 18px;
+  font-size:15px;margin:10px 0;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;}
+.tailopts button{margin:3px 4px 3px 0;}
+.tailok{color:var(--green);font-weight:700;}
+.tailno{color:var(--red);font-weight:700;}
+
+/* 门高演示 */
+.scale{display:flex;justify-content:center;align-items:flex-end;gap:40px;height:210px;margin-top:10px;perspective:800px;}
+.door{width:130px;border-radius:14px 14px 0 0;position:relative;transition:height .7s ease;
+  display:flex;align-items:flex-end;justify-content:center;font-size:12.5px;color:#fff;padding-bottom:8px;
+  box-shadow:0 12px 30px rgba(0,0,0,.4);}
+.girl{font-size:44px;transition:transform .7s ease;transform-origin:bottom center;}
+.verdict{margin-top:14px;text-align:center;font-size:15px;min-height:24px;color:var(--dim);}
+.verdict .en{color:var(--gold);font-style:italic;}
+
+/* 摆句游戏 */
+.belt{display:flex;gap:0;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:6px;}
+.slot{min-width:110px;min-height:46px;border:2px dashed var(--purple2);border-radius:10px;
+  display:inline-flex;align-items:center;justify-content:center;padding:6px 10px;font-size:14.5px;
+  color:var(--gold);background:rgba(45,212,191,.10);margin:0 4px;}
+.slot.filled{border-style:solid;border-color:var(--green);color:#276749;background:rgba(14,159,110,.1);}
+.wordbank{margin-top:14px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;}
+.wchip{padding:8px 14px;border-radius:10px;background:var(--card2);border:1.5px solid var(--line);
+  cursor:pointer;font-size:14px;color:var(--text);transition:.2s;user-select:none;}
+.wchip:hover{border-color:var(--purple);transform:translateY(-2px);}
+.wchip.used{opacity:.3;pointer-events:none;}
+
+/* 比较级变身 */
+.morph{display:flex;align-items:center;justify-content:center;gap:6px;margin:18px 0 6px;font-family:Consolas,monospace;font-size:34px;font-weight:800;}
+.morph .ch{display:inline-block;transition:.5s;color:var(--text);}
+.morph .ch.hot{color:var(--gold);animation:pop .5s;}
+@keyframes pop{40%{transform:scale(1.5) rotate(-8deg);}}
+.morph .ch.add{color:var(--green);animation:dropin .5s;}
+@keyframes dropin{from{opacity:0;transform:translateY(-18px);}to{opacity:1;transform:none;}}
+.rank3d{display:flex;justify-content:center;align-items:flex-end;gap:26px;height:200px;margin-top:16px;perspective:600px;}
+.rank3d .item{display:flex;flex-direction:column;align-items:center;gap:6px;font-size:13px;color:var(--dim);transition:.6s;}
+.rank3d .bar{width:74px;border-radius:10px 10px 0 0;box-shadow:0 10px 26px rgba(0,0,0,.4);
+  display:flex;align-items:flex-start;justify-content:center;font-size:22px;padding-top:6px;transition:height .8s;}
+
+/* ===== 随堂练习 ===== */
+.qstatline{font-size:13.5px;color:var(--dim);margin:6px 0 10px;}
+.qstatline b{color:var(--gold);}
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:18px;
+  box-shadow:0 10px 26px rgba(0,0,0,.3);}
+.qcard .qt{font-size:15.5px;line-height:1.7;margin-bottom:12px;color:var(--text);}
+.qcard .qt .num{color:var(--gold);font-weight:800;margin-right:8px;}
+.qopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;}
+.qopt{padding:11px 16px;border-radius:12px;cursor:pointer;font-size:14.5px;background:var(--card2);
+  border:1.5px solid var(--line);transition:.2s;color:var(--text);}
+.qopt:hover{border-color:var(--purple);transform:translateX(3px);}
+.qopt.right{background:rgba(14,159,110,.18);border-color:var(--green);color:var(--green);font-weight:700;}
+.qopt.wrong{background:rgba(229,62,62,.16);border-color:var(--red);color:var(--red);}
+.qopt.dim{opacity:.45;pointer-events:none;}
+.qtip{margin-top:12px;font-size:13.5px;line-height:1.8;color:var(--dim);display:none;
+  border-left:3px solid var(--gold);padding:8px 12px;background:rgba(251,191,36,.07);border-radius:0 10px 10px 0;}
+.qtip.show{display:block;animation:screenIn .3s both;}
+.qtip .tag{display:inline-block;background:rgba(45,212,191,.14);color:#17877A;
+  padding:1px 10px;border-radius:999px;font-size:12px;margin-right:8px;}
+footer{text-align:center;color:#A0AEC0;font-size:12px;padding:26px 0 34px;}
+@media (max-width:640px){
+  .scene3d{height:330px;} .ring .face{width:170px;height:210px;margin:-105px 0 0 -85px;}
+}
+</style>
+</head>
+<body>
+<div class="stage">
+
+<div class="topbar">
+  <span class="logo">🎩 NCE L97-108 复习课</span>
+  <button class="navbtn" data-go="home">首页</button>
+  <button class="navbtn" data-go="overview">考点总览</button>
+  <button class="navbtn" data-go="m1">①形容词性</button>
+  <button class="navbtn" data-go="m2">②名词性</button>
+  <button class="navbtn" data-go="m3">③转述宾从</button>
+  <button class="navbtn" data-go="m4">④反意疑问</button>
+  <button class="navbtn" data-go="m5">⑤too/enough</button>
+  <button class="navbtn" data-go="m6">⑥不定式</button>
+  <button class="navbtn" data-go="m7">⑦比较级</button>
+</div>
+
+<!-- ================= 首页 ================= -->
+<section class="screen show" id="home">
+  <div class="hero">
+    <div class="kicker">NCE Book 1 · Stage Review</div>
+    <h1>新概念一册 L97-108 · 阶段复习</h1>
+    <div class="sub">七大考点 · 讲解 → 例句精讲 → 演示 → 练习 四件套 —— 考前把每个据点清干净 🎩</div>
+    <div class="scene3d" id="scene3d">
+      <div class="ring" id="ring">
+        <div class="face" data-go="m1"><div class="ico">🏷️</div><div class="num">L97-98</div><div class="ttl">形容词性物主代词</div><div class="en">my · your · his · her…</div></div>
+        <div class="face" data-go="m2"><div class="ico">🎒</div><div class="num">L97-98</div><div class="ttl">名词性 + belong to</div><div class="en">mine · yours · hers…</div></div>
+        <div class="face" data-go="m3"><div class="ico">🔊</div><div class="num">L99-102</div><div class="ttl">转述与间接引语</div><div class="en">says that · 人称变身</div></div>
+        <div class="face" data-go="m4"><div class="ico">❓</div><div class="num">L102</div><div class="ttl">反意疑问句</div><div class="en">前肯后否 · 前否后肯</div></div>
+        <div class="face" data-go="m5"><div class="ico">⚖️</div><div class="num">L103-104</div><div class="ttl">too / very / enough</div><div class="en">太而不能 · 足够而能</div></div>
+        <div class="face" data-go="m6"><div class="ico">📣</div><div class="num">L105-106</div><div class="ttl">动词不定式</div><div class="en">want/tell sb to do</div></div>
+        <div class="face" data-go="m7"><div class="ico">📏</div><div class="num">L107-108</div><div class="ttl">比较级与最高级</div><div class="en">-er / -est / than</div></div>
+      </div>
+    </div>
+    <div class="hint">🖱️ 移上去暂停 · 点击卡片进入模块</div>
+    <div class="btnrow">
+      <button class="bigbtn" data-go="overview">🗺️ 打开考点导航</button>
+      <button class="bigbtn ghost" data-go="m1">🚀 从第一个考点开始</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 考点总览（导航枢纽） ================= -->
+<section class="screen" id="overview">
+  <h2 class="sec"><span class="bar"></span>考点导航 · 点卡片直达对应模块</h2>
+  <p class="modsub">这个阶段一共七座据点。每个据点里都有：讲解 → 例句精讲 → 互动演示 → 随堂练习。点下面任意一张卡片，直接跳过去。</p>
+  <div class="ovgrid">
+    <div class="tilt ovcard" data-go="m1"><span class="go">进入 →</span><h3>① 形容词性物主代词</h3>
+      <p>my · your · his · her · its · our · their<br>有名则形，后面必须跟名词</p><div class="stars">难度 ★★</div></div>
+    <div class="tilt ovcard" data-go="m2"><span class="go">进入 →</span><h3>② 名词性物主代词 + belong to</h3>
+      <p>mine · yours · hers…单独站；belong to 接宾格、三单加 s、同义句三胞胎</p><div class="stars">难度 ★★</div></div>
+    <div class="tilt ovcard" data-go="m3"><span class="go">进入 →</span><h3>③ 转述与间接引语</h3>
+      <p>says that 引导；加 that、人称变身、时态呼应；去引号三步流程</p><div class="stars">难度 ★★★</div></div>
+    <div class="tilt ovcard" data-go="m4"><span class="go">进入 →</span><h3>④ 反意疑问句</h3>
+      <p>前肯后否、前否后肯；never/hardly 都算否定；回答别被中文带偏</p><div class="stars">难度 ★★★</div></div>
+    <div class="tilt ovcard" data-go="m5"><span class="go">进入 →</span><h3>⑤ too / very / enough</h3>
+      <p>too 前置太而不能；enough 后置足够而能；very 不接 to do</p><div class="stars">难度 ★★★</div></div>
+    <div class="tilt ovcard" data-go="m6"><span class="go">进入 →</span><h3>⑥ 动词不定式</h3>
+      <p>want/tell/ask sb. to do；否定 not to do；let 加原形</p><div class="stars">难度 ★★★</div></div>
+    <div class="tilt ovcard" data-go="m7"><span class="go">进入 →</span><h3>⑦ 比较级与最高级</h3>
+      <p>四级变形规则 + than + the + 最高级；either 细节坑；全阶段最高频</p><div class="stars">难度 ★★★★</div></div>
+  </div>
+
+  <div style="margin-top:30px;">
+    <h2 class="sec"><span class="bar"></span>题型结构与答题策略</h2>
+    <table class="examtable">
+      <tr><th>考试题型结构</th><th>占分</th><th>答题策略</th></tr>
+      <tr><td>听力理解</td><td>25</td><td>听前先读题、抓关键词；问句选答句注意时态和人称呼应</td></tr>
+      <tr><td>词汇与短语</td><td>15</td><td>首字母填词看前后文定性；短语互译一个词都不能错（含复数、介词）</td></tr>
+      <tr><td>动词适当形式填空</td><td>10</td><td>先找时间信号词（the other day / ever / Look / next time），再定时态</td></tr>
+      <tr><td>单项选择 + 句型转换</td><td>20</td><td>本阶段考点轮流出没；句型转换注意人称变身和同义短语替换</td></tr>
+      <tr><td>完形填空 ×2 + 阅读理解 ×3</td><td>35</td><td>先通读抓主线再回原文找证据；完形注意上下文时态一致</td></tr>
+      <tr><td>任务型阅读 + 补全对话</td><td>16</td><td>问句用完整句回答；对话题先看上下句逻辑再选</td></tr>
+      <tr><td>翻译句子 + 书面表达</td><td>29</td><td>翻译踩点给分（考点词写对就有分）；作文用比较级写两处不同最稳</td></tr>
+    </table>
+  </div>
+
+  <div class="demo" style="margin-top:24px;">
+    <h3>🎯 复习主攻方向（按火力排序）</h3>
+    <p style="color:var(--dim);font-size:14px;line-height:2;">
+      <b style="color:var(--pink)">火力最猛：</b>比较级与最高级（模块⑦）——听力、填空、单选、阅读、作文全程出没，练到肌肉记忆；<br>
+      <b style="color:var(--gold)">稳定出分：</b>转述与间接引语（模块③）+ 反意疑问句（模块④）——转述类题目逢考必有，人称变身是灵魂；<br>
+      <b style="color:var(--green)">丢分重灾区：</b>too/enough 位置（模块⑤）、not to do 否定（模块⑥）、either/as well 分家——全是「差一格就错」的细节题。
+    </p>
+  </div>
+</section>
+
+<!-- ================= 模块1 形容词性物主代词 ================= -->
+<section class="screen" id="m1">
+  <div class="modhead"><span class="tag">L97-98</span><h2>① 形容词性物主代词</h2><span class="en">my · your · his · her · its · our · their</span></div>
+  <p class="modsub">先搞清楚「谁的」怎么表达。形容词性物主代词是个「形容词」——它后面必须跟着一个名词，永远不能单独站。</p>
+  <div class="grid">
+    <div class="tilt"><h3>家族全表（7 张面孔）</h3>
+      <p><b>my</b> 我的 · <b>your</b> 你的/你们的 · <b>his</b> 他的 · <b>her</b> 她的<br>
+      <b>its</b> 它的 · <b>our</b> 我们的 · <b>their</b> 他们的</p>
+      <div class="rule">口诀：<b>有名则形</b>——后面有名词就用形容词性：<span class="en">my bag / your coat / their seats</span></div>
+    </div>
+    <div class="tilt"><h3>用法铁律</h3>
+      <p>形容词性物主代词 = 「形容词」，<b>修饰名词，不能单独用</b>：<br>
+      <span class="en">This is <b>my</b> seat.</span> ✔<br>
+      <span class="en">This seat is <span class="zh" style="color:var(--red)">my</span>.</span> ✘（后面没名词，不能用 my）</p>
+      <div class="rule">his 是「兼职生」：既当形容词性（his book）又当名词性（The bag is his.）。</div>
+    </div>
+    <div class="tilt"><h3>its vs it's：撇号分水岭</h3>
+      <p><span class="en"><b>its</b></span> = 它的（物主代词）<br>
+      <span class="en"><b>it's</b> = it is</span> 它是<br>
+      选择题最爱拿这个挖坑——看有没有撇号。</p>
+    </div>
+    <div class="tilt"><h3>Whose 问答入门</h3>
+      <p><span class="en"><b>Whose</b> shirt is this?</span> — <span class="en">It's <b>my</b> shirt.</span><br>
+      问「谁的」用 Whose；注意 <span class="en">Who's = Who is</span>，长得像意思完全两回事。</p>
+    </div>
+  </div>
+
+  <div class="demo">
+    <h3>📖 例句精讲</h3>
+    <ol class="exlist">
+      <li><div class="sent">This is <b>my</b> seat, and that is <b>your</b> seat.</div>
+        <div class="zhline">这是我的座位，那是你的座位。</div>
+        <div class="why">my / your 后面都紧紧跟着名词 seat——「有名则形」。</div></li>
+      <li><div class="sent"><b>Her</b> skirt is new, but <b>his</b> is old.</div>
+        <div class="zhline">她的裙子是新的，他的（裙子）是旧的。</div>
+        <div class="why">her 后有名词（形容词性）；第二个 his 后面没名词——his 是兼职生，可以单独站。</div></li>
+      <li><div class="sent"><b>Our</b> classroom is on the second floor.</div>
+        <div class="zhline">我们的教室在二楼。</div>
+        <div class="why">our + classroom，我们的=形容词性修饰名词。</div></li>
+      <li><div class="sent">The dog wagged <b>its</b> tail.</div>
+        <div class="zhline">狗摇着它的尾巴。</div>
+        <div class="why">its = 它的；it's = it is。撇号是分水岭，别混。</div></li>
+    </ol>
+  </div>
+
+  <div class="demo">
+    <h3>🎮 互动演示：物主代词配对（两关）</h3>
+    <div class="phasebar">
+      <button class="btn active" id="phase1Btn" onclick="setPairPhase(1)">第一关：中文 ↔ 形容词性</button>
+      <button class="btn ghost2" id="phase2Btn" onclick="setPairPhase(2)">第二关：形容词性 ↔ 名词性</button>
+    </div>
+    <div class="pairwrap">
+      <div class="paircol" id="pairLeft"></div>
+      <div class="paircol" id="pairRight"></div>
+    </div>
+    <div class="pairmsg" id="pairMsg">先点左边一个，再点它的搭档。</div>
+    <div style="text-align:center;margin-top:10px;"><button class="btn ghost2" onclick="setPairPhase(pairPhase)">重来本关</button></div>
+  </div>
+
+  <div class="demo" id="qbox-m1">
+    <h3>📝 随堂练习 · 形容词性物主代词（8 题）</h3>
+    <div class="qstatline" id="qstat-m1"></div>
+    <div id="qz-m1"></div>
+    <div style="text-align:center;margin-top:8px;"><button class="btn ghost2" onclick="drawQuiz('m1')">🔄 再来一轮（换顺序重刷）</button></div>
+  </div>
+</section>
+
+<!-- ================= 模块2 名词性物主代词 + belong to ================= -->
+<section class="screen" id="m2">
+  <div class="modhead"><span class="tag">L97-98</span><h2>② 名词性物主代词 + belong to</h2><span class="en">mine · yours · his · hers · ours · theirs · belong to</span></div>
+  <p class="modsub">名词性物主代词是「独行者」——它一个人就等于「形容词性 + 名词」。belong to 则是表达「属于」的同义王牌。</p>
+  <div class="grid">
+    <div class="tilt"><h3>名词性家族（6 张面孔）</h3>
+      <p><b>mine</b> = my + 名词 · <b>yours</b> = your + 名词<br>
+      <b>his</b> = his（同形）· <b>hers</b> = her + 名词<br>
+      <b>ours</b> = our + 名词 · <b>theirs</b> = their + 名词</p>
+      <div class="rule">口诀：<b>无名则名</b>——后面没有名词、孤零零站着时，用名词性。<span class="en">The kite is <b>mine</b>.</span>（mine = my kite）</div>
+    </div>
+    <div class="tilt"><h3>belong to 属于</h3>
+      <p>to 是<b>介词</b>，后面跟<b>宾格</b>：<span class="en">me / you / him / her / us / them</span><br>
+      三单要加 s：<span class="en">This umbrella <b>belongs</b> to me.</span><br>
+      否定用 don't / doesn't + 原形：<span class="en">It <b>doesn't belong</b> to him.</span></p>
+    </div>
+    <div class="tilt"><h3>同义句三胞胎</h3>
+      <p><span class="en">This bike is <b>Tim's</b>.</span> = <span class="en">This bike <b>belongs to</b> Tim.</span> = <span class="en">It's <b>his</b>.</span></p>
+      <div class="rule">句型转换必考：is 后面接「's 所有格」或「名词性物主代词」；belongs to 后面接「人」。</div>
+    </div>
+    <div class="tilt"><h3>hers 没有撇号！</h3>
+      <p><span class="en">hers ✔</span>　<span class="en" style="color:var(--red)">her's ✘</span><br>
+      名词性物主代词一律<b>不带撇号</b>（its、hers、ours、theirs、yours、mine 全没有）。</p>
+    </div>
+  </div>
+
+  <div class="demo">
+    <h3>📖 例句精讲</h3>
+    <ol class="exlist">
+      <li><div class="sent">Is this coffee <b>yours</b> or <b>hers</b>?</div>
+        <div class="zhline">这杯咖啡是你的还是她的？</div>
+        <div class="why">后面没有名词 → 名词性。yours = your coffee，hers = her coffee。</div></li>
+      <li><div class="sent">The blue umbrella is <b>mine</b>; the yellow one is <b>yours</b>.</div>
+        <div class="zhline">蓝伞是我的，黄伞是你的。</div>
+        <div class="why">mine / yours 单独站。别写成 my / your——后面没名词它们站不住。</div></li>
+      <li><div class="sent">This scooter <b>belongs to</b> my brother. It's <b>his</b>.</div>
+        <div class="zhline">这辆踏板车是我哥的。是他的。</div>
+        <div class="why">belong to 后接「人」；is 后接名词性 his。三单 scooter → belongs 加了 s。</div></li>
+      <li><div class="sent">That jacket <b>doesn't belong to</b> me — <b>mine</b> is at home.</div>
+        <div class="zhline">那件夹克不是我的——我的在家呢。</div>
+        <div class="why">否定 doesn't + 原形 belong；mine = my jacket，名词性单独用。</div></li>
+    </ol>
+  </div>
+
+  <div class="demo">
+    <h3>🔄 互动演示：同义句三胞胎转换器</h3>
+    <div class="machine" id="triMachine">
+      <div class="mbox in" id="triA">…</div>
+      <div class="gear">🔁</div>
+      <div class="mbox out" id="triB">…</div>
+      <div class="mbox out" id="triC">…</div>
+    </div>
+    <div style="text-align:center;margin-top:10px;"><button class="btn" onclick="cycleTriplet()">🔀 换一组</button></div>
+    <div class="mnote" id="triNote">同一句话的三种说法——Whose 同义句转换考的就是这三胞胎。</div>
+  </div>
+
+  <div class="demo" id="qbox-m2">
+    <h3>📝 随堂练习 · 名词性物主代词 + belong to（10 题）</h3>
+    <div class="qstatline" id="qstat-m2"></div>
+    <div id="qz-m2"></div>
+    <div style="text-align:center;margin-top:8px;"><button class="btn ghost2" onclick="drawQuiz('m2')">🔄 再来一轮</button></div>
+  </div>
+</section>
+
+<!-- ================= 模块3 转述与间接引语 ================= -->
+<section class="screen" id="m3">
+  <div class="modhead"><span class="tag">L99-102</span><h2>③ 转述与间接引语</h2><span class="en">He says that... · 宾语从句与间接引语</span></div>
+  <p class="modsub">把别人的话打包转述给第三个人听——直接引语（带引号）和间接引语（没引号）是一家人：都靠「加 that + 人称变身」完成。</p>
+  <div class="grid">
+    <div class="tilt"><h3>五大引导句型</h3>
+      <p><span class="en">He <b>says</b> that...</span> 他说……<br>
+      <span class="en">I <b>think</b> that...</span> 我想……<br>
+      <span class="en">I'm <b>afraid</b> that...</span> 恐怕……<br>
+      <span class="en">I'm <b>sure</b> that...</span> 我确信……<br>
+      <span class="en">I <b>hope</b> (that)...</span> 我希望……</p>
+    </div>
+    <div class="tilt"><h3>变身两步走</h3>
+      <p>第一步：<b>加 that</b>（口语可省）<br>
+      第二步：<b>人称变身</b>：<span class="en">I → he / she</span>，<span class="en">my → his / her</span>，<span class="en">we → they</span>，动词跟着变三单。</p>
+      <div class="rule"><span class="en">I want an ice cream.</span> → <span class="en">He says (that) <b>he wants</b> an ice cream.</span></div>
+    </div>
+    <div class="tilt"><h3>时态呼应</h3>
+      <p><b>主句现在时（says/thinks）→ 从句按意思随便选</b>：<span class="en">He says that he <b>is</b> busy.</span><br>
+      <b>主句过去时（said）→ 从句跟着变过去</b>：<span class="en">He said that he <b>was</b> busy.</span>（is → was）</p>
+    </div>
+    <div class="tilt"><h3>直接引语 → 间接引语三步</h3>
+      <p>① <b>去引号，加 that</b>（可省）<br>
+      ② <b>人称变身</b>：I→he/she，my→his/her，we→they<br>
+      ③ <b>动词跟着调整</b>：三单、过去时该变就变</p>
+      <div class="rule"><span class="en">He says, "I like this song."</span> → <span class="en">He says (that) <b>he likes</b> this song.</span></div>
+    </div>
+  </div>
+
+  <div class="demo">
+    <h3>📖 例句精讲</h3>
+    <ol class="exlist">
+      <li><div class="sent">Tom says, "I feel ill." → Tom says (that) <b>he feels</b> ill.</div>
+        <div class="zhline">汤姆说他不舒服。</div>
+        <div class="why">两步：去引号加 that；I→he、feel→feels（人称 + 三单一起变）。</div></li>
+      <li><div class="sent">Mary says, "We need our jerseys." → Mary says (that) <b>they need their</b> jerseys.</div>
+        <div class="zhline">玛丽说她们需要她们的球衣。</div>
+        <div class="why">We→they、our→their——物主代词也要跟着变身，别只变主语！</div></li>
+      <li><div class="sent">He said, "I am busy." → He said (that) he <b>was</b> busy.</div>
+        <div class="zhline">他说他当时很忙。</div>
+        <div class="why">主句过去时 said → 从句时态跟着退一格：is → was。</div></li>
+      <li><div class="sent">She says, "I will call you tomorrow." → She says (that) <b>she will call me</b> tomorrow.</div>
+        <div class="zhline">她说她明天会给我打电话。</div>
+        <div class="why">I→she；宾格 you→me（转述对象变了）；will 表示将来，主句是现在时就不动。</div></li>
+    </ol>
+  </div>
+
+  <div class="demo">
+    <h3>⚙️ 互动演示：转述机（原话每点一次换一句）</h3>
+    <div class="machine" id="machine">
+      <div class="mbox in" id="mIn">点击 ▶ 启动转述，原话会不断更换！</div>
+      <div class="gear">⚙️</div>
+      <button class="btn" id="transBtn" onclick="runMachine()">▶ 启动转述</button>
+      <div class="mbox out" id="mOut">等待启动……</div>
+    </div>
+    <div class="mnote" id="mNote">观察人称和动词怎么变：<span class="hl">I → he/she</span>，动词加三单。</div>
+  </div>
+
+  <div class="demo" id="qbox-m3">
+    <h3>📝 随堂练习 · 转述与间接引语（10 题）</h3>
+    <div class="qstatline" id="qstat-m3"></div>
+    <div id="qz-m3"></div>
+    <div style="text-align:center;margin-top:8px;"><button class="btn ghost2" onclick="drawQuiz('m3')">🔄 再来一轮</button></div>
+  </div>
+</section>
+
+<!-- ================= 模块4 反意疑问句 ================= -->
+<section class="screen" id="m4">
+  <div class="modhead"><span class="tag">L102</span><h2>④ 反意疑问句</h2><span class="en">..., doesn't he? · 前肯后否 · 前否后肯</span></div>
+  <p class="modsub">陈述句后面拖一条「小尾巴」向对方求证——尾巴的方向和构成，是这个考点的全部机关。</p>
+  <div class="grid">
+    <div class="tilt"><h3>基本方向</h3>
+      <p><b>前肯后否</b>：<span class="en">You like jazz, <b>don't you</b>?</span><br>
+      <b>前否后肯</b>：<span class="en">She can't swim, <b>can she</b>?</span></p>
+      <div class="rule">方向口诀：前面肯定，尾巴否定；前面否定，尾巴肯定——永远反着来。</div>
+    </div>
+    <div class="tilt"><h3>四一致</h3>
+      <p>尾巴和陈述部分要做到：<b>主语一致</b>（且换成代词）、<b>助动词/be 一致</b>、<b>时态一致</b>、<b>方向相反</b>。</p>
+      <div class="rule">过去时陈述 → 尾巴用 did/didn't；there be 句型尾巴还是 there。</div>
+    </div>
+    <div class="tilt"><h3>否定词陷阱</h3>
+      <p><span class="en">never / hardly / nothing</span> 这些词虽然没写 not，<b>都算否定</b>：<br>
+      <span class="en">She <b>never</b> eats breakfast, <b>does</b> she?</span></p>
+      <div class="rule">最坑的一格：句子里藏了否定词，尾巴必须用肯定！</div>
+    </div>
+    <div class="tilt"><h3>怎么回答</h3>
+      <p>按<b>事实</b>回答：事实是肯定的答 Yes，否定的答 No——别被中文习惯带偏。<br>
+      <span class="en">— You didn't come, did you?<br>— <b>No, I didn't.</b>（我确实没来）</span></p>
+    </div>
+  </div>
+
+  <div class="demo">
+    <h3>📖 例句精讲</h3>
+    <ol class="exlist">
+      <li><div class="sent">You like jazz, <b>don't you</b>?</div>
+        <div class="zhline">你喜欢爵士乐，不是吗？</div>
+        <div class="why">前肯后否；一般现在时动词 like → 尾巴用 don't。</div></li>
+      <li><div class="sent">She <b>never</b> eats breakfast, <b>does</b> she?</div>
+        <div class="zhline">她从不吃早饭，是吗？</div>
+        <div class="why">never 是否定词 → 前否后肯，尾巴用肯定 does。三单 eats → does。</div></li>
+      <li><div class="sent">They went to the zoo last Sunday, <b>didn't they</b>?</div>
+        <div class="zhline">上周日他们去了动物园，不是吗？</div>
+        <div class="why">went 过去时、肯定句 → 尾巴用否定 didn't。</div></li>
+      <li><div class="sent"><b>There's</b> a letter for you, <b>isn't there</b>?</div>
+        <div class="zhline">有你一封信，不是吗？</div>
+        <div class="why">there be 句型的尾巴依然用 there，不换代词。</div></li>
+    </ol>
+  </div>
+
+  <div class="demo">
+    <h3>🎮 互动演示：给反意疑问句挑尾巴（点选答案）</h3>
+    <div id="tailZone"></div>
+    <div class="mnote" id="tailMsg"></div>
+  </div>
+
+  <div class="demo" id="qbox-m4">
+    <h3>📝 随堂练习 · 反意疑问句（8 题）</h3>
+    <div class="qstatline" id="qstat-m4"></div>
+    <div id="qz-m4"></div>
+    <div style="text-align:center;margin-top:8px;"><button class="btn ghost2" onclick="drawQuiz('m4')">🔄 再来一轮</button></div>
+  </div>
+</section>
+
+<!-- ================= 模块5 too / very / enough ================= -->
+<section class="screen" id="m5">
+  <div class="modhead"><span class="tag">L103-104</span><h2>⑤ too / very / enough</h2><span class="en">Too, very, enough · 太、非常、足够</span></div>
+  <p class="modsub">箱子太重搬不动、书足够简单读得懂——too 和 enough 是一对反义双胞胎，位置是天壤之别；very 是个旁观者。</p>
+  <div class="grid">
+    <div class="tilt"><h3>too：太……而不能</h3>
+      <p><span class="en"><b>too</b> + adj. + (for sb.) + <b>to do</b></span><br>
+      <span class="en">The box is <b>too heavy for me to lift</b>.</span><br>
+      <span class="zh">箱子太重，我搬不动。</span></p>
+      <div class="rule">too 前置！它站在形容词头上，含义是否定的（做不了）。</div>
+    </div>
+    <div class="tilt"><h3>enough：足够……能做</h3>
+      <p><span class="en">adj. + <b>enough</b> + (for sb.) + <b>to do</b></span><br>
+      <span class="en">This book is <b>easy enough for my brother to read</b>.</span><br>
+      <span class="zh">足够简单，我弟弟读得懂。</span></p>
+      <div class="rule">enough 后置！修饰形容词/副词时永远跟在后面——写前面直接扣分。</div>
+    </div>
+    <div class="tilt"><h3>very：只是很，不带 to do</h3>
+      <p><span class="en">The film was <b>very</b> interesting.</span> ✔<br>
+      <span class="en">very interesting <span style="color:var(--red)">to watch</span></span> ✘（very 不接 to do）<br>
+      very 是纯粹的「非常」，不能引导结果。</p>
+    </div>
+    <div class="tilt"><h3>L103 配套词组</h3>
+      <p><b>pass in</b> + 科目 / <b>pass</b> + 考试：<span class="en">pass the maths exam</span><br>
+      <b>fail</b> 不及格　<b>the rest</b> 其余的<br>
+      <b>at the top of</b> 在……顶部　<b>cheer up</b> 振作起来</p>
+    </div>
+  </div>
+
+  <div class="demo">
+    <h3>📖 例句精讲</h3>
+    <ol class="exlist">
+      <li><div class="sent">The tea is <b>too hot to drink</b> right now.</div>
+        <div class="zhline">茶太烫了，现在喝不了。</div>
+        <div class="why">too + adj. + to do = 否定含义：太烫而「不能」喝。别把 too 译成「也」。</div></li>
+      <li><div class="sent">My little sister is <b>old enough to tie</b> her shoelaces.</div>
+        <div class="zhline">我妹妹够大了，能自己系鞋带。</div>
+        <div class="why">adj. + enough 后置，含义是肯定：够大而「能」做。</div></li>
+      <li><div class="sent">The exam was <b>very</b> easy, so everyone passed.</div>
+        <div class="zhline">考试很简单，所以大家都过了。</div>
+        <div class="why">只是「非常」简单，没有「而不能/而能」的结果 → 用 very，不接 to do。</div></li>
+      <li><div class="sent">He ran <b>fast enough to catch</b> the bus.</div>
+        <div class="zhline">他跑得够快，赶上了公交。</div>
+        <div class="why">enough 修饰副词也后置：fast enough。修饰名词才可前可后（enough money）。</div></li>
+    </ol>
+  </div>
+
+  <div class="demo">
+    <h3>📐 互动演示：门太矮还是足够高？</h3>
+    <div style="text-align:center;">
+      <button class="btn" onclick="setDoor('too')">门 A：too low</button>
+      <button class="btn ghost2" onclick="setDoor('enough')">门 B：high enough</button>
+    </div>
+    <div class="scale">
+      <div class="girl" id="girl">🧍‍♀️</div>
+      <div class="door" id="door" style="height:70px;background:linear-gradient(#4299E1,#2C5282);">door</div>
+    </div>
+    <div class="verdict" id="verdict">点按钮试试——门的高度就是句子里形容词的「度」。</div>
+  </div>
+
+  <div class="demo" id="qbox-m5">
+    <h3>📝 随堂练习 · too / very / enough（10 题）</h3>
+    <div class="qstatline" id="qstat-m5"></div>
+    <div id="qz-m5"></div>
+    <div style="text-align:center;margin-top:8px;"><button class="btn ghost2" onclick="drawQuiz('m5')">🔄 再来一轮</button></div>
+  </div>
+</section>
+
+<!-- ================= 模块6 动词不定式 ================= -->
+<section class="screen" id="m6">
+  <div class="modhead"><span class="tag">L105-106</span><h2>⑥ 动词不定式</h2><span class="en">I want you to... · want/tell/ask sb. to do</span></div>
+  <p class="modsub">「要某人做某事」的军令，全靠 to do 传达；「不准某人做某事」的军令，全靠 not to do 拦住。</p>
+  <div class="grid">
+    <div class="tilt"><h3>核心句型</h3>
+      <p><span class="en"><b>want sb. to do</b> sth.</span> 想要某人做<br>
+      <span class="en"><b>tell sb. to do</b> sth.</span> 叫某人做<br>
+      <span class="en"><b>ask sb. to do</b> sth.</span> 请求某人做</p>
+      <div class="rule">sb. 的位置要用<b>宾格</b>：me / you / him / her / us / them。</div>
+    </div>
+    <div class="tilt"><h3>否定：not 提到 to 前面</h3>
+      <p><span class="en">Tell him <b>not to touch</b> the box.</span><br>
+      <span class="en">Mom doesn't want him <b>to play</b> with fire.</span><br>
+      否定不定式 = <b>not to do</b>，别写成 to don't do！</p>
+    </div>
+    <div class="tilt"><h3>let 特殊：光屁股动词原形</h3>
+      <p><span class="en"><b>Let me try</b>.</span> ✔<br>
+      <span class="en">Let me <span style="color:var(--red)">to try</span></span> ✘<br>
+      let 后面加动词原形，不带 to——与 want/tell 相反！</p>
+    </div>
+    <div class="tilt"><h3>L105 配套词组</h3>
+      <p><b>full of</b> 充满了：<span class="en">The bag is full of books.</span><br>
+      <b>make a mistake</b> 犯错误<br>
+      <b>spell-spelt-spelt</b> 拼写　<b>correct</b> 改正<br>
+      <b>carry</b> 携带　<b>keep</b> 保存</p>
+    </div>
+  </div>
+
+  <div class="demo">
+    <h3>📖 例句精讲</h3>
+    <ol class="exlist">
+      <li><div class="sent">Dad wants <b>me to water</b> the plants today.</div>
+        <div class="zhline">爸爸今天要我给植物浇水。</div>
+        <div class="why">want sb. to do sth.：sb. 用宾格 me，动词用 to do。</div></li>
+      <li><div class="sent">The coach tells us <b>not to swim</b> in the river.</div>
+        <div class="zhline">教练叫我们别在河里游泳。</div>
+        <div class="why">否定的军令：not 放在 to 前面 → not to do。</div></li>
+      <li><div class="sent"><b>Let me help</b> you with that box.</div>
+        <div class="zhline">让我帮你搬那个箱子。</div>
+        <div class="why">let 后面光屁股原形 help，不带 to——和 want/tell 正相反。</div></li>
+      <li><div class="sent">Grandpa asked his grandson <b>to post</b> the letter.</div>
+        <div class="zhline">爷爷叫孙子去寄信。</div>
+        <div class="why">ask sb. to do sth. 和 want/tell 同款结构；his grandson 是宾格位置（名词照样用）。</div></li>
+    </ol>
+  </div>
+
+  <div class="demo">
+    <h3>🎯 摆句游戏：把军令组装起来</h3>
+    <div class="belt">
+      <span class="slot" style="border-style:solid;border-color:var(--cyan);color:#2B6CB0;">Tell him</span>
+      <span class="slot" data-slot="0"></span>
+      <span class="slot" data-slot="1"></span>
+      <span class="slot" data-slot="2"></span>
+    </div>
+    <div class="wordbank" id="wordbank"></div>
+    <div class="mnote" id="beltMsg">目标句子：Tell him not to touch the box.（点击词块按顺序填入）</div>
+    <div style="text-align:center;margin-top:8px;"><button class="btn ghost2" onclick="resetBelt()">重来</button></div>
+  </div>
+
+  <div class="demo" id="qbox-m6">
+    <h3>📝 随堂练习 · 动词不定式（8 题）</h3>
+    <div class="qstatline" id="qstat-m6"></div>
+    <div id="qz-m6"></div>
+    <div style="text-align:center;margin-top:8px;"><button class="btn ghost2" onclick="drawQuiz('m6')">🔄 再来一轮</button></div>
+  </div>
+</section>
+
+<!-- ================= 模块7 比较级与最高级 ================= -->
+<section class="screen" id="m7">
+  <div class="modhead"><span class="tag">L107-108</span><h2>⑦ 比较级与最高级</h2><span class="en">How do they compare? · 比较级与最高级</span></div>
+  <p class="modsub">全阶段火力最猛的考点——听力、填空、单选、阅读、作文全都有它。练到不用想就写对。</p>
+  <div class="grid">
+    <div class="tilt"><h3>四级变身规则</h3>
+      <p>① 一般：<span class="en">tall → taller → tallest</span><br>
+      ② 不发音 e 结尾：去 e 加 r：<span class="en">nice → nicer</span><br>
+      ③ 辅音字母 + y：变 y 为 i：<span class="en">heavy → heavier</span>，<span class="en">funny → funnier</span><br>
+      ④ 重读闭音节：双写末尾辅音：<span class="en">thin → thinner</span>，<span class="en">big → bigger</span></p>
+      <div class="rule">多音节词用 more/most：<span class="en">more expensive</span>——expensive 长得长，别手痒给它加 er！</div>
+    </div>
+    <div class="tilt"><h3>不规则三巨头</h3>
+      <p><span class="en">good/well → better → best</span><br>
+      <span class="en">bad → worse → worst</span><br>
+      <span class="en">many/much → more → most</span></p>
+      <div class="rule">没有 badder、gooder 这种东西——不规则词只能背。</div>
+    </div>
+    <div class="tilt"><h3>三大句型</h3>
+      <p>比较级 + <b>than</b>：<span class="en">My schoolbag is heavier than yours.</span><br>
+      <b>the</b> + 最高级：<span class="en">This is <b>the tallest</b> building in our city.</span><br>
+      同级比较：<span class="en">as sweet as</span> / <span class="en">not as smart as</span></p>
+      <div class="rule">看到 than 用比较级；看到 in/of 范围用 the + 最高级。</div>
+    </div>
+    <div class="tilt"><h3>either vs too / as well</h3>
+      <p>肯定句句尾：<span class="en">I like it, <b>too / as well</b>.</span><br>
+      否定句句尾：<span class="en">I don't like rainy days, <b>either</b>.</span><br>
+      <span class="zh">否定句用 either——最经典的细节坑！</span></p>
+    </div>
+  </div>
+
+  <div class="demo">
+    <h3>📖 例句精讲</h3>
+    <ol class="exlist">
+      <li><div class="sent">This road is <b>wider than</b> that one.</div>
+        <div class="zhline">这条路比那条宽。</div>
+        <div class="why">有 than 必用比较级；wide 以不发音 e 结尾 → 去 e 加 r。</div></li>
+      <li><div class="sent">My hair is longer than <b>my sister's</b>.</div>
+        <div class="zhline">我的头发比我姐姐的长。</div>
+        <div class="why">than 后面比较的对象要对应：my hair 对 my sister's（hair）——别写成 my sister。</div></li>
+      <li><div class="sent">Summer is <b>the hottest</b> season here.</div>
+        <div class="zhline">夏天是这里最热的季节。</div>
+        <div class="why">最高级前面永远站着 the；hot 重读闭音节 → 双写 t 加 est。</div></li>
+      <li><div class="sent">I don't like rainy days, <b>either</b>.</div>
+        <div class="zhline">我也不喜欢下雨天。</div>
+        <div class="why">否定句句尾的「也」用 either；too / as well 只进肯定句。</div></li>
+    </ol>
+  </div>
+
+  <div class="demo">
+    <h3>🧬 互动演示：比较级变身现场</h3>
+    <div class="morph" id="morph"></div>
+    <div style="text-align:center;">
+      <button class="btn" onclick="morphTo('heavy','heavier')">heavy → heavier</button>
+      <button class="btn" onclick="morphTo('pretty','prettier')">pretty → prettier</button>
+      <button class="btn" onclick="morphTo('thin','thinner')">thin → thinner</button>
+      <button class="btn ghost2" onclick="morphTo('tall','taller')">tall → taller</button>
+    </div>
+    <div class="mnote" id="morphNote">点击按钮，看字母怎么变：变 y 为 i、双写辅音、或者只是加 -er。</div>
+    <div class="rank3d" id="rank3d">
+      <div class="item"><div class="bar" style="height:90px;background:linear-gradient(#4299E1,#0369a1);">🧍</div>John<br>short</div>
+      <div class="item"><div class="bar" style="height:130px;background:linear-gradient(#0E9F6E,#276749);">🧍</div>Peter<br>shorter</div>
+      <div class="item"><div class="bar" style="height:175px;background:linear-gradient(#FBBF24,#975A16);">🧍</div>Zhang Peng<br><b>the tallest</b> of the three</div>
+    </div>
+    <div class="verdict">三连：<span class="en">short → shorter → the tallest</span>——最高级前面永远站着一个 the。</div>
+  </div>
+
+  <div class="demo" id="qbox-m7">
+    <h3>📝 随堂练习 · 比较级与最高级（12 题）</h3>
+    <div class="qstatline" id="qstat-m7"></div>
+    <div id="qz-m7"></div>
+    <div style="text-align:center;margin-top:8px;"><button class="btn ghost2" onclick="drawQuiz('m7')">🔄 再来一轮</button></div>
+  </div>
+</section>
+
+<footer>新概念一册 L97-108 · 阶段复习 3D 互动课件 · 讲解+例句+演示+练习 · 2026-12-25</footer>
+</div>
+
+<script>
+"use strict";
+/* ================= 屏幕切换 ================= */
+var screens = document.querySelectorAll(".screen");
+var navbtns = document.querySelectorAll(".navbtn");
+function go(id){
+  screens.forEach(function(s){ s.classList.remove("show"); });
+  var t = document.getElementById(id);
+  if(t){ t.classList.add("show"); }
+  navbtns.forEach(function(b){ b.classList.toggle("active", b.getAttribute("data-go")===id); });
+  window.scrollTo({top:0, behavior:"smooth"});
+  if(id!=="home"){ scene.classList.add("paused"); } else { scene.classList.remove("paused"); }
+}
+document.addEventListener("click", function(e){
+  var el = e.target.closest("[data-go]");
+  if(el){ go(el.getAttribute("data-go")); }
+});
+
+/* ================= 首页 3D 轮转 ================= */
+var scene = document.getElementById("scene3d");
+var ring = document.getElementById("ring");
+var faces = ring.querySelectorAll(".face");
+faces.forEach(function(f, i){
+  var ang = i * (360 / faces.length);
+  f.style.transform = "rotateY(" + ang + "deg) translateZ(340px)";
+});
+scene.addEventListener("mouseenter", function(){ scene.classList.add("paused"); });
+scene.addEventListener("mouseleave", function(){ scene.classList.remove("paused"); });
+
+/* ================= 模块1 配对游戏（两关） ================= */
+var PHASE1 = [["我的","my"],["你的","your"],["他的","his"],["她的","her"],["它的","its"],["我们的","our"],["他们的","their"]];
+var PHASE2 = [["my","mine"],["your","yours"],["his","his"],["her","hers"],["our","ours"],["their","theirs"]];
+var pairPhase = 1, selLeft = null, pairLocked = false;
+function shuffle(a){
+  for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; }
+}
+function setPairPhase(p){
+  pairPhase = p; selLeft = null; pairLocked = false;
+  var b1 = document.getElementById("phase1Btn");
+  var b2 = document.getElementById("phase2Btn");
+  b1.className = p===1 ? "btn active" : "btn ghost2";
+  b2.className = p===2 ? "btn active" : "btn ghost2";
+  buildPairs();
+}
+function buildPairs(){
+  var data = pairPhase===1 ? PHASE1 : PHASE2;
+  var left = document.getElementById("pairLeft");
+  var right = document.getElementById("pairRight");
+  left.innerHTML = ""; right.innerHTML = "";
+  var L = data.map(function(p){return p[0];});
+  var R = data.map(function(p){return p[1];});
+  shuffle(L); shuffle(R);
+  var lLabel = pairPhase===1 ? "" : "（形容词性）";
+  L.forEach(function(w){
+    var d = document.createElement("div");
+    d.className = "pairchip"; d.textContent = w + lLabel; d.dataset.side = "L"; d.dataset.word = w;
+    left.appendChild(d);
+  });
+  var rLabel = pairPhase===1 ? "（形容词性）" : "（名词性）";
+  R.forEach(function(w){
+    var d = document.createElement("div");
+    d.className = "pairchip"; d.textContent = w + rLabel; d.dataset.side = "R"; d.dataset.word = w;
+    right.appendChild(d);
+  });
+  document.getElementById("pairMsg").textContent = pairPhase===1
+    ? "第一关：把中文意思和形容词性物主代词配对。先点左边一个，再点它的搭档。"
+    : "第二关：把形容词性和它的名词性搭档配对。先点左边一个，再点它的搭档。";
+}
+document.getElementById("pairLeft").addEventListener("click", function(e){
+  var c = e.target.closest(".pairchip"); if(!c || pairLocked || c.classList.contains("ok")) return;
+  document.querySelectorAll("#pairLeft .pairchip.sel").forEach(function(x){ x.classList.remove("sel"); });
+  c.classList.add("sel"); selLeft = c;
+});
+document.getElementById("pairRight").addEventListener("click", function(e){
+  var c = e.target.closest(".pairchip");
+  if(!c || pairLocked || !selLeft || c.classList.contains("ok")) return;
+  var msg = document.getElementById("pairMsg");
+  var data = pairPhase===1 ? PHASE1 : PHASE2;
+  var idx = -1;
+  data.forEach(function(p,i){ if(p[0]===selLeft.dataset.word) idx = i; });
+  if(idx >= 0 && data[idx][1] === c.dataset.word){
+    selLeft.classList.remove("sel"); selLeft.classList.add("ok"); c.classList.add("ok");
+    selLeft.textContent = selLeft.dataset.word + " → " + c.dataset.word;
+    var done = document.querySelectorAll("#pairLeft .pairchip.ok").length;
+    if(done === data.length){
+      msg.textContent = pairPhase===1
+        ? "🏆 第一关全部配对成功！形容词性物主代词后面必须跟名词。接下来点「第二关」，给它找名词性搭档！"
+        : "🏆 两关全部通关！名词性物主代词 = 形容词性 + 名词，单独使用。有名则形，无名则名。";
+    } else {
+      msg.textContent = "✔ 配对成功！" + selLeft.dataset.word + " → " + c.dataset.word + "。";
+    }
+    selLeft = null;
+  } else {
+    c.classList.add("bad"); pairLocked = true;
+    msg.textContent = "✘ 不对哦——" + selLeft.dataset.word + " 的搭档不是它，再想想。";
+    setTimeout(function(){ c.classList.remove("bad"); pairLocked = false; }, 500);
+  }
+});
+
+/* ================= 模块2 三胞胎转换器 ================= */
+var TRIPLETS = [
+  ["This bike is Tim's.", "This bike belongs to Tim.", "It's his.",
+   "Tim's（所有格）= belongs to Tim（跟人）= his（名词性单独站）。三种说法一个意思。"],
+  ["These seats are ours.", "These seats belong to us.", "They're ours.",
+   "ours = our seats。名词性后面千万别再加名词！"],
+  ["That coat is Lily's.", "That coat belongs to Lily.", "It's hers.",
+   "hers 没有撇号——名词性物主代词一律不带 '。"],
+  ["This watch is my father's.", "This watch belongs to my father.", "It's his.",
+   "belong to 后面跟「人」；is 后面跟「's 所有格」或「名词性」。"]
+];
+var triIdx = 0;
+function showTriplet(i){
+  var t = TRIPLETS[i % TRIPLETS.length];
+  document.getElementById("triA").textContent = t[0];
+  document.getElementById("triB").textContent = t[1];
+  document.getElementById("triC").textContent = t[2];
+  document.getElementById("triNote").textContent = t[3];
+}
+function cycleTriplet(){
+  triIdx = (triIdx + 1) % TRIPLETS.length;
+  var m = document.getElementById("triMachine");
+  m.classList.remove("working"); void m.offsetWidth; m.classList.add("working");
+  showTriplet(triIdx);
+}
+
+/* ================= 模块3 转述机（原话每次都换） ================= */
+var TRANS = [
+  {who:"Tom", raw:'I want an ice cream.', out:'Tom says (that) he wants an ice cream.', note:'I → he，want → wants（三单）'},
+  {who:"Lily", raw:'I need a new pencil case.', out:'Lily says (that) she needs a new pencil case.', note:'I → she，need → needs'},
+  {who:"The twins", raw:'We are hungry.', out:'The twins say (that) they are hungry.', note:'We → they，be 动词随人称'},
+  {who:"Peter", raw:'My shoes are wet.', out:'Peter says (that) his shoes are wet.', note:'my → his！物主代词也要变身'},
+  {who:"Nina", raw:'I will do my homework at once.', out:'Nina says (that) she will do her homework at once.', note:'I→she、my→her，will 时态不变；at once = 立刻'}
+];
+var trIdx = 0;
+function runMachine(){
+  var item = TRANS[trIdx % TRANS.length];
+  trIdx++;
+  var m = document.getElementById("machine");
+  var outBox = document.getElementById("mOut");
+  var note = document.getElementById("mNote");
+  document.getElementById("mIn").textContent = '原话（' + item.who + '说）："' + item.raw + '"';
+  outBox.textContent = "……转述中";
+  m.classList.remove("working"); void m.offsetWidth; m.classList.add("working");
+  setTimeout(function(){
+    outBox.textContent = item.out;
+    note.innerHTML = "变身解析：" + item.note + "。<span class='hl'>再点一次，换下一句原话！</span>";
+  }, 600);
+}
+
+/* ================= 模块4 反意疑问句尾巴 ================= */
+var TAILS = [
+  {q:'She is a doctor, ______?', opts:["is she","isn't she"], ans:1, tip:"前肯后否：She is... 肯定 → isn't she?"},
+  {q:"Lily never gets up late, ______?", opts:["does she","doesn't she"], ans:0, tip:"never 是否定词！前否后肯 → does she?（最坑的一格）"},
+  {q:'They can swim very fast, ______?', opts:["can they","can't they"], ans:1, tip:"前肯后否：can → can't they?"},
+  {q:'There is a cat on the roof, ______?', opts:["is there","isn't there"], ans:1, tip:"there be 句型的尾巴还是 there：isn't there?"},
+  {q:"He doesn't say very much, ______?", opts:["does he","doesn't he"], ans:0, tip:"前否后肯：doesn't 是否定 → 尾巴用肯定 does he?"},
+  {q:'You went to Beijing last month, ______?', opts:["did you","didn't you"], ans:1, tip:"前肯后否，过去时用 didn't：didn't you?"}
+];
+var tailIdx = 0, tailRight = 0;
+function renderTail(){
+  tailIdx = 0; tailRight = 0;
+  var z = document.getElementById("tailZone");
+  z.innerHTML = "";
+  TAILS.forEach(function(item, i){
+    var box = document.createElement("div");
+    box.className = "qtail";
+    var html = '<span><b style="color:var(--gold)">' + (i+1) + '.</b> ' + item.q + '</span><span class="tailopts">';
+    item.opts.forEach(function(o, j){
+      html += '<button class="btn ghost2" data-ti="' + i + '" data-oi="' + j + '">' + o + '</button>';
+    });
+    html += '</span>';
+    box.innerHTML = html;
+    z.appendChild(box);
+  });
+  document.getElementById("tailMsg").textContent = "";
+}
+document.getElementById("tailZone").addEventListener("click", function(e){
+  var b = e.target.closest("button[data-ti]"); if(!b || b.disabled) return;
+  var i = +b.dataset.ti, j = +b.dataset.oi;
+  var item = TAILS[i];
+  var row = b.closest(".qtail");
+  row.querySelectorAll("button").forEach(function(x){ x.disabled = true; x.style.opacity = .5; });
+  var mark = document.createElement("span");
+  if(j === item.ans){
+    mark.className = "tailok"; mark.textContent = " ✔ " + item.tip;
+    tailRight++;
+  } else {
+    mark.className = "tailno"; mark.textContent = " ✘ 正确：" + item.opts[item.ans] + "。" + item.tip;
+  }
+  row.appendChild(mark);
+  tailIdx++;
+  var msg = document.getElementById("tailMsg");
+  if(tailIdx === TAILS.length){
+    msg.textContent = "完成 " + tailRight + " / " + TAILS.length + " ——记住：句子里有 doesn't / never 这类否定，尾巴就用肯定！";
+    var again = document.createElement("div");
+    again.style.textAlign = "center"; again.style.marginTop = "10px";
+    again.innerHTML = '<button class="btn ghost2" onclick="renderTail()">再练一轮</button>';
+    msg.appendChild(again);
+  }
+});
+
+/* ================= 模块5 门高演示 ================= */
+function setDoor(mode){
+  var door = document.getElementById("door");
+  var girl = document.getElementById("girl");
+  var v = document.getElementById("verdict");
+  if(mode === "too"){
+    door.style.height = "60px";
+    girl.style.transform = "translateX(-24px) rotate(-12deg)";
+    v.innerHTML = "门太矮 → <span class='en'>The door is <b>too</b> low <b>for her to go through</b>.</span><br>太矮了，她过不去——too...to 是「不能」！";
+  } else {
+    door.style.height = "175px";
+    girl.style.transform = "none";
+    v.innerHTML = "门足够高 → <span class='en'>The door is <b>high enough</b> <b>for her to go through</b>.</span><br>足够高，她能过去——adj.+enough 是「能」！注意 enough 在形容词后面。";
+  }
+}
+
+/* ================= 模块6 摆句游戏 ================= */
+var BELT_ANS = ["not", "to", "touch"];
+function resetBelt(){
+  document.querySelectorAll(".slot[data-slot]").forEach(function(s){
+    s.textContent = ""; s.classList.remove("filled"); s.dataset.word = "";
+  });
+  var bank = document.getElementById("wordbank");
+  bank.innerHTML = "";
+  ["not","to","touch","to not","touches","touching"].forEach(function(w){
+    var d = document.createElement("div");
+    d.className = "wchip"; d.textContent = w; d.dataset.word = w;
+    bank.appendChild(d);
+  });
+  document.getElementById("beltMsg").innerHTML = "目标句子：Tell him not to touch the box.（点击词块按顺序填入）";
+}
+document.getElementById("wordbank").addEventListener("click", function(e){
+  var c = e.target.closest(".wchip"); if(!c || c.classList.contains("used")) return;
+  var slots = document.querySelectorAll(".slot[data-slot]");
+  var next = null;
+  slots.forEach(function(s){ if(!next && !s.classList.contains("filled")) next = s; });
+  if(!next) return;
+  next.textContent = c.dataset.word; next.dataset.word = c.dataset.word;
+  next.classList.add("filled"); c.classList.add("used");
+  var msg = document.getElementById("beltMsg");
+  var filled = Array.prototype.map.call(slots, function(s){ return s.dataset.word; });
+  if(filled.every(function(w){ return w; })){
+    if(filled.join("|") === BELT_ANS.join("|")){
+      msg.innerHTML = "✔ 完美！<b>not to touch</b>——不定式的否定就是 not 放在 to 前面。<span style='color:var(--red)'>to not / to don't</span> 都不行。";
+    } else {
+      msg.innerHTML = "✘ 组装错了——正确顺序是 <b>not → to → touch</b>。点「重来」再试。";
+    }
+  }
+});
+
+/* ================= 模块7 比较级变身 ================= */
+function morphTo(from, to){
+  var box = document.getElementById("morph");
+  box.innerHTML = "";
+  var toArr = to.split("");
+  var fromArr = from.split("");
+  for(var i=0;i<toArr.length;i++){
+    var sp = document.createElement("span");
+    sp.className = "ch"; sp.textContent = toArr[i];
+    if(i < fromArr.length){
+      if(fromArr[i] !== toArr[i]){ sp.classList.add("hot"); }
+    } else {
+      sp.classList.add("add");
+    }
+    box.appendChild(sp);
+  }
+  var note = document.getElementById("morphNote");
+  if(from === "heavy") note.innerHTML = "heavy → heav<b style='color:var(--green)'>ier</b>：<span class='hl'>y 变成 i</span> 再加 -er。funny → funnier 同款。";
+  else if(from === "pretty") note.innerHTML = "pretty → prett<b style='color:var(--green)'>ier</b>：辅音字母 + y 结尾 → <span class='hl'>变 y 为 i</span>。";
+  else if(from === "thin") note.innerHTML = "thin → thin<b style='color:var(--green)'>n</b>er：<span class='hl'>双写 n</span> 再加 -er。big → bigger 同款。";
+  else note.innerHTML = "tall → tall<b style='color:var(--green)'>er</b>：最乖的一档，直接加 -er。最高级就是再加 -est：<span class='en'>the tallest</span>。";
+}
+
+/* ================= 随堂练习引擎（每模块专属题库） ================= */
+var BANKS = {
+  m1: [
+    {q:"— Is this ______ ruler, Kate? — Yes, it's my ruler.", opts:["you","your","yours"], ans:1, tag:"形容词性+名词", tip:"空后面有名词 ruler → 用形容词性 your。yours 是名词性，后面不能再带名词。"},
+    {q:"______ favourite subject is art.", opts:["My","I","Me"], ans:0, tag:"形容词性", tip:"my + 名词 favourite subject。I 是主格，Me 是宾格，都不能修饰名词。"},
+    {q:"Tim is doing ______ homework in his room.", opts:["he","his","him"], ans:1, tag:"形容词性", tip:"his homework——his 后面跟着名词 homework。"},
+    {q:"We love ______ school because the teachers are kind.", opts:["we","us","our"], ans:2, tag:"形容词性", tip:"our school——后面有名词 school，用形容词性 our。"},
+    {q:"The bird is building ______ nest now.", opts:["it's","its","its'"], ans:1, tag:"its vs it's", tip:"its = 它的（物主代词）；it's = it is；its' 这种写法根本不存在。"},
+    {q:"______ coats are all wet because of the heavy rain.", opts:["Their","They","Them"], ans:0, tag:"形容词性", tip:"Their coats——后面有名词 coats → 形容词性 Their。"},
+    {q:"This is Lucy. ______ skirt is red.", opts:["Her","She","Hers"], ans:0, tag:"形容词性", tip:"Her skirt——后面有名词 skirt → 形容词性 Her。Hers 后面不能再带名词。"},
+    {q:"— Whose gloves are these? — They're ______ gloves, Mum.", opts:["I","my","mine"], ans:1, tag:"有名则形", tip:"后面有名词 gloves → 用 my。mine = my gloves，要单独站。"}
+  ],
+  m2: [
+    {q:"Look at that kite! It's ______ (my / mine).", opts:["my","mine"], ans:1, tag:"名词性物主代词", tip:"后面没有名词，孤零零站着 → 用名词性 mine。my 后面必须跟名词。"},
+    {q:"The red coat isn't Lily's. It's ______ (she / her / hers).", opts:["she","her","hers"], ans:2, tag:"名词性物主代词", tip:"空后面没名词 → 名词性 hers。her 是形容词性或宾格。"},
+    {q:"This guitar belongs to ______ (he).", opts:["he","his","him","himself"], ans:2, tag:"belong to + 宾格", tip:"belong to 的 to 是介词，后面接宾格 him。"},
+    {q:"That house ______ to my uncle.", opts:["belong","belongs","belonging"], ans:1, tag:"belong to 三单", tip:"That house 是第三人称单数，一般现在时 → belongs。"},
+    {q:"Those gloves don't ______ to me.", opts:["belongs","belong","belonging"], ans:1, tag:"belong 否定", tip:"don't 后面接动词原形 belong。"},
+    {q:"My shoes are white, but ______ are black.", opts:["your","yours","you"], ans:1, tag:"无名则名", tip:"后面没有名词 → yours = your shoes，用名词性。"},
+    {q:"— Whose ticket is this? — It's ______.", opts:["our","ours","us"], ans:1, tag:"无名则名", tip:"空后面没有名词 → 名词性 ours。our 后面必须跟名词。"},
+    {q:"This key belongs to ______ (she).", opts:["she","her","hers"], ans:1, tag:"belong to + 宾格", tip:"belong to 后面接宾格 her。"},
+    {q:"The car belongs to Mr Green. = The car is ______.", opts:["Mr Green","Mr Green's","Mr Greens'"], ans:1, tag:"同义句转换", tip:"belong to sb = sb's + 名词（所有格）。is 后面接 Mr Green's。"},
+    {q:"The blue bag is ______ (his / him / he's).", opts:["his","him","he's"], ans:0, tag:"his 兼职", tip:"his 既是形容词性又是名词性——后面没名词时单独站：The bag is his."}
+  ],
+  m3: [
+    {q:"He says ______ he is tired.", opts:["what","that","which"], ans:1, tag:"that 引导", tip:"转述陈述句用 that 引导（口语可省略）。what/which 都不对。"},
+    {q:'He says, "I like jazz music." → He says that ______ jazz music.', opts:["I like","he likes","he like"], ans:1, tag:"人称变身", tip:"I → he，动词变三单 likes。人称变身是转述的灵魂。"},
+    {q:"I'm afraid ______ it will rain tomorrow.", opts:["that","what","so"], ans:0, tag:"I'm afraid that", tip:"I'm afraid that... 恐怕……，固定句型。"},
+    {q:"The teacher says that Tom ______ hard-working.", opts:["be","am","is"], ans:2, tag:"主现从随", tip:"Tom 三单 → is。主句 says 是现在时，从句按自己的主语选 be 动词。"},
+    {q:'She says, "I am busy." → She says that ______ busy.', opts:["I am","she is","she be"], ans:1, tag:"间接引语人称", tip:"I → she，am 变 is。人称变身 + be 动词跟着变。"},
+    {q:"My mum says that my socks ______ on the bed.", opts:["is","are","be"], ans:1, tag:"从句 be 的选择", tip:"socks 是复数 → are。从句的 be 按从句主语选，跟主句无关。"},
+    {q:'She said, "I am hungry." → She said that she ______ hungry.', opts:["is","was","isn't"], ans:1, tag:"时态呼应", tip:"主句过去时 said → 从句跟着退成过去：is → was。"},
+    {q:"He says that he ______ football after school every day.", opts:["play","plays","playing"], ans:1, tag:"三单", tip:"从句主语 he 是三单，everyday 习惯 → plays。"},
+    {q:"I think ______ you can do it well.", opts:["that","what","who"], ans:0, tag:"that 引导", tip:"think that... 引导宾语从句，that 口语里可以省。"},
+    {q:"She is sure that they ______ the game.", opts:["will win","winning","wins"], ans:0, tag:"主现从随", tip:"主句 is sure 是现在时 → 从句按意思选 will win。"}
+  ],
+  m4: [
+    {q:"You are a student, ______?", opts:["are you","aren't you","do you"], ans:1, tag:"前肯后否", tip:"You are... 肯定 → 尾巴否定 aren't you?"},
+    {q:"Lily never gets up late, ______?", opts:["does she","doesn't she","is she"], ans:0, tag:"前否后肯", tip:"never 是否定词！陈述部分算否定 → 尾巴用肯定 does she?"},
+    {q:"They can't swim, ______?", opts:["can they","can't they","do they"], ans:0, tag:"前否后肯", tip:"can't 是否定 → 尾巴用肯定 can they?"},
+    {q:"He went to Beijing last month, ______?", opts:["did he","didn't he","does he"], ans:1, tag:"过去时尾巴", tip:"went 是过去式，肯定句 → 尾巴用否定 didn't he?"},
+    {q:"— You didn't go to the party, did you? — ______. I was doing my homework.", opts:["Yes, I did","No, I didn't","Yes, I didn't"], ans:1, tag:"回答陷阱", tip:"实际没去 → 用 No, I didn't。按事实回答，前后要一致，别被中文习惯带偏。"},
+    {q:"Your mum cooks well, ______?", opts:["isn't she","doesn't she","does she"], ans:1, tag:"前肯后否", tip:"cooks 是实义动词三单、肯定句 → 尾巴用 doesn't she?"},
+    {q:"There are many books on the shelf, ______?", opts:["are there","aren't there","are they"], ans:1, tag:"there be 尾巴", tip:"there be 句型的尾巴还是 there：肯定句 → aren't there?"},
+    {q:"He is never late for school, ______?", opts:["is he","isn't he","does he"], ans:0, tag:"never 否定", tip:"never 算否定 → 前否后肯，尾巴用肯定 is he?"}
+  ],
+  m5: [
+    {q:"The box is ______ heavy for me to lift.", opts:["very","too","enough"], ans:1, tag:"too...to", tip:"too...for sb. to do = 太……而不能。heavy 前面用 too。"},
+    {q:"My brother is old ______ to go to school.", opts:["too","very","enough"], ans:2, tag:"enough 后置", tip:"足够大能上学 = old enough to...。enough 放在形容词后面。"},
+    {q:"This tea is hot ______ to drink now.", opts:["enough","too","very"], ans:0, tag:"enough 后置", tip:"adj. + enough，enough 永远跟在形容词屁股后面。"},
+    {q:"The film was ______ interesting, so we watched it twice.", opts:["too","enough","very"], ans:2, tag:"very 不带 to do", tip:"只是「非常」有趣，没有「而不能/而能」的含义 → very。too/enough 才引导 to do。"},
+    {q:'"The bag is too heavy for him to carry." means ______.', opts:["他能搬动","他搬不动","包很轻"], ans:1, tag:"too...to 含义", tip:"too...to 本身就是否定含义：太重而搬不动。别看见 too 就翻译成「也」。"},
+    {q:"Is the room big ______ for three people?", opts:["too","enough","very"], ans:1, tag:"enough 后置", tip:"足够大三个人住 = big enough。enough 在形容词后。"},
+    {q:"He is ______ young to ride a bike alone.", opts:["too","enough","very"], ans:0, tag:"too...to", tip:"太小而不能独自骑车 = too young to...。含义是否定的。"},
+    {q:"This jacket is ______ small for him.", opts:["too","very","enough"], ans:0, tag:"too + adj.", tip:"too small for sb. 对某人来说太小——too 直接放在形容词前。"},
+    {q:"She sings well ______ to join the choir.", opts:["enough","too","very"], ans:0, tag:"副词 + enough", tip:"enough 修饰副词也后置：well enough。够好而能参加合唱团。"},
+    {q:'"He is too short to reach the button." means ______.', opts:["他能按到按钮","他按不到按钮","按钮太高了他想按"], ans:1, tag:"too...to 含义", tip:"too...to = 太矮而按不到——否定含义，做不成。"}
+  ],
+  m6: [
+    {q:"Mom wants me ______ my bedroom every week.", opts:["tidy","to tidy","tidying"], ans:1, tag:"want sb to do", tip:"want sb. to do sth.，to 不能丢。"},
+    {q:"The teacher told us ______ in the library.", opts:["to talk","not to talk","don't talk"], ans:1, tag:"否定不定式", tip:"叫我们别讲话 = not to talk。否定加在 to 前面。"},
+    {q:"I'm so tired. Let's ______ a rest.", opts:["have","to have","having"], ans:0, tag:"let + 原形", tip:"Let's = Let us，后面加动词原形 have，不带 to。"},
+    {q:"Don't forget ______ the door when you leave.", opts:["to lock","lock","locking"], ans:0, tag:"forget to do", tip:"别忘了去做某事 = forget to do sth.（事情还没做）。"},
+    {q:"He asked me ______ him with the heavy bags.", opts:["help","helping","to help"], ans:2, tag:"ask sb to do", tip:"ask sb. to do sth. 请求某人做某事，和 want/tell 同款结构。"},
+    {q:"下列哪个是「不定式的否定形式」？", opts:["to don't run","not to run","don't to run"], ans:1, tag:"否定不定式", tip:"not 放在 to 前面：not to do。to don't / don't to 都是错的。"},
+    {q:'The sign says "Keep off the grass." = The sign tells us ______ on the grass.', opts:["not to walk","to not walk","don't walk"], ans:0, tag:"tell sb not to do", tip:"告示牌叫我们别在草地上走 = tell us not to walk。"},
+    {q:"Mum wants ______ to wash the dishes.", opts:["me","I","my"], ans:0, tag:"宾格", tip:"want/tell 后面的人要用宾格：me / him / her / us / them。"}
+  ],
+  m7: [
+    {q:"An elephant is ______ than a horse.", opts:["heavy","heavier","heaviest"], ans:1, tag:"比较级 + than", tip:"有 than 必用比较级；heavy 是辅音字母+y → 变 y 为 i 加 er：heavier。"},
+    {q:"That was ______ story in the whole book.", opts:["funny","funnier","the funniest"], ans:2, tag:"最高级 + the", tip:"in the whole book（全书范围）→ 最高级，前面必须有 the。funny → funniest。"},
+    {q:"big 的比较级是 ______。", opts:["bigger","biger","more big"], ans:0, tag:"双写 + er", tip:"重读闭音节：双写 g 再加 er → bigger。biggest 最高级同理双写。"},
+    {q:"happy 的比较级是 ______。", opts:["happier","happyer","more happy"], ans:0, tag:"变 y 为 i", tip:"辅音字母 + y 结尾：变 y 为 i 加 er → happier。"},
+    {q:"Which is ______, the sun or the moon?", opts:["big","bigger","biggest"], ans:1, tag:"两者比较", tip:"两者（the sun or the moon）比较 → 比较级 bigger，不用最高级。"},
+    {q:"The weather today is ______ than yesterday. (bad)", opts:["worse","bad","worst"], ans:0, tag:"不规则比较级", tip:"bad → worse → worst，不规则变化，没有 badder 这种东西！"},
+    {q:"Winter is ______ season of the year. (cold)", opts:["colder","the coldest","coldest"], ans:1, tag:"最高级 + the", tip:"of the year（一年范围内）→ 最高级 the coldest，别忘了 the。"},
+    {q:"I don't agree with you, ______.", opts:["too","also","either"], ans:2, tag:"either vs too", tip:"否定句句尾的「也」用 either；too/also/as well 只进肯定句。"},
+    {q:"My case is ______ than yours.", opts:["heavy","heavier","heaviest"], ans:1, tag:"比较级 + than", tip:"than 前面用比较级 heavier。"},
+    {q:"This T-shirt is ______ of the three.", opts:["cheaper","cheapest","the cheapest"], ans:2, tag:"最高级范围", tip:"of the three（三者范围）→ 最高级，前面加 the：the cheapest。"},
+    {q:"Summer is ______ than spring. (hot)", opts:["hoter","hotter","hottest"], ans:1, tag:"双写 + er", tip:"hot 重读闭音节 → 双写 t：hotter。注意不是 hoter！"},
+    {q:"Which season do you like ______, spring or autumn?", opts:["better","best","well"], ans:0, tag:"不规则比较级", tip:"两者比较用比较级；good/well 的比较级是 better，best 是最高级。"}
+  ]
+};
+var QS = {};
+Object.keys(BANKS).forEach(function(mid){
+  QS[mid] = { set: [], done: 0, right: 0 };
+});
+function drawQuiz(mid){
+  var st = QS[mid];
+  st.done = 0; st.right = 0;
+  st.set = BANKS[mid].slice();
+  shuffle(st.set);
+  var zone = document.getElementById("qz-" + mid);
+  zone.innerHTML = "";
+  st.set.forEach(function(item, i){
+    var card = document.createElement("div");
+    card.className = "qcard";
+    var html = '<div class="qt"><span class="num">Q' + (i+1) + '</span>' + item.q + '</div><div class="qopts">';
+    item.opts.forEach(function(o, j){
+      html += '<div class="qopt" data-mi="' + mid + '" data-qi="' + i + '" data-oi="' + j + '">' + o + '</div>';
+    });
+    html += '</div><div class="qtip" id="tip-' + mid + '-' + i + '"><span class="tag">' + item.tag + '</span>' + item.tip + '</div>';
+    card.innerHTML = html;
+    zone.appendChild(card);
+  });
+  updateQuizStat(mid);
+}
+function updateQuizStat(mid){
+  var st = QS[mid];
+  document.getElementById("qstat-" + mid).innerHTML =
+    "已答 <b>" + st.done + "</b> / " + st.set.length + " · 答对 <b style='color:var(--green)'>" + st.right + "</b>";
+}
+Object.keys(BANKS).forEach(function(mid){
+  document.getElementById("qbox-" + mid).addEventListener("click", function(e){
+    var o = e.target.closest(".qopt"); if(!o || o.classList.contains("dim")) return;
+    var mid2 = o.dataset.mi;
+    var st = QS[mid2];
+    var qi = +o.dataset.qi, oi = +o.dataset.oi;
+    var item = st.set[qi];
+    var opts = o.closest(".qcard").querySelectorAll(".qopt");
+    opts.forEach(function(x){ x.classList.add("dim"); });
+    if(oi === item.ans){ o.classList.remove("dim"); o.classList.add("right"); st.right++; }
+    else { o.classList.add("wrong"); opts[item.ans].classList.remove("dim"); opts[item.ans].classList.add("right"); }
+    document.getElementById("tip-" + mid2 + "-" + qi).classList.add("show");
+    st.done++;
+    updateQuizStat(mid2);
+  });
+});
+
+/* ================= 初始化 ================= */
+setPairPhase(1);
+showTriplet(0);
+renderTail();
+resetBelt();
+morphTo("tall","taller");
+setDoor("too");
+Object.keys(BANKS).forEach(drawQuiz);
+</script>
+</body>
+</html>
