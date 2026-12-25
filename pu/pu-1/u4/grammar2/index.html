@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Unit 4 语法专项2 闯关 - would like / can I have</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { min-height: 100%; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    background: linear-gradient(175deg, #0A1F33 0%, #0F2B46 42%, #134067 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+    color: #0F2B46;
+    display: flex; flex-direction: column;
+    position: relative; overflow-x: hidden;
+  }
+  /* 星空点缀 + 光晕（纯 CSS，离线可用） */
+  body::before {
+    content: ""; position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 0;
+    pointer-events: none;
+    background-image:
+      radial-gradient(2px 2px at 8% 14%, rgba(255,255,255,.55) 50%, transparent 52%),
+      radial-gradient(1.5px 1.5px at 21% 71%, rgba(255,255,255,.35) 50%, transparent 52%),
+      radial-gradient(2px 2px at 33% 26%, rgba(45,212,191,.5) 50%, transparent 52%),
+      radial-gradient(1.5px 1.5px at 47% 58%, rgba(255,255,255,.3) 50%, transparent 52%),
+      radial-gradient(2px 2px at 58% 10%, rgba(255,255,255,.45) 50%, transparent 52%),
+      radial-gradient(1.5px 1.5px at 68% 44%, rgba(244,162,97,.5) 50%, transparent 52%),
+      radial-gradient(2px 2px at 78% 76%, rgba(255,255,255,.4) 50%, transparent 52%),
+      radial-gradient(1.5px 1.5px at 88% 22%, rgba(255,255,255,.5) 50%, transparent 52%),
+      radial-gradient(2px 2px at 94% 60%, rgba(45,212,191,.4) 50%, transparent 52%),
+      radial-gradient(2px 2px at 15% 90%, rgba(255,255,255,.3) 50%, transparent 52%),
+      radial-gradient(640px 420px at 85% 6%, rgba(45,212,191,.12), transparent 70%),
+      radial-gradient(560px 420px at 8% 88%, rgba(244,162,97,.09), transparent 70%);
+  }
+  .header, .main { position: relative; z-index: 1; }
+  .header {
+    background: linear-gradient(90deg, rgba(15,43,70,.92), rgba(15,43,70,.78));
+    padding: 14px 18px;
+    display: flex; align-items: center; gap: 12px;
+    border-bottom: 1px solid rgba(45, 212, 191, 0.3);
+    box-shadow: 0 4px 24px rgba(0,0,0,.35);
+  }
+  .logo-area { width: 44px; height: 44px; border-radius: 14px; background: linear-gradient(135deg, #2DD4BF, #17A797);
+    display: flex; align-items: center; justify-content: center; font-size: 23px; flex-shrink: 0;
+    box-shadow: 0 0 16px rgba(45,212,191,.45); animation: logoGlow 3s ease-in-out infinite; }
+  @keyframes logoGlow { 0%,100% { box-shadow: 0 0 12px rgba(45,212,191,.4); } 50% { box-shadow: 0 0 24px rgba(45,212,191,.7); } }
+  .header-title { color: #fff; flex: 1; }
+  .header-title h1 { font-size: 17px; font-weight: 600; }
+  .header-title p { font-size: 12px; color: rgba(255,255,255,0.6); margin-top: 2px; }
+  .home-btn {
+    background: rgba(255,255,255,0.14); color: #fff;
+    border: 1px solid rgba(255,255,255,0.22);
+    padding: 6px 14px; border-radius: 20px; font-size: 13px; cursor: pointer;
+    transition: all .2s; font-family: inherit; flex-shrink: 0; text-decoration: none;
+  }
+  .home-btn:hover { background: rgba(45,212,191,.25); border-color: rgba(45,212,191,.5); }
+  .home-btn:active { transform: scale(.95); }
+  .main { flex: 1; padding: 18px 14px; display: flex; flex-direction: column;
+    align-items: center; justify-content: flex-start; }
+  /* 关卡进度 */
+  .level-progress { width: 100%; max-width: 520px; display: none;
+    justify-content: space-between; margin-bottom: 18px; position: relative; }
+  .level-line { position: absolute; top: 15px; left: 20px; right: 20px; height: 3px;
+    background: rgba(255,255,255,0.15); border-radius: 2px; z-index: 1; }
+  .level-line-fill { height: 100%; background: linear-gradient(90deg, #17A797, #2DD4BF);
+    border-radius: 2px; transition: width .4s; width: 0%; box-shadow: 0 0 8px rgba(45,212,191,.6); }
+  .level-dot { width: 32px; height: 32px; border-radius: 50%;
+    background: rgba(255,255,255,0.15); color: rgba(255,255,255,0.5);
+    display: flex; align-items: center; justify-content: center;
+    font-weight: 600; font-size: 13px; position: relative; z-index: 2;
+    border: none; font-family: inherit; cursor: default; transition: all .3s; }
+  .level-dot.active { background: #2DD4BF; color: #0F2B46; animation: dotPulse 1.6s ease-in-out infinite; }
+  @keyframes dotPulse {
+    0%,100% { box-shadow: 0 0 0 4px rgba(45,212,191,.22); }
+    50% { box-shadow: 0 0 0 9px rgba(45,212,191,.38); }
+  }
+  .level-dot.done { background: linear-gradient(135deg, #17A797, #1FB8A3); color: #fff; font-size: 15px; }
+  /* 首页 */
+  .start-screen { width: 100%; max-width: 900px; }
+  .start-title { color: #fff; font-size: 25px; font-weight: 800; text-align: center;
+    margin-bottom: 10px; letter-spacing: 1px; text-shadow: 0 2px 12px rgba(45,212,191,.35); }
+  .title-bar { width: 68px; height: 5px; border-radius: 3px; margin: 0 auto 14px;
+    background: linear-gradient(90deg, #2DD4BF, #F4A261); box-shadow: 0 0 10px rgba(45,212,191,.5); }
+  .start-sub { color: rgba(255,255,255,0.55); font-size: 13px; text-align: center;
+    margin-bottom: 20px; line-height: 1.6; }
+  /* 游戏区 */
+  .game-area { display: none; width: 100%; max-width: 560px; }
+  .fade-in { animation: fadeIn .35s ease; }
+  @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+  .card-title { color: #2DD4BF; font-size: 15px; font-weight: 700; margin-bottom: 6px;
+    border-left: 3px solid #F4A261; padding-left: 9px; }
+  .question-progress { color: rgba(255,255,255,0.5); font-size: 12px; margin-bottom: 12px; }
+  .question-box {
+    position: relative; background: #F7FAFC; border-radius: 16px; padding: 20px 16px 18px;
+    margin-bottom: 14px; overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0,0,0,.35), 0 2px 6px rgba(0,0,0,.2);
+  }
+  .question-box::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px;
+    background: linear-gradient(90deg, #2DD4BF, #F4A261); }
+  .question-scene { font-size: 13px; color: #718096; margin-bottom: 8px; }
+  .question-text { font-size: 20px; font-weight: 700; color: #1E293B; line-height: 1.5; }
+  /* 知识点导航 */
+  .kp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 13px; }
+  .kp-card:last-child { grid-column: span 2; }
+  @media (max-width: 620px) { .kp-card:last-child { grid-column: auto; } }
+  .kp-card {
+    position: relative; background: linear-gradient(180deg, #FDFEFF, #F1F6FA); border: none;
+    border-radius: 16px; padding: 15px; text-align: left; cursor: pointer;
+    transition: transform .18s, box-shadow .18s; font-family: inherit; overflow: hidden;
+  }
+  .kp-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, #2DD4BF, #F4A261); }
+  .kp-card:hover { transform: translateY(-4px); box-shadow: 0 12px 28px rgba(0,0,0,.42); }
+  .kp-card:active { transform: scale(.98); }
+  .kp-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 9px; }
+  .kp-icon { width: 42px; height: 42px; border-radius: 13px; background: #0F2B46;
+    display: flex; align-items: center; justify-content: center; font-size: 21px; flex-shrink: 0; }
+  .kp-badge { background: #E6FFFA; color: #0F766E; font-size: 12px; font-weight: 800;
+    border-radius: 999px; padding: 4px 11px; }
+  .kp-card .kp-name { font-size: 17px; font-weight: 800; color: #1E293B; }
+  .kp-card .kp-desc { font-size: 12.5px; color: #718096; margin-top: 5px; line-height: 1.5; }
+  .kp-card .kp-lv { font-size: 12px; color: #0F766E; margin-top: 9px; font-weight: 700; line-height: 1.7; }
+  .kp-card .kp-go { margin-top: 10px; font-size: 12.5px; font-weight: 800; color: #F0913D;
+    display: flex; align-items: center; gap: 4px; }
+  .learn-screen { display: none; width: 100%; max-width: 560px; }
+  .learn-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 14px; }
+  .learn-page-ind { color: rgba(255,255,255,.6); font-size: 13px; font-weight: 600; }
+  .learn-card { position: relative; background: #F7FAFC; border-radius: 16px; padding: 20px 18px 18px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.35); overflow: hidden; }
+  .learn-card::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 5px;
+    background: linear-gradient(90deg, #2DD4BF, #F4A261); }
+  .lesson-title { font-size: 19px; font-weight: 800; color: #0F2B46; margin-bottom: 4px; }
+  .lesson-sub { font-size: 13px; color: #718096; margin-bottom: 12px; line-height: 1.5; }
+  .houses { display: flex; gap: 10px; margin-bottom: 12px; }
+  .house { flex: 1; border-radius: 12px; padding: 10px; min-height: 96px;
+    border: none; cursor: pointer; font-family: inherit; text-align: left;
+    transition: transform .15s, box-shadow .15s; }
+  .house:hover { transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.18); }
+  .house.wrong-target { animation: shake .4s; }
+  .house h4 { font-size: 13px; margin-bottom: 2px; }
+  .house .h-verb { font-size: 20px; font-weight: 800; }
+  .house .h-members { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 8px; min-height: 26px; }
+  .house .h-members span { background: rgba(255,255,255,.8); border-radius: 6px; padding: 2px 8px; font-size: 13px; font-weight: 700; color: #1E293B; }
+  .subj-row { display: flex; flex-wrap: wrap; gap: 8px; }
+  .subj { background: #fff; color: #1E293B; border: 2px solid #E2E8F0; border-radius: 10px;
+    padding: 8px 14px; font-size: 15px; font-weight: 700; cursor: pointer; font-family: inherit; transition: .15s; }
+  .subj:hover { border-color: #2DD4BF; transform: translateY(-2px); }
+  .subj.done { opacity: .15; pointer-events: none; }
+  .subj.sel { border-color: #F4A261; background: #FFF7E6; box-shadow: 0 0 0 3px rgba(244,162,97,.3); transform: scale(1.06); }
+  .rule-box { background: #FFFDF5; border-left: 4px solid #F4A261; border-radius: 8px;
+    padding: 10px 12px; font-size: 14px; color: #6B4E16; margin-top: 14px; line-height: 1.7; }
+  .rule-box b { color: #B45309; }
+  .demo-line { font-size: 19px; font-weight: 700; color: #1E293B; background: #fff;
+    border-radius: 10px; padding: 12px 14px; margin: 10px 0; line-height: 1.5;
+    box-shadow: inset 0 0 0 2px #E2E8F0; }
+  .demo-line .hl { color: #0F766E; }
+  .demo-line .p3v { color: #1E293B; }
+  .demo-line .p3v.hl { color: #0F766E; }
+  .demo-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+  .demo-btn { background: #E6FFFA; color: #0F766E; border: none; border-radius: 999px;
+    padding: 9px 18px; font-size: 14px; font-weight: 700; cursor: pointer; font-family: inherit; transition: .15s; }
+  .demo-btn:hover { background: #C6F6F0; transform: translateY(-1px); }
+  .demo-btn.on { background: #2DD4BF; color: #0F2B46; box-shadow: 0 0 10px rgba(45,212,191,.5); }
+  .who-tag { display: inline-block; background: #0F2B46; color: #fff; font-size: 12px;
+    border-radius: 6px; padding: 2px 8px; margin-right: 8px; vertical-align: 2px; }
+  .twin-table { width: 100%; border-collapse: collapse; margin: 10px 0; box-shadow: 0 4px 14px rgba(0,0,0,.12); }
+  .twin-table th { background: #0F2B46; color: #fff; font-size: 13px; padding: 8px 6px; }
+  .twin-table td { background: #fff; font-size: 13px; padding: 8px 6px; text-align: center;
+    color: #1E293B; border: 1px solid #E2E8F0; line-height: 1.5; }
+  .koujue { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+  .kj { flex: 1; min-width: 46%; background: linear-gradient(135deg, #0F2B46, #1A3E5F); color: #fff;
+    border-radius: 10px; padding: 10px; font-size: 14px; font-weight: 700; text-align: center; }
+  .kj span { color: #2DD4BF; }
+  .options { display: flex; flex-direction: column; gap: 10px; }
+  .option {
+    display: flex; align-items: center; gap: 12px;
+    background: #F7FAFC; border: 2px solid #E2E8F0; border-radius: 14px;
+    padding: 11px 15px; font-size: 17px; color: #1E293B; cursor: pointer;
+    transition: all .15s; font-family: inherit; text-align: left; font-weight: 600;
+  }
+  .opt-key { flex-shrink: 0; width: 28px; height: 28px; border-radius: 50%; background: #E2E8F0;
+    color: #475569; font-size: 13px; font-weight: 800;
+    display: flex; align-items: center; justify-content: center; transition: all .15s; }
+  .option:hover:not(:disabled) { border-color: #2DD4BF; transform: translateY(-2px); box-shadow: 0 6px 16px rgba(0,0,0,.25); }
+  .option.correct { background: linear-gradient(135deg, #DEF7EC, #C8F5E7); border-color: #1FB8A3; color: #046C4E; font-weight: 700; }
+  .option.correct .opt-key { background: #1FB8A3; color: #fff; }
+  .option.wrong { background: #FED7D7; border-color: #FC8181; color: #742A2A; animation: shake .4s; }
+  .option.wrong .opt-key { background: #FC8181; color: #fff; }
+  .option:disabled { cursor: default; }
+  .option:disabled:not(.correct):not(.wrong) { opacity: .55; }
+  @keyframes shake { 0%,100%{transform:translateX(0);} 25%{transform:translateX(-8px);} 75%{transform:translateX(8px);} }
+  .feedback { min-height: 44px; margin-top: 12px; font-size: 15px; font-weight: 600; }
+  .feedback.good { color: #2DD4BF; }
+  .feedback.bad { color: #FC8181; }
+  .btn-row { display: flex; gap: 10px; justify-content: center; margin-top: 14px; }
+  .btn { border: none; border-radius: 999px; padding: 12px 26px; font-size: 15px;
+    font-weight: 700; cursor: pointer; transition: .15s; font-family: inherit; }
+  .btn-primary { background: #2DD4BF; color: #0F2B46; box-shadow: 0 4px 16px rgba(45,212,191,.35); }
+  .btn-primary:hover { background: #20c0ab; transform: translateY(-2px); box-shadow: 0 6px 20px rgba(45,212,191,.45); }
+  .btn-secondary { background: rgba(255,255,255,0.12); color: #fff; border: 1px solid rgba(255,255,255,0.25); }
+  .btn-secondary:hover { background: rgba(255,255,255,0.2); }
+  /* 跑酷关 */
+  .parkour-track { position: relative; height: 64px; margin-bottom: 10px; }
+  .track-line { position: absolute; bottom: 26px; left: 0; right: 0; height: 4px;
+    background: linear-gradient(90deg, rgba(45,212,191,.8), rgba(255,255,255,.15)); border-radius: 2px; }
+  .runner { position: absolute; bottom: 26px; left: 0%; font-size: 30px;
+    transition: left .35s ease; z-index: 2; animation: runBob .45s ease-in-out infinite alternate; }
+  @keyframes runBob { from { transform: translateY(10px); } to { transform: translateY(3px); } }
+  .flag { position: absolute; bottom: 26px; right: 0%; font-size: 26px;
+    animation: flagWave 1s ease-in-out infinite alternate; }
+  @keyframes flagWave { from { transform: translateY(9px) rotate(-7deg); } to { transform: translateY(9px) rotate(7deg); } }
+  .parkour-hud { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+  .parkour-goal { color: #fff; font-size: 16px; font-weight: 700; }
+  .hearts { font-size: 16px; }
+  .sentence-slots { background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 10px; padding: 10px 12px; margin-bottom: 12px; min-height: 52px;
+    display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+  .sentence-slots .placeholder { color: rgba(255,255,255,0.45); font-size: 13px; }
+  .slot-word { background: #2DD4BF; color: #0F2B46; border-radius: 8px; padding: 5px 10px;
+    font-size: 16px; font-weight: 700; box-shadow: 0 0 10px rgba(45,212,191,.4); }
+  .sentence-words { display: flex; flex-wrap: wrap; gap: 8px; }
+  .word { background: #F7FAFC; color: #1E293B; border-radius: 10px; padding: 9px 14px;
+    font-size: 16px; font-weight: 600; cursor: pointer; transition: .15s; font-family: inherit; border: 2px solid #E2E8F0; }
+  .word:hover { border-color: #2DD4BF; transform: translateY(-2px); }
+  .word.used { opacity: .25; pointer-events: none; }
+  .word.wrong-pick { background: #FED7D7; border-color: #FC8181; animation: shake .4s; }
+  .demo-btn.wrong-pick { background: #FED7D7; border-color: #FC8181; color: #742A2A; animation: shake .4s; }
+  /* 撒彩纸 */
+  .confetti { position: fixed; z-index: 99; pointer-events: none; width: 9px; height: 9px; opacity: 1; }
+  @keyframes confettiFall {
+    0% { transform: translate(0, 0) rotate(0deg); opacity: 1; }
+    100% { transform: translate(var(--dx, 0px), var(--dy, 120px)) rotate(560deg); opacity: 0; }
+  }
+  /* 结果页 */
+  .result-screen { display: none; width: 100%; max-width: 520px; text-align: center; }
+  .result-trophy { font-size: 64px; margin-bottom: 8px; animation: popIn .55s cubic-bezier(.34,1.56,.64,1); }
+  @keyframes popIn { 0% { transform: scale(.2); opacity: 0; } 70% { transform: scale(1.18); opacity: 1; } 100% { transform: scale(1); } }
+  .result-title { color: #fff; font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+  .result-sub { color: rgba(255,255,255,0.6); font-size: 14px; margin-bottom: 16px; }
+  .wrong-box { background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 14px; padding: 14px 16px; text-align: left; margin-bottom: 18px;
+    max-height: 300px; overflow-y: auto; }
+  .wrong-box h3 { color: #FCD9B6; font-size: 14px; margin-bottom: 10px; }
+  .wrong-item { border-bottom: 1px solid rgba(255,255,255,0.08); padding: 8px 0; }
+  .wrong-item .q { color: rgba(255,255,255,0.85); font-size: 14px; margin-bottom: 3px; }
+  .wrong-item .a { color: #2DD4BF; font-size: 14px; font-weight: 700; margin-bottom: 2px; }
+  .wrong-item .e { color: rgba(255,255,255,0.5); font-size: 12px; }
+  .result-btns { display: flex; gap: 10px; justify-content: center; flex-wrap: wrap; }
+  </style>
+</head>
+<body>
+<div class="header">
+  <div class="logo-area">🎓</div>
+  <div class="header-title">
+    <h1>Unit 4 · 语法专项 2 闯关</h1>
+    <p>like / Would you like / Can I have 辨析 · 先学知识点，再闯关练习</p>
+  </div>
+  <button class="home-btn" id="btnHeaderBack" type="button">← 返回</button>
+</div>
+
+<div class="main">
+  <!-- 关卡进度点 -->
+  <div class="level-progress" id="levelProgress">
+    <div class="level-line"><div class="level-line-fill" id="levelLineFill"></div></div>
+    <button class="level-dot" id="dot1">1</button><button class="level-dot" id="dot2">2</button>
+    <button class="level-dot" id="dot3">3</button><button class="level-dot" id="dot4">4</button>
+    <button class="level-dot" id="dot5">5</button><button class="level-dot" id="dot6">6</button>
+    <button class="level-dot" id="dot7">7</button><button class="level-dot" id="dot8">8</button>
+  </div>
+
+  <!-- 首页：知识点导航 -->
+  <div class="start-screen" id="startScreen">
+    <div class="start-title">Unit 4 知识点导航</div>
+    <div class="title-bar"></div>
+    <div class="start-sub">点开知识点先「学一学」，学完点「🎮 去练一练」闯对应的关 · 答错了可以再试，做对了才过关</div>
+    <div class="kp-grid" id="kpGrid"></div>
+  </div>
+
+  <!-- 知识点学习页 -->
+  <div class="learn-screen" id="learnScreen">
+    <div class="learn-head">
+      <button class="btn btn-secondary" id="btnLearnBack">← 返回知识点</button>
+      <div class="learn-page-ind" id="learnPageInd"></div>
+    </div>
+    <div id="learnArea"></div>
+    <div class="btn-row" id="learnBtnRow" style="margin-top:14px;flex-wrap:wrap;"></div>
+  </div>
+
+  <!-- 游戏区 -->
+  <div class="game-area" id="gameArea"></div>
+
+  <!-- 结果页 -->
+  <div class="result-screen" id="resultScreen">
+    <div class="result-trophy" id="resultTrophy">🏆</div>
+    <div class="result-title" id="resultTitle"></div>
+    <div class="result-sub" id="resultSubtitle"></div>
+    <div class="wrong-box" id="wrongBox" style="display:none;">
+      <h3>📌 错题回顾</h3>
+      <div id="wrongList"></div>
+    </div>
+    <div class="result-btns">
+      <button class="btn btn-secondary" id="btnReplay">🔁 重玩本关</button>
+      <button class="btn btn-primary" id="btnNext">下一关 →</button>
+      <button class="btn btn-secondary" id="btnHome">⬅️ 返回知识点</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ================= 题库 ================= */
+  var LEVELS = [
+    { no: 1, name: "like 家族分家", desc: "like 还是 likes？先分清三单", per: 10,
+      bank: [
+        { text: "I ______ apples.", options: ["like", "likes", "am like"], answer: 0, explain: "主语 I 是非三单，用 like" },
+        { text: "She ______ chocolate.", options: ["likes", "like", "is like"], answer: 0, explain: "She 是三单，like 要加 s" },
+        { text: "Jim ______ bananas.", options: ["likes", "like", "liking"], answer: 0, explain: "Jim 是一个名字，三单" },
+        { text: "They ______ beans.", options: ["like", "likes", "are like"], answer: 0, explain: "They 是非三单" },
+        { text: "Gracie ______ cake.", options: ["likes", "like"], answer: 0, explain: "Gracie 是一个名字，三单" },
+        { text: "We ______ burgers.", options: ["like", "likes", "is like"], answer: 0, explain: "We 是非三单" },
+        { text: "You ______ oranges.", options: ["like", "likes"], answer: 0, explain: "You 是非三单" },
+        { text: "Jenny ______ grapes.", options: ["likes", "like"], answer: 0, explain: "Jenny 是三单" },
+        { text: "Mum and Dad ______ water.", options: ["like", "likes", "is like"], answer: 0, explain: "Mum and Dad 是两个人，非三单" },
+        { text: "Jim and Jenny ______ mangoes.", options: ["like", "likes"], answer: 0, explain: "两个人是非三单" },
+        { text: "He ______ ice cream.", options: ["likes", "like", "am like"], answer: 0, explain: "He 是三单" },
+        { text: "Jenny ______ sausages.", options: ["likes", "like"], answer: 0, explain: "Jenny 是三单" },
+        { text: "We ______ salad.", options: ["like", "likes"], answer: 0, explain: "We 是非三单" },
+        { text: "She ______ bread.", options: ["likes", "like", "is like"], answer: 0, explain: "She 是三单" },
+        { text: "I ______ chocolate.", options: ["like", "likes"], answer: 0, explain: "I 是非三单" },
+        { text: "Jim ______ meatballs.", options: ["likes", "like"], answer: 0, explain: "Jim 是三单" },
+        { text: "He ______ fruit.", options: ["likes", "like"], answer: 0, explain: "He 是三单，like 要加 s" },
+        { text: "Gracie ______ chicken.", options: ["likes", "like", "is like"], answer: 0, explain: "Gracie 是一个名字，三单" },
+        { text: "They ______ juice.", options: ["like", "likes"], answer: 0, explain: "They 是非三单" },
+        { text: "I ______ bread.", options: ["like", "likes", "am like"], answer: 0, explain: "I 是非三单" },
+        { text: "We ______ grapes.", options: ["like", "likes", "are like"], answer: 0, explain: "We 是非三单" },
+        { text: "She ______ water.", options: ["likes", "like"], answer: 0, explain: "She 是三单，like 要加 s" },
+        { text: "Jim ______ oranges.", options: ["likes", "like", "is like"], answer: 0, explain: "Jim 是一个名字，三单" },
+        { text: "You ______ beans.", options: ["like", "likes"], answer: 0, explain: "You 是非三单" },
+        { text: "Jenny ______ mangoes.", options: ["likes", "like"], answer: 0, explain: "Jenny 是三单" },
+        { text: "Mum and Dad ______ salad.", options: ["like", "likes", "are like"], answer: 0, explain: "Mum and Dad 是两个人，非三单" },
+        { text: "He ______ bananas.", options: ["likes", "like"], answer: 0, explain: "He 是三单" },
+        { text: "I ______ ice cream.", options: ["like", "likes", "am like"], answer: 0, explain: "I 是非三单" },
+        { text: "They ______ lemonade.", options: ["like", "likes"], answer: 0, explain: "They 是非三单" },
+        { text: "Gracie ______ meat.", options: ["likes", "like", "is like"], answer: 0, explain: "Gracie 是一个名字，三单" },
+      ] },
+    { no: 2, name: "否定与疑问", desc: "don't / doesn't like 和 Do / Does", per: 10,
+      bank: [
+        { text: "He ______ grapes.（否定）", options: ["doesn't like", "don't like", "not like"], answer: 0, explain: "he 是三单，否定用 doesn't like" },
+        { text: "We ______ sausages.（否定）", options: ["don't like", "doesn't like", "not like"], answer: 0, explain: "we 是非三单，否定用 don't like" },
+        { text: "I ______ burgers.（否定）", options: ["don't like", "doesn't like"], answer: 0, explain: "I 是非三单" },
+        { text: "She ______ bread.（否定）", options: ["doesn't like", "don't like"], answer: 0, explain: "she 是三单" },
+        { text: "They ______ meatballs.（否定）", options: ["don't like", "doesn't like"], answer: 0, explain: "they 是非三单" },
+        { text: "______ you like mangoes?", options: ["Do", "Does", "Are"], answer: 0, explain: "you 是非三单，疑问用 Do" },
+        { text: "______ Jenny like juice?", options: ["Does", "Do", "Is"], answer: 0, explain: "Jenny 是三单，疑问用 Does" },
+        { text: "— Do you like ice cream? — Yes, I ______.", options: ["do", "does", "am"], answer: 0, explain: "Do 问句用 do 回答" },
+        { text: "— Does Jim like beans? — No, he ______.", options: ["doesn't", "don't"], answer: 0, explain: "Does 问句否定回答 doesn't" },
+        { text: "______ Jim and Jenny like apples?", options: ["Do", "Does"], answer: 0, explain: "两个人是非三单，用 Do" },
+        { text: "______ she like chocolate?", options: ["Does", "Do"], answer: 0, explain: "she 三单用 Does" },
+        { text: "They ______ like lemonade.（否定）", options: ["don't", "doesn't"], answer: 0, explain: "they 非三单用 don't" },
+        { text: "Gracie ______ like sausages.（否定）", options: ["doesn't", "don't"], answer: 0, explain: "Gracie 三单用 doesn't" },
+        { text: "— Do they like bread? — Yes, they ______.", options: ["do", "does"], answer: 0, explain: "Do 问句用 do 回答" },
+        { text: "We ______ like salad.（否定）", options: ["don't", "doesn't"], answer: 0, explain: "we 非三单用 don't" },
+        { text: "— Does she like cake? — Yes, she ______.", options: ["does", "do"], answer: 0, explain: "Does 问句肯定回答 does" },
+        { text: "Jenny ______ (not) lemonade.", options: ["doesn't like", "don't like", "not like"], answer: 0, explain: "Jenny 是三单，否定用 doesn't like" },
+        { text: "We ______ (not) chicken.", options: ["don't like", "doesn't like"], answer: 0, explain: "we 是非三单，否定用 don't like" },
+        { text: "Gracie ______ (not) oranges.", options: ["doesn't like", "don't like", "not like"], answer: 0, explain: "Gracie 是三单，否定用 doesn't like" },
+        { text: "I ______ (not) salad.", options: ["don't like", "doesn't like"], answer: 0, explain: "I 是非三单，否定用 don't like" },
+        { text: "They ______ (not) bread.", options: ["don't like", "doesn't like"], answer: 0, explain: "they 是非三单，否定用 don't like" },
+        { text: "______ Gracie like fruit?", options: ["Does", "Do"], answer: 0, explain: "Gracie 是三单，疑问用 Does" },
+        { text: "______ you like bread?", options: ["Do", "Does"], answer: 0, explain: "you 是非三单，疑问用 Do" },
+        { text: "______ Jim and Jenny like salad?", options: ["Do", "Does"], answer: 0, explain: "两个人是非三单，用 Do" },
+        { text: "— Does Jenny like mangoes? — Yes, she ______.", options: ["does", "do"], answer: 0, explain: "Does 问句肯定回答 does" },
+        { text: "— Do they like chicken? — No, they ______.", options: ["don't", "doesn't"], answer: 0, explain: "Do 问句否定回答 don't" },
+        { text: "— Do you like water? — Yes, I ______.", options: ["do", "does"], answer: 0, explain: "Do 问句用 do 回答" },
+        { text: "— Does Jim like grapes? — No, he ______.", options: ["doesn't", "don't"], answer: 0, explain: "Does 问句否定回答 doesn't" },
+        { text: "She ______ like juice.（否定）", options: ["doesn't", "don't"], answer: 0, explain: "she 是三单用 doesn't" },
+        { text: "— Does Gracie like meatballs? — Yes, she ______.", options: ["does", "do"], answer: 0, explain: "Does 问句肯定回答 does" },
+      ] },
+    { no: 3, name: "Would 还是 Do？", desc: "问想要用 Would，问喜好用 Do", per: 10,
+      bank: [
+        { text: "______ you like some juice?", options: ["Would", "Do", "Does"], answer: 0, explain: "问你现在想不想要，用 Would" },
+        { text: "______ you like juice?", options: ["Do", "Would", "Does"], answer: 0, explain: "问平时的喜好，用 Do" },
+        { text: "______ you like a banana?", options: ["Would", "Do", "Does"], answer: 0, explain: "递东西问你想要吗，用 Would" },
+        { text: "______ you like bananas?", options: ["Do", "Would", "Does"], answer: 0, explain: "问平时的喜好，用 Do" },
+        { text: "______ Jenny like chocolate?", options: ["Does", "Do", "Would"], answer: 0, explain: "Jenny 是三单，问喜好用 Does" },
+        { text: "______ they like sausages?", options: ["Do", "Does", "Would"], answer: 0, explain: "they 非三单，问喜好用 Do" },
+        { text: "______ you like some cake?", options: ["Would", "Do", "Does"], answer: 0, explain: "问你想不想要蛋糕，用 Would" },
+        { text: "______ Gracie like ice cream?", options: ["Does", "Do", "Would"], answer: 0, explain: "Gracie 是三单，用 Does" },
+        { text: "______ you like some water?", options: ["Would", "Do", "Does"], answer: 0, explain: "问你想不想要水，用 Would" },
+        { text: "______ Jim and Jenny like burgers?", options: ["Do", "Does", "Would"], answer: 0, explain: "两个人是非三单，用 Do" },
+        { text: "______ he like bread?", options: ["Does", "Do", "Would"], answer: 0, explain: "he 是三单，用 Does" },
+        { text: "______ you like some beans, please?", options: ["Would", "Do", "Does"], answer: 0, explain: "句尾有 please，问想不想要，用 Would" },
+        { text: "______ you like apples?", options: ["Do", "Would", "Does"], answer: 0, explain: "问平时的喜好，用 Do" },
+        { text: "______ she like grapes?", options: ["Does", "Do", "Would"], answer: 0, explain: "she 是三单，用 Does" },
+        { text: "______ you like some chocolate, please?", options: ["Would", "Do", "Does"], answer: 0, explain: "句尾有 please，用 Would" },
+        { text: "______ we like oranges?", options: ["Do", "Does", "Would"], answer: 0, explain: "we 非三单，用 Do" },
+        { text: "______ you like some lemonade?", options: ["Would", "Do"], answer: 0, explain: "问你想不想要柠檬水，用 Would" },
+        { text: "______ you like an ice cream?", options: ["Would", "Do", "Does"], answer: 0, explain: "问你现在想不想要，用 Would" },
+        { text: "______ you like salad?", options: ["Do", "Would", "Does"], answer: 0, explain: "问平时的喜好，用 Do" },
+        { text: "______ you like chicken?", options: ["Do", "Would"], answer: 0, explain: "问平时的喜好，用 Do" },
+        { text: "______ Jim like oranges?", options: ["Does", "Do", "Would"], answer: 0, explain: "Jim 是三单，问喜好用 Does" },
+        { text: "______ she like bread?", options: ["Does", "Do"], answer: 0, explain: "she 是三单，用 Does" },
+        { text: "______ they like grapes?", options: ["Do", "Does"], answer: 0, explain: "they 是非三单，用 Do" },
+        { text: "______ we like fruit?", options: ["Do", "Does", "Would"], answer: 0, explain: "we 是非三单，用 Do" },
+        { text: "______ you like some meatballs?", options: ["Would", "Do"], answer: 0, explain: "问你想不想要，用 Would" },
+        { text: "______ Jenny like juice?", options: ["Does", "Do", "Would"], answer: 0, explain: "Jenny 是三单，用 Does" },
+        { text: "______ you like some fruit, please?", options: ["Would", "Do", "Does"], answer: 0, explain: "句尾有 please，问想不想要，用 Would" },
+        { text: "______ they like chocolate?", options: ["Do", "Does", "Would"], answer: 0, explain: "they 是非三单，用 Do" },
+        { text: "______ he like water?", options: ["Does", "Do"], answer: 0, explain: "he 是三单，用 Does" },
+        { text: "______ you like burgers?", options: ["Do", "Would", "Does"], answer: 0, explain: "问平时的喜好，用 Do" },
+      ] },
+    { no: 4, name: "递东西的艺术", desc: "Would you like...? 怎么回答", per: 10,
+      bank: [
+        { text: "— Would you like a banana? —（想要）______", options: ["Yes, please.", "Yes, I do.", "Yes, I would."], answer: 0, explain: "递东西答 Yes, please.（不说 Yes, I would）" },
+        { text: "— Would you like some juice? —（不想要）______", options: ["No, thank you.", "No, I don't.", "No, I haven't."], answer: 0, explain: "礼貌拒绝说 No, thank you." },
+        { text: "— Do you like chocolate? —（喜欢）______", options: ["Yes, I do.", "Yes, please.", "Yes, I would."], answer: 0, explain: "Do 问喜好，答 do" },
+        { text: "— Do you like beans? —（不喜欢）______", options: ["No, I don't.", "No, thank you.", "No, please."], answer: 0, explain: "Do 问句否定回答 don't" },
+        { text: "— Would you like an ice cream? —（想要）______", options: ["Yes, please.", "Yes, I do."], answer: 0, explain: "递东西答 Yes, please." },
+        { text: "— Would you like some cake? —（不想要）______", options: ["No, thank you.", "No, I don't."], answer: 0, explain: "礼貌拒绝 No, thank you." },
+        { text: "— Do you like sausages? —（喜欢）______", options: ["Yes, I do.", "Yes, please."], answer: 0, explain: "问喜好答 do" },
+        { text: "— Would you like some lemonade? —（想要）______", options: ["Oh, yes, please.", "Oh, yes, I do."], answer: 0, explain: "开心地接受：Oh, yes, please." },
+        { text: "— Do you like water? —（喜欢）______", options: ["Yes, I do.", "Yes, please."], answer: 0, explain: "问喜好答 do" },
+        { text: "— Would you like a mango? —（不想要）______", options: ["No, thank you.", "No, I don't."], answer: 0, explain: "递东西拒绝答 thank you" },
+        { text: "— Would you like some bread? —（想要）______", options: ["Yes, please.", "Yes, I do."], answer: 0, explain: "递东西答 please" },
+        { text: "— Do you like ice cream? —（喜欢）______", options: ["Yes, I do.", "Yes, please."], answer: 0, explain: "问喜好答 do" },
+        { text: "— Would you like some fruit? —（不想要）______", options: ["No, thank you.", "No, I don't."], answer: 0, explain: "递东西拒绝答 thank you" },
+        { text: "— Do you like burgers? —（不喜欢）______", options: ["No, I don't.", "No, thank you."], answer: 0, explain: "问喜好答 don't" },
+        { text: "— Would you like some meatballs? —（想要）______", options: ["Yes, please.", "Yes, I do."], answer: 0, explain: "递东西答 please" },
+        { text: "— Would you like some beans? —（不想要）______", options: ["No, thank you.", "Yes, I do."], answer: 0, explain: "递东西拒绝答 thank you" },
+        { text: "— Would you like some chicken? —（想要）______", options: ["Yes, please.", "Yes, I do."], answer: 0, explain: "递东西答 Yes, please." },
+        { text: "— Would you like some meat? —（不想要）______", options: ["No, thank you.", "No, I don't."], answer: 0, explain: "礼貌拒绝 No, thank you." },
+        { text: "— Would you like some fruit? —（想要）______", options: ["Oh, yes, please.", "Oh, yes, I do."], answer: 0, explain: "开心地接受：Oh, yes, please." },
+        { text: "— Do you like bananas? —（喜欢）______", options: ["Yes, I do.", "Yes, please."], answer: 0, explain: "问喜好答 do" },
+        { text: "— Do you like salad? —（不喜欢）______", options: ["No, I don't.", "No, thank you."], answer: 0, explain: "问喜好否定回答 don't" },
+        { text: "— Do you like chocolate? —（喜欢）______", options: ["Yes, I do.", "Yes, please."], answer: 0, explain: "问喜好答 do" },
+        { text: "— Would you like a burger? —（想要）______", options: ["Yes, please.", "Yes, I would."], answer: 0, explain: "递东西答 Yes, please.（不说 Yes, I would）" },
+        { text: "— Would you like an apple? —（不想要）______", options: ["No, thank you.", "No, I don't."], answer: 0, explain: "礼貌拒绝 No, thank you." },
+        { text: "— Would you like some bread? —（想要）______", options: ["Yes, please.", "Yes, I do."], answer: 0, explain: "递东西答 please" },
+        { text: "— Do you like mangoes? —（不喜欢）______", options: ["No, I don't.", "No, thank you."], answer: 0, explain: "问喜好否定回答 don't" },
+        { text: "— Do you like sausages? —（喜欢）______", options: ["Yes, I do.", "Yes, please."], answer: 0, explain: "问喜好答 do" },
+        { text: "— Would you like some salad? —（不想要）______", options: ["No, thank you.", "No, I don't."], answer: 0, explain: "递东西拒绝答 thank you" },
+        { text: "Would you like a banana? 的回答，哪句是对的？", options: ["Yes, please.", "Yes, I do.", "Yes, I am."], answer: 0, explain: "Would 问想不想要，答 please / thank you" },
+        { text: "Would you like some water? 的回答，哪句是对的？", options: ["No, thank you.", "No, I don't.", "No, please."], answer: 0, explain: "礼貌拒绝说 No, thank you." },
+      ] },
+    { no: 5, name: "Can I have 点餐台", desc: "礼貌要东西 + can 用原形", per: 10,
+      bank: [
+        { text: "______ some beans, please?", options: ["Can I have", "Do I like", "Would I like"], answer: 0, explain: "自己想要东西问 Can I have...?" },
+        { text: "Can I ______ an apple, please?", options: ["have", "has", "having"], answer: 0, explain: "can 后面动词用原形" },
+        { text: "顾客要东西，店员同意说：______", options: ["Yes. Here you are.", "Yes, I do.", "Here are you."], answer: 0, explain: "同意说 Here you are（给你）" },
+        { text: "店员没有这个东西时说：______", options: ["I'm sorry. I haven't got any...", "I'm sorry. I don't like...", "I'm sorry. I haven't got some..."], answer: 0, explain: "没有说 I haven't got any..." },
+        { text: "______ we have some cake, please?", options: ["Can", "Do", "Are"], answer: 0, explain: "我们一起要用 Can we have...?" },
+        { text: "Can I have ______ orange, please?", options: ["an", "a", "some"], answer: 0, explain: "orange 元音开头用 an" },
+        { text: "Can I have ______ bananas, please?", options: ["some", "a", "an"], answer: 0, explain: "复数用 some" },
+        { text: "Can I have ______ water, please?", options: ["some", "an"], answer: 0, explain: "water 不可数，用 some" },
+        { text: "— Can I have some juice, please? — ______", options: ["Sure. Here you are.", "Yes, I do.", "Yes, please."], answer: 0, explain: "店员同意：Sure. Here you are." },
+        { text: "哪句是对的？", options: ["Can I have some bread?", "Can I has some bread?"], answer: 0, explain: "can 后面用原形 have" },
+        { text: "要东西要有礼貌，句尾要加：______", options: ["please", "thank you", "sorry"], answer: 0, explain: "礼貌用 please" },
+        { text: "— Can I have some chocolate, please? —（店员没有）______", options: ["I'm sorry. I haven't got any chocolate.", "No, thank you."], answer: 0, explain: "没有该商品：I haven't got any..." },
+        { text: "Can we ______ some sausages, please?", options: ["have", "has"], answer: 0, explain: "can 后面动词原形" },
+        { text: "— Here you are. — 你应该说：______", options: ["Thank you.", "Yes, please.", "Here you are."], answer: 0, explain: "接过东西要道谢" },
+        { text: "— Can I have a burger, please? —（有）______", options: ["Yes. Here you are.", "Yes, I would."], answer: 0, explain: "同意给：Here you are." },
+        { text: "— Can I have some grapes, please? — \"I'm sorry. I ______ got any grapes.\"", options: ["haven't", "hasn't", "don't"], answer: 0, explain: "I 后面用 haven't got" },
+        { text: "Can I have an ice cream, ______?", options: ["please", "thanks", "sorry"], answer: 0, explain: "要东西句尾别忘了 please" },
+        { text: "Can I have ______ banana, please?", options: ["a", "an", "some"], answer: 0, explain: "banana 辅音开头用 a" },
+        { text: "Can I have ______ meat, please?", options: ["some", "a", "an"], answer: 0, explain: "meat 不可数，用 some" },
+        { text: "______ I have some sausages, please?", options: ["Can", "Do", "Would"], answer: 0, explain: "自己想要东西，用 Can I have...?" },
+        { text: "Can ______ have some chocolate, please?", options: ["we", "I"], answer: 0, explain: "我们（we）一起要用 Can we have...?" },
+        { text: "— Can we have some lemonade, please? — ______", options: ["Sure. Here you are.", "Yes, I do.", "Yes, please."], answer: 0, explain: "店员同意：Sure. Here you are." },
+        { text: "— Can I have some bread, please? —（店员没有面包）______", options: ["I'm sorry. I haven't got any bread.", "No, thank you.", "Sorry, I don't like bread."], answer: 0, explain: "没有该商品：I haven't got any..." },
+        { text: "Can Jim ______ some juice, please?", options: ["have", "has"], answer: 0, explain: "can 后面动词用原形" },
+        { text: "哪句是对的？", options: ["Can I have some water, please?", "Can I has some water, please?", "Can I having some water, please?"], answer: 0, explain: "can 后面用原形 have" },
+        { text: "— Can I have some grapes, please? —（店员有）______", options: ["Yes. Here you are.", "Yes, I would.", "Here are you."], answer: 0, explain: "同意给：Here you are." },
+        { text: "礼貌要东西的句子，最后别忘了说：______", options: ["please", "like", "do"], answer: 0, explain: "礼貌用 please" },
+        { text: "接过店员递来的果汁，要说：______", options: ["Thank you.", "Yes, I do.", "Here you are."], answer: 0, explain: "接过东西要道谢" },
+        { text: "Can we have ______ fruit, please?", options: ["some", "a", "an"], answer: 0, explain: "fruit 不可数，用 some" },
+        { text: "— Can I have some chocolate? — \"I'm sorry. I ______ got any chocolate.\"", options: ["haven't", "hasn't", "don't"], answer: 0, explain: "I 后面用 haven't got" },
+      ] },
+    { no: 6, name: "全家福混战", desc: "like 家族 + Would / Can 全混着选", per: 10,
+      bank: [
+        { text: "______ you like some juice?", options: ["Would", "Do", "Does"], answer: 0, explain: "问想不想要，用 Would" },
+        { text: "______ you like burgers?", options: ["Do", "Would", "Does"], answer: 0, explain: "问喜好，用 Do" },
+        { text: "She ______ chocolate.", options: ["likes", "like", "is like"], answer: 0, explain: "she 是三单，likes 带 s" },
+        { text: "______ I have some beans, please?", options: ["Can", "Do", "Would"], answer: 0, explain: "自己想要东西，用 Can I have" },
+        { text: "They ______ like sausages.", options: ["don't", "doesn't", "not"], answer: 0, explain: "they 非三单，否定用 don't" },
+        { text: "______ Jenny like mangoes?", options: ["Does", "Do", "Would"], answer: 0, explain: "Jenny 三单，疑问用 Does" },
+        { text: "— Would you like a banana? — ______", options: ["Yes, please.", "Yes, I do.", "Yes, I would."], answer: 0, explain: "递东西答 Yes, please." },
+        { text: "We ______ cake.", options: ["like", "likes"], answer: 0, explain: "we 非三单用 like" },
+        { text: "— Do you like grapes? — No, I ______.", options: ["don't", "doesn't", "do"], answer: 0, explain: "Do 问句否定回答 don't" },
+        { text: "______ we have some bread, please?", options: ["Can", "Do", "Are"], answer: 0, explain: "一起要东西用 Can we have" },
+        { text: "Jim ______ ice cream.（否定）", options: ["doesn't like", "don't like", "not like"], answer: 0, explain: "Jim 三单，否定用 doesn't like" },
+        { text: "______ you like some water?", options: ["Would", "Do", "Does"], answer: 0, explain: "问想不想要，用 Would" },
+        { text: "— Can I have an orange, please? — ______", options: ["Sure. Here you are.", "Yes, I do.", "Yes, please."], answer: 0, explain: "店员同意：Here you are." },
+        { text: "He ______ bread.（否定）", options: ["doesn't like", "don't like"], answer: 0, explain: "he 三单，否定用 doesn't like" },
+        { text: "______ they like meatballs?", options: ["Do", "Does", "Would"], answer: 0, explain: "they 非三单，用 Do" },
+        { text: "— Would you like some cake? — No, ______.", options: ["thank you", "I don't", "I doesn't"], answer: 0, explain: "礼貌拒绝说 No, thank you." },
+        { text: "Gracie ______ bananas.", options: ["likes", "like"], answer: 0, explain: "Gracie 三单用 likes" },
+        { text: "______ he like chicken?", options: ["Does", "Do", "Would"], answer: 0, explain: "he 三单用 Does" },
+        { text: "— Do you like apples? — Yes, I ______.", options: ["do", "does", "please"], answer: 0, explain: "Do 问句肯定回答 do" },
+        { text: "______ you like some fruit, please?", options: ["Would", "Do", "Does"], answer: 0, explain: "句尾有 please，用 Would" },
+        { text: "I ______ mangoes.", options: ["like", "likes", "am like"], answer: 0, explain: "I 是非三单，用 like" },
+        { text: "______ she like fruit?", options: ["Does", "Do", "Would"], answer: 0, explain: "she 是三单用 Does" },
+        { text: "— Would you like some chicken? — Yes, ______.", options: ["please", "I do", "I would"], answer: 0, explain: "递东西答 Yes, please." },
+        { text: "Can I ______ some salad, please?", options: ["have", "has", "having"], answer: 0, explain: "can 后面动词用原形" },
+        { text: "They ______ like chocolate.（否定）", options: ["don't", "doesn't"], answer: 0, explain: "they 非三单用 don't" },
+        { text: "______ you like some grapes?", options: ["Would", "Do", "Does"], answer: 0, explain: "问想不想要，用 Would" },
+        { text: "— Do you like bread? — Yes, I ______.", options: ["do", "does", "please"], answer: 0, explain: "Do 问句肯定回答 do" },
+        { text: "Jenny ______ lemonade.", options: ["likes", "like", "is like"], answer: 0, explain: "Jenny 是三单用 likes" },
+        { text: "— Can I have a burger, please? — ______", options: ["Sure. Here you are.", "Yes, I do.", "Yes, please."], answer: 0, explain: "店员同意：Here you are." },
+        { text: "He ______ like meatballs.（否定）", options: ["doesn't", "don't"], answer: 0, explain: "he 三单用 doesn't" },
+        { text: "______ they like juice?", options: ["Do", "Does", "Would"], answer: 0, explain: "they 非三单用 Do" },
+        { text: "— Would you like an apple? — No, ______.", options: ["thank you", "I don't", "I do"], answer: 0, explain: "礼貌拒绝说 No, thank you." },
+        { text: "We ______ ice cream.", options: ["like", "likes", "are like"], answer: 0, explain: "we 非三单用 like" },
+        { text: "______ Gracie like water?", options: ["Does", "Do", "Would"], answer: 0, explain: "Gracie 三单用 Does" },
+        { text: "— Do Jim and Jenny like sausages? — No, they ______.", options: ["don't", "doesn't"], answer: 0, explain: "Do 问句否定回答 don't" },
+        { text: "Can we ______ some chicken, please?", options: ["have", "has"], answer: 0, explain: "can 后面动词原形" },
+      ] },
+    { no: 7, name: "连词成句跑酷", desc: "点对一个词，跑一步 🏃", per: 10, runner: true,
+      bank: [
+        { chinese: "你想要一些果汁吗？", words: ["Would", "you", "like", "some", "juice", "?"], answer: "Would you like some juice ?" },
+        { chinese: "我可以要一些豆子吗？", words: ["Can", "I", "have", "some", "beans", "please", "?"], answer: "Can I have some beans please ?" },
+        { chinese: "我喜欢香蕉。", words: ["I", "like", "bananas", "."], answer: "I like bananas ." },
+        { chinese: "她喜欢巧克力。", words: ["She", "likes", "chocolate", "."], answer: "She likes chocolate ." },
+        { chinese: "他们不喜欢肉丸。", words: ["They", "don't", "like", "meatballs", "."], answer: "They don't like meatballs ." },
+        { chinese: "他不喜欢面包。", words: ["He", "doesn't", "like", "bread", "."], answer: "He doesn't like bread ." },
+        { chinese: "你喜欢葡萄吗？", words: ["Do", "you", "like", "grapes", "?"], answer: "Do you like grapes ?" },
+        { chinese: "她喜欢什么？", words: ["What", "does", "she", "like", "?"], answer: "What does she like ?" },
+        { chinese: "你想要一些水吗？", words: ["Would", "you", "like", "some", "water", "?"], answer: "Would you like some water ?" },
+        { chinese: "给你。", words: ["Here", "you", "are", "."], answer: "Here you are ." },
+        { chinese: "我们可以要一些蛋糕吗？", words: ["Can", "we", "have", "some", "cake", "please", "?"], answer: "Can we have some cake please ?" },
+        { chinese: "你喜欢汉堡吗？", words: ["Do", "you", "like", "burgers", "?"], answer: "Do you like burgers ?" },
+        { chinese: "我可以要一个汉堡吗？", words: ["Can", "I", "have", "a", "burger", "please", "?"], answer: "Can I have a burger please ?" },
+        { chinese: "你喜欢芒果吗？", words: ["Do", "you", "like", "mangoes", "?"], answer: "Do you like mangoes ?" },
+        { chinese: "吉姆喜欢橙子。", words: ["Jim", "likes", "oranges", "."], answer: "Jim likes oranges ." },
+        { chinese: "我们不喜欢沙拉。", words: ["We", "don't", "like", "salad", "."], answer: "We don't like salad ." },
+        { chinese: "她喜欢鸡肉吗？", words: ["Does", "she", "like", "chicken", "?"], answer: "Does she like chicken ?" },
+        { chinese: "我喜欢巧克力。", words: ["I", "like", "chocolate", "."], answer: "I like chocolate ." },
+        { chinese: "你想要一个冰淇淋吗？", words: ["Would", "you", "like", "an", "ice", "cream", "?"], answer: "Would you like an ice cream ?" },
+        { chinese: "他们喜欢什么？", words: ["What", "do", "they", "like", "?"], answer: "What do they like ?" },
+        { chinese: "我可以要一些水吗？", words: ["Can", "I", "have", "some", "water", "please", "?"], answer: "Can I have some water please ?" },
+        { chinese: "格蕾西喜欢水果。", words: ["Gracie", "likes", "fruit", "."], answer: "Gracie likes fruit ." },
+      ] },
+    { no: 8, name: "综合大挑战", desc: "三个句型总决战 💪", per: 10,
+      bank: [
+        { scene: "🧃 你想要果汁", text: "______ some juice, please? — Sure. Here you are.", options: ["Can I have", "Do you like", "Would you like"], answer: 0, explain: "自己想要东西用 Can I have...?" },
+        { scene: "🍎 问朋友喜不喜欢苹果", text: "______ apples? — Yes, I do.", options: ["Do you like", "Would you like", "Can I have"], answer: 0, explain: "问喜好用 Do you like...?" },
+        { scene: "🍰 做客时阿姨给你蛋糕", text: "______ some cake? — Yes, please.", options: ["Would you like", "Do you like", "Can I have"], answer: 0, explain: "提供食物用 Would you like...?" },
+        { scene: "🍗 餐厅里你想点鸡肉", text: "______ some chicken, please?", options: ["Can I have", "Do you like", "Would you like"], answer: 0, explain: "点餐要东西用 Can I have...?" },
+        { scene: "🍌 问同学喜不喜欢香蕉", text: "______ bananas? — No, I don't.", options: ["Do you like", "Would you like", "Can I have"], answer: 0, explain: "问喜好用 Do you like...?" },
+        { scene: "🍫 你想要巧克力", text: "______ some chocolate, please? — I'm sorry. I haven't got any.", options: ["Can I have", "Do you like", "Would you like"], answer: 0, explain: "自己想要用 Can I have...?" },
+        { scene: "🌭 妈妈端来香肠问你吃不吃", text: "______ some sausages? — Yes, please.", options: ["Would you like", "Do you like", "Can I have"], answer: 0, explain: "提供食物用 Would you like...?" },
+        { scene: "🥗 招待客人递沙拉", text: "______ some salad? — No, thank you.", options: ["Would you like", "Do you like", "Can I have"], answer: 0, explain: "提供食物用 Would you like...?" },
+        { scene: "🍦 问 Jim 喜不喜欢冰淇淋", text: "______ Jim like ice cream? — Yes, he does.", options: ["Does", "Do", "Would"], answer: 0, explain: "问三单喜好用 Does...like...?" },
+        { scene: "🍔 问 Jim 喜不喜欢汉堡", text: "Does Jim ______ burgers? — Yes, he does.", options: ["like", "likes"], answer: 0, explain: "Does 后面动词用原形" },
+        { scene: "🍇 你想要葡萄", text: "______ some grapes, please?", options: ["Can I have", "Do you like", "Would you like"], answer: 0, explain: "自己想要用 Can I have...?" },
+        { scene: "🍞 店员递面包给你说：", text: "______", options: ["Here you are.", "Yes, please.", "Thank you."], answer: 0, explain: "递东西说 Here you are." },
+        { scene: "🤝 你接过东西要说：", text: "______", options: ["Thank you.", "Here you are.", "Yes, please."], answer: 0, explain: "接过东西道谢" },
+        { scene: "🥤 朋友问你要不要柠檬水", text: "______ some lemonade? — Oh, yes, please!", options: ["Would you like", "Do you like", "Can I have"], answer: 0, explain: "提供饮料用 Would you like...?" },
+        { scene: "🍏 做客时主人问你要不要水果", text: "______ some fruit? — Yes, please!", options: ["Would you like", "Do you like", "Can I have"], answer: 0, explain: "提供食物用 Would you like...?" },
+        { scene: "🍞 你想要面包", text: "______ some bread, please?", options: ["Can I have", "Do you like", "Would you like"], answer: 0, explain: "自己想要用 Can I have...?" },
+        { scene: "🧆 问他们喜不喜欢肉丸", text: "______ they like meatballs? — Yes, they do.", options: ["Do", "Does", "Would"], answer: 0, explain: "非三单疑问用 Do" },
+        { scene: "🎂 做客时阿姨递蛋糕", text: "______ you like some cake? — Yes, please.", options: ["Would", "Do", "Does"], answer: 0, explain: "递东西问想不想要，用 Would" },
+        { scene: "🍊 你想要一个橙子", text: "______ I have an orange, please? — Sure. Here you are.", options: ["Can", "Would", "Does"], answer: 0, explain: "自己想要东西用 Can I have" },
+        { scene: "🍬 问她喜欢什么", text: "What ______ she like? — She likes chocolate.", options: ["does", "do", "would"], answer: 0, explain: "三单特殊疑问用 does" },
+        { scene: "🍇 你在食品店想要葡萄", text: "______ some grapes, please? — Sure. Here you are.", options: ["Can I have", "Do you like", "Would you like"], answer: 0, explain: "自己想要东西用 Can I have...?" },
+        { scene: "🍌 奶奶递给你一根香蕉", text: "______ a banana? — Yes, please.", options: ["Would you like", "Do you like", "Can I have"], answer: 0, explain: "递东西用 Would you like...?" },
+        { scene: "🍗 问 Jenny 喜不喜欢鸡肉", text: "______ Jenny like chicken? — Yes, she does.", options: ["Does", "Do", "Would"], answer: 0, explain: "问三单喜好用 Does...like...?" },
+        { scene: "🥗 姐姐端来沙拉问你吃不吃", text: "______ some salad? — No, thank you.", options: ["Would you like", "Do you like", "Can I have"], answer: 0, explain: "提供食物用 Would you like...?" },
+        { scene: "🍞 你想要面包", text: "______ some bread, please? — Sure. Here you are.", options: ["Can I have", "Would you like", "Do you like"], answer: 0, explain: "自己想要东西用 Can I have...?" },
+        { scene: "🧃 问朋友喜不喜欢柠檬水", text: "______ lemonade? — Yes, I do.", options: ["Do you like", "Would you like", "Can I have"], answer: 0, explain: "问喜好用 Do you like...?" },
+        { scene: "🍊 课间妈妈问你要不要橙子", text: "______ an orange? — Oh, yes, please!", options: ["Would you like", "Do you like", "Can I have"], answer: 0, explain: "递东西用 Would you like...?" },
+        { scene: "🥩 问他们喜不喜欢肉", text: "______ they like meat? — Yes, they do.", options: ["Do", "Does", "Would"], answer: 0, explain: "非三单疑问用 Do" },
+        { scene: "🍫 你想要巧克力", text: "______ some chocolate, please? — I'm sorry. I haven't got any.", options: ["Can I have", "Do you like", "Would you like"], answer: 0, explain: "自己想要东西用 Can I have...?" },
+        { scene: "🍦 做客时主人问你要不要冰淇淋", text: "______ an ice cream? — Yes, please.", options: ["Would you like", "Do you like", "Can I have"], answer: 0, explain: "提供食物用 Would you like...?" },
+        { scene: "🌭 食品店里你想要香肠", text: "______ some sausages, please?", options: ["Can I have", "Would you like", "Do you like"], answer: 0, explain: "点餐要东西用 Can I have...?" },
+        { scene: "🍎 问 Gracie 喜不喜欢苹果", text: "______ Gracie like apples? — No, she doesn't.", options: ["Does", "Do", "Would"], answer: 0, explain: "问三单喜好用 Does" },
+      ] }
+  ];
+
+  /* ================= 工具 ================= */
+  function shuffle(arr) {
+    var a = arr.slice();
+    for (var i = a.length - 1; i > 0; i--) {
+      var j = Math.floor(Math.random() * (i + 1));
+      var t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function burst(x, y) {
+    var colors = ["#2DD4BF", "#F4A261", "#F7FAFC", "#1FB8A3", "#FCD9B6", "#5EEAD4"];
+    for (var k = 0; k < 16; k++) {
+      (function(k) {
+        var c = document.createElement("div");
+        c.className = "confetti";
+        c.style.left = x + "px";
+        c.style.top = y + "px";
+        c.style.background = colors[k % colors.length];
+        c.style.setProperty("--dx", (Math.random() * 180 - 90) + "px");
+        c.style.setProperty("--dy", (Math.random() * 130 + 50) + "px");
+        c.style.animation = "confettiFall " + (620 + Math.random() * 450) + "ms ease-out forwards";
+        if (k % 3 === 0) c.style.borderRadius = "50%";
+        if (k % 4 === 1) c.style.width = "7px";
+        if (k % 5 === 2) c.style.height = "13px";
+        document.body.appendChild(c);
+        setTimeout(function() { if (c.parentNode) c.parentNode.removeChild(c); }, 1150);
+      })(k);
+    }
+  }
+  function burstAtEl(el) {
+    var r = el.getBoundingClientRect();
+    burst(r.left + r.width / 2, r.top + r.height / 3);
+  }
+  function esc(s) {
+    return s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+            .replace(/'/g, "&#39;").replace(/"/g, "&quot;");
+  }
+
+  /* ================= 状态 ================= */
+  var startScreen = document.getElementById("startScreen");
+  var gameArea = document.getElementById("gameArea");
+  var resultScreen = document.getElementById("resultScreen");
+  var levelProgress = document.getElementById("levelProgress");
+  var currentLevel = 1, queue = [], wrongItems = [], answeredCount = 0, totalQ = 10;
+  var runnerState = null;
+
+  function startGame(level) {
+    currentLevel = level;
+    var lv = LEVELS[level - 1];
+    wrongItems = [];
+    totalQ = Math.min(lv.per, lv.bank.length);
+    queue = shuffle(lv.bank).slice(0, totalQ);
+    answeredCount = 0;
+    startScreen.style.display = "none";
+    resultScreen.style.display = "none";
+    learnScreen.style.display = "none";
+    levelProgress.style.display = "flex";
+    gameArea.style.display = "block";
+    updateProgress();
+    nextQuestion();
+  }
+  function updateProgress() {
+    for (var i = 1; i <= 8; i++) {
+      var d = document.getElementById("dot" + i);
+      d.classList.remove("active", "done");
+      if (i < currentLevel) { d.classList.add("done"); d.textContent = "✓"; }
+      else if (i === currentLevel) { d.classList.add("active"); d.textContent = i; }
+      else d.textContent = i;
+    }
+    document.getElementById("levelLineFill").style.width = ((currentLevel - 1) / 7 * 100) + "%";
+  }
+  function progressText() {
+    return "第 " + (answeredCount + 1) + " / " + totalQ + " 题";
+  }
+  function nextQuestion() {
+    if (queue.length === 0) { showResult(); return; }
+    var lv = LEVELS[currentLevel - 1];
+    var item = queue[0];
+    if (lv.runner) renderRunner(item);
+    else renderChoice(item);
+  }
+  function advance() {
+    queue.shift();
+    answeredCount++;
+    nextQuestion();
+  }
+
+  /* ============ 选择题关卡 ============ */
+  function renderChoice(item) {
+    var lv = LEVELS[currentLevel - 1];
+    var scene = item.scene ? '<div class="question-scene">' + esc(item.scene) + "</div>" : "";
+    // 选项打乱，防止固定位置
+    var optList = shuffle(item.options.map(function(o, i) {
+      return { t: o, c: i === item.answer };
+    }));
+    gameArea.innerHTML =
+      '<div class="fade-in">' +
+        '<div class="card-title">第' + lv.no + "关 · " + esc(lv.name) + "</div>" +
+        '<div class="question-progress">' + progressText() + " · 题库共 " + lv.bank.length + ' 题</div>' +
+        '<div class="question-box">' + scene +
+          '<div class="question-text">' + esc(item.text) + "</div>" +
+        "</div>" +
+        '<div class="options" id="options">' +
+          optList.map(function(o, i) {
+            return '<button class="option" data-i="' + i + '">' +
+              '<span class="opt-key">' + "ABC"[i] + '</span><span>' + esc(o.t) + "</span></button>";
+          }).join("") +
+        "</div>" +
+        '<div class="feedback" id="feedback"></div>' +
+        '<div class="btn-row" id="btnRow" style="display:none;">' +
+          '<button class="btn btn-primary" id="nextBtn">下一题 →</button>' +
+        "</div>" +
+      "</div>";
+    var locked = false;
+    var opts = document.getElementById("options");
+    opts.querySelectorAll(".option").forEach(function(btn) {
+      btn.onclick = function() {
+        if (locked) return;
+        var i = parseInt(btn.getAttribute("data-i"), 10);
+        if (optList[i].c) {
+          locked = true;
+          btn.classList.add("correct");
+          burstAtEl(btn);
+          opts.querySelectorAll(".option").forEach(function(b) { b.disabled = true; });
+          var fb = document.getElementById("feedback");
+          fb.textContent = "✓ 对啦！" + item.explain;
+          fb.className = "feedback good";
+          document.getElementById("btnRow").style.display = "flex";
+          document.getElementById("nextBtn").onclick = advance;
+        } else {
+          btn.classList.add("wrong");
+          btn.disabled = true;
+          if (wrongItems.indexOf(item) === -1) wrongItems.push(item);
+          var fb = document.getElementById("feedback");
+          fb.textContent = "✗ 再想想：" + item.explain;
+          fb.className = "feedback bad";
+        }
+      };
+    });
+  }
+  /* ============ 跑酷关（连词成句） ============ */
+  function renderRunner(item) {
+    var lv = LEVELS[currentLevel - 1];
+    var bank = shuffle(item.words);
+    runnerState = { step: 0, hearts: 3, locked: false, item: item, bank: bank };
+    gameArea.innerHTML =
+      '<div class="fade-in">' +
+        '<div class="card-title">第' + lv.no + "关 · " + esc(lv.name) + "</div>" +
+        '<div class="question-progress">' + progressText() + " · 题库共 " + lv.bank.length + ' 题</div>' +
+        '<div class="parkour-track">' +
+          '<div class="track-line"></div>' +
+          '<div class="runner" id="runner">🏃</div>' +
+          '<div class="flag">🏁</div>' +
+        "</div>" +
+        '<div class="parkour-hud">' +
+          '<div class="parkour-goal">' + esc(item.chinese) + "</div>" +
+          '<div class="hearts" id="hearts">❤️❤️❤️</div>' +
+        "</div>" +
+        '<div class="sentence-slots" id="slots"><span class="placeholder">按顺序点单词，点对一个跑一步</span></div>' +
+        '<div class="sentence-words" id="words">' +
+          bank.map(function(w, i) {
+            return '<button class="word" data-i="' + i + '">' + esc(w) + "</button>";
+          }).join("") +
+        "</div>" +
+        '<div class="feedback" id="feedback"></div>' +
+        '<div class="btn-row" id="btnRow" style="display:none;">' +
+          '<button class="btn btn-primary" id="nextBtn">下一题 →</button>' +
+        "</div>" +
+      "</div>";
+    document.getElementById("words").querySelectorAll(".word").forEach(function(btn) {
+      btn.onclick = function() {
+        if (runnerState.locked) return;
+        var i = parseInt(btn.getAttribute("data-i"), 10);
+        var w = runnerState.bank[i];
+        if (w === runnerState.item.words[runnerState.step]) {
+          btn.classList.add("used");
+          runnerState.step++;
+          var pct = Math.min(100, runnerState.step / runnerState.item.words.length * 92);
+          document.getElementById("runner").style.left = pct + "%";
+          var slots = document.getElementById("slots");
+          if (runnerState.step === 1) slots.innerHTML = "";
+          var sw = document.createElement("span");
+          sw.className = "slot-word";
+          sw.textContent = w;
+          slots.appendChild(sw);
+          if (runnerState.step === runnerState.item.words.length) {
+            runnerState.locked = true;
+            burstAtEl(document.getElementById("slots"));
+            var fb = document.getElementById("feedback");
+            fb.textContent = "✓ 太棒了！" + runnerState.item.answer.replace(/ \./, ".").replace(/ \?/, "?");
+            fb.className = "feedback good";
+            document.getElementById("btnRow").style.display = "flex";
+            document.getElementById("nextBtn").onclick = advance;
+          }
+        } else {
+          runnerState.hearts--;
+          var hearts = document.getElementById("hearts");
+          hearts.textContent = ["💔💔💔", "❤️💔💔", "❤️❤️💔", "❤️❤️❤️"][Math.max(0, runnerState.hearts)];
+          btn.classList.add("wrong-pick");
+          var fb = document.getElementById("feedback");
+          setTimeout(function() { btn.classList.remove("wrong-pick"); }, 500);
+          if (runnerState.hearts <= 0) {
+            runnerState.hearts = 3;
+            hearts.textContent = "❤️❤️❤️";
+            runnerState.step = 0;
+            document.getElementById("runner").style.left = "0%";
+            document.getElementById("slots").innerHTML = '<span class="placeholder">没关系，再来一遍！</span>';
+            document.getElementById("words").querySelectorAll(".word").forEach(function(b) { b.classList.remove("used"); });
+            if (wrongItems.indexOf(runnerState.item) === -1) wrongItems.push(runnerState.item);
+            fb.textContent = "💪 心心用完了，我们再跑一次！";
+            fb.className = "feedback bad";
+          } else {
+            fb.textContent = "✗ 不是这个词，再看看顺序～";
+            fb.className = "feedback bad";
+          }
+        }
+      };
+    });
+  }
+
+  /* ============ 结算 ============ */
+  function showResult() {
+    gameArea.style.display = "none";
+    var lv = LEVELS[currentLevel - 1];
+    var uniq = wrongItems.filter(function(it, i) { return wrongItems.indexOf(it) === i; });
+    var perfect = uniq.length === 0;
+    resultScreen.style.display = "block";
+    document.getElementById("resultTrophy").textContent = perfect ? "🏆" : "💪";
+    if (perfect) {
+      setTimeout(function() {
+        var w = window.innerWidth || document.documentElement.clientWidth;
+        var h = window.innerHeight || document.documentElement.clientHeight;
+        burst(w * 0.3, h * 0.25); burst(w * 0.7, h * 0.25);
+        setTimeout(function() { burst(w * 0.5, h * 0.15); }, 250);
+      }, 120);
+    }
+    document.getElementById("resultTitle").textContent = "第" + currentLevel + "关完成！";
+    document.getElementById("resultSubtitle").textContent = perfect
+      ? "全部正确，一次过关！你真是太棒了！"
+      : "答对 " + (totalQ - uniq.length) + " / " + totalQ + "，错过的题都在下面，看看错在哪里！";
+    var box = document.getElementById("wrongBox");
+    var list = document.getElementById("wrongList");
+    list.innerHTML = "";
+    if (uniq.length > 0) {
+      box.style.display = "block";
+      uniq.forEach(function(it) {
+        var div = document.createElement("div");
+        div.className = "wrong-item";
+        var qText = it.text ? it.text : it.chinese;
+        var aText = it.options
+          ? it.options[it.answer]
+          : it.words.join(" ").replace(/ \./g, ".").replace(/ \?/g, "?");
+        div.innerHTML = '<div class="q">' + esc(qText) + '</div>' +
+                        '<div class="a">✓ ' + esc(aText) + "</div>" +
+                        '<div class="e">' + esc(it.explain || "") + "</div>";
+        list.appendChild(div);
+      });
+    } else {
+      box.style.display = "none";
+    }
+    document.getElementById("btnReplay").onclick = function() { startGame(currentLevel); };
+    var nextBtn = document.getElementById("btnNext");
+    var nextInKp = null;
+    KP_LIST.forEach(function(kp) {
+      var idx = kp.levels.indexOf(currentLevel);
+      if (idx > -1 && idx < kp.levels.length - 1) nextInKp = kp.levels[idx + 1];
+    });
+    if (nextInKp) {
+      nextBtn.style.display = "inline-block";
+      nextBtn.textContent = "下一个练习 →";
+      nextBtn.onclick = function() { startGame(nextInKp); };
+    } else {
+      nextBtn.style.display = "none";
+    }
+    document.getElementById("btnHome").onclick = goHome;
+  document.getElementById("btnHeaderBack").onclick = goHome;
+  }
+  function goHome() {
+    gameArea.style.display = "none";
+    resultScreen.style.display = "none";
+    levelProgress.style.display = "none";
+    learnScreen.style.display = "none";
+    startScreen.style.display = "block";
+  }
+
+  /* ============ 知识点导航 + 学习页 ============ */
+  var learnScreen = document.getElementById("learnScreen");
+  var learnArea = document.getElementById("learnArea");
+  var learnKP = 0, learnPage = 0;
+  document.getElementById("btnLearnBack").onclick = function() {
+    learnScreen.style.display = "none";
+    startScreen.style.display = "block";
+  };
+
+  /* 知识点 × 关卡对应表 */
+  var KP_LIST = [
+    { no: 1, icon: "🏠", title: "like：like 还是 likes？", desc: "先分清三单和非三单——一家人用 like，一个人用 likes",
+      pages: [ { title: "like 家族分家", sub: "like 还是 likes？先看主语是「一家人」还是「一个人」——先点主语，再点房子，判断错了会摇头的哦", build: buildP1 } ],
+      levels: [1] },
+    { no: 2, icon: "✏️", title: "like 的否定句和疑问句", desc: "don't / doesn't 怎么变，Do / Does 怎么问",
+      pages: [ { title: "否定句和疑问句", sub: "likes 变否定和疑问时，s 要还给 does——点下面的按钮，看句子怎么变形", build: buildP2 } ],
+      levels: [2] },
+    { no: 3, icon: "🍰", title: "Would you like 礼貌地问", desc: "什么时候用 Would 问、和问喜好怎么区分 + 递东西怎么回答",
+      pages: [
+        { title: "Would you like...? 礼貌地问", sub: "别人递东西、请吃东西的时候这样问——先点一个场景，再点你会说的那句", build: buildP3 },
+        { title: "递东西怎么回答", sub: "Would you like...? 是把东西递到你面前——想不想要，都要礼貌地回答", build: buildP3b }
+      ],
+      levels: [3, 4] },
+    { no: 4, icon: "🛒", title: "Can I have 礼貌地要东西", desc: "食品店怎么开口，can 后面用原形",
+      pages: [ { title: "Can I have…, please?", sub: "在食品店想要什么，礼貌地问出来！", build: buildP4 } ],
+      levels: [5] },
+    { no: 5, icon: "⚖️", title: "双胞胎对比 + 口诀", desc: "Do you like 和 Would you like 千万别搞混",
+      pages: [ { title: "双胞胎对比 + 口诀", sub: "闯关前最后看一眼，跟着老师把口诀读两遍", build: buildP5 } ],
+      levels: [6, 7, 8] }
+  ];
+
+  /* 首页知识点卡片 */
+  var kpGrid = document.getElementById("kpGrid");
+  KP_LIST.forEach(function(kp, i) {
+    var card = document.createElement("button");
+    card.className = "kp-card";
+    var lvTxt = kp.levels.map(function(l) {
+      return "第" + l + "关 · " + esc(LEVELS[l - 1].name) + "（题库 " + LEVELS[l - 1].bank.length + " 题）";
+    }).join("<br>");
+    card.innerHTML =
+      '<div class="kp-top">' +
+        '<div class="kp-icon">' + kp.icon + '</div>' +
+        '<div class="kp-badge">知识点 ' + kp.no + ' · 讲 ' + kp.pages.length + ' 页</div>' +
+      "</div>" +
+      '<div class="kp-name">' + esc(kp.title) + "</div>" +
+      '<div class="kp-desc">' + esc(kp.desc) + "</div>" +
+      '<div class="kp-lv">🎮 学完练：' + lvTxt + "</div>" +
+      '<div class="kp-go">点开先学一学 →</div>';
+    card.onclick = function() { openLearn(i); };
+    kpGrid.appendChild(card);
+  });
+
+  function openLearn(i) {
+    learnKP = i;
+    learnPage = 0;
+    startScreen.style.display = "none";
+    learnScreen.style.display = "block";
+    renderLearn();
+  }
+
+  function renderLearn() {
+    var kp = KP_LIST[learnKP];
+    var pg = kp.pages[learnPage];
+    document.getElementById("learnPageInd").textContent =
+      "知识点 " + kp.no + (kp.pages.length > 1 ? " · 第 " + (learnPage + 1) + " / " + kp.pages.length + " 页" : "");
+    learnArea.innerHTML = "";
+    var card = document.createElement("div");
+    card.className = "learn-card fade-in";
+    card.innerHTML = '<div class="lesson-title">' + pg.title + '</div>' +
+                     '<div class="lesson-sub">' + pg.sub + '</div>';
+    var body = document.createElement("div");
+    card.appendChild(body);
+    learnArea.appendChild(card);
+    pg.build(body);
+    /* 底部按钮：返回知识点 / 翻页 / 去练一练 */
+    var row = document.getElementById("learnBtnRow");
+    row.innerHTML = "";
+    var back = document.createElement("button");
+    back.className = "btn btn-secondary";
+    back.textContent = "← 返回知识点";
+    back.onclick = function() {
+      learnScreen.style.display = "none";
+      startScreen.style.display = "block";
+    };
+    row.appendChild(back);
+    if (learnPage > 0) {
+      var prev = document.createElement("button");
+      prev.className = "btn btn-secondary";
+      prev.textContent = "← 上一页";
+      prev.onclick = function() { learnPage--; renderLearn(); };
+      row.appendChild(prev);
+    }
+    if (learnPage < kp.pages.length - 1) {
+      var next = document.createElement("button");
+      next.className = "btn btn-primary";
+      next.textContent = "下一页 →";
+      next.onclick = function() { learnPage++; renderLearn(); };
+      row.appendChild(next);
+    } else {
+      kp.levels.forEach(function(l) {
+        var go = document.createElement("button");
+        go.className = "btn btn-primary";
+        go.textContent = "🎮 去练一练：第" + l + "关 " + LEVELS[l - 1].name;
+        go.onclick = function() { startGame(l); };
+        row.appendChild(go);
+      });
+    }
+  }
+
+  /* 第1页：like 家族分家（两步判断版） */
+  function buildP1(box) {
+    var many = ["I", "We", "You", "They", "Jim and Jenny", "Mum and Dad"];
+    var one  = ["He", "She", "It", "Jim", "Jenny", "Gracie"];
+    box.innerHTML =
+      '<div class="lesson-sub" style="margin-bottom:10px;font-weight:700;color:#0F2B46;">① 先点一个主语　→　② 再判断：TA 住 <span style="color:#0F766E;">like 房</span> 还是 <span style="color:#9B2C2C;">likes 房</span>？</div>' +
+      '<div class="houses">' +
+        '<button class="house" id="houseMany" style="background:#E6FFFA;">' +
+          '<h4 style="color:#0F766E;">👨‍👩‍👧‍👦 一家人 / 两个以上</h4>' +
+          '<div class="h-verb" style="color:#0F766E;">like（不带 s）</div>' +
+          '<div class="h-members" id="hmMany"></div>' +
+        '</button>' +
+        '<button class="house" id="houseOne" style="background:#FDE8E8;">' +
+          '<h4 style="color:#9B2C2C;">🙋 一个人 / 一个名字</h4>' +
+          '<div class="h-verb" style="color:#9B2C2C;">likes（带 s）</div>' +
+          '<div class="h-members" id="hmOne"></div>' +
+        '</button>' +
+      '</div>' +
+      '<div class="subj-row" id="subjRow"></div>' +
+      '<div class="lesson-sub" id="p1hint" style="margin:12px 0 0;color:#0F766E;font-weight:700;">👆 先点一个主语</div>' +
+      '<div class="rule-box" id="p1Rule" style="display:none;">🎉 全部归队！<b>口诀：一家人用 like，一个人用 likes。</b></div>';
+    var all = [];
+    many.forEach(function(s) { all.push({ s: s, one: false }); });
+    one.forEach(function(s) { all.push({ s: s, one: true }); });
+    all = shuffle(all);
+    var row = box.querySelector("#subjRow");
+    var hint = box.querySelector("#p1hint");
+    var left = all.length;
+    var sel = null;
+    all.forEach(function(it) {
+      var b = document.createElement("button");
+      b.className = "subj";
+      b.textContent = it.s;
+      b.onclick = function() {
+        if (sel && sel.btn === b) {
+          b.classList.remove("sel");
+          sel = null;
+          hint.textContent = "👆 先点一个主语";
+          return;
+        }
+        if (sel) sel.btn.classList.remove("sel");
+        sel = { data: it, btn: b };
+        b.classList.add("sel");
+        hint.textContent = "🤔 " + it.s + " —— TA 住哪栋房子？点上面选一个！";
+      };
+      row.appendChild(b);
+    });
+    function judge(wantOne) {
+      if (!sel) { hint.textContent = "👆 先点一个主语，再点房子！"; return; }
+      var it = sel.data;
+      if (it.one === wantOne) {
+        sel.btn.classList.remove("sel");
+        sel.btn.classList.add("done");
+        var tag = document.createElement("span");
+        tag.textContent = it.s;
+        box.querySelector(wantOne ? "#hmOne" : "#hmMany").appendChild(tag);
+        left--;
+        sel = null;
+        if (left === 0) {
+          hint.textContent = "🎉 全部分完，太棒了！";
+          box.querySelector("#p1Rule").style.display = "block";
+        } else {
+          hint.textContent = "✓ 对啦！继续点下一个主语～";
+        }
+      } else {
+        var hb = box.querySelector(wantOne ? "#houseOne" : "#houseMany");
+        hb.classList.remove("wrong-target");
+        void hb.offsetWidth;
+        hb.classList.add("wrong-target");
+        hint.textContent = "✗ 再想想：" + (it.one
+          ? it.s + " 是一个人，一个人用 likes，住红房子～"
+          : it.s + " 是一家人（两个以上），一家人用 like，住绿房子～");
+      }
+    }
+    box.querySelector("#houseMany").onclick = function() { judge(false); };
+    box.querySelector("#houseOne").onclick = function() { judge(true); };
+  }
+
+  /* 第2页：否定句和疑问句 */
+  function buildP2(box) {
+    var sets = {
+      he:   { base: "He likes grapes.",     neg: "He doesn't like grapes.",     q: "Does he like grapes?",     ans: "— Yes, he does. / — No, he doesn't." },
+      she:  { base: "She likes chocolate.", neg: "She doesn't like chocolate.", q: "Does she like chocolate?", ans: "— Yes, she does. / — No, she doesn't." },
+      they: { base: "They like beans.",     neg: "They don't like beans.",       q: "Do they like beans?",      ans: "— Yes, they do. / — No, they don't." }
+    };
+    box.innerHTML =
+      '<div class="demo-btns" style="margin-top:0;">' +
+        '<button class="demo-btn" data-s="he">He likes grapes.</button>' +
+        '<button class="demo-btn" data-s="she">She likes chocolate.</button>' +
+        '<button class="demo-btn" data-s="they">They like beans.</button>' +
+      '</div>' +
+      '<div class="demo-btns">' +
+        '<button class="demo-btn" data-m="base">↩ 肯定句</button>' +
+        '<button class="demo-btn" data-m="neg">✗ 变否定句</button>' +
+        '<button class="demo-btn" data-m="q">? 变疑问句</button>' +
+      '</div>' +
+      '<div class="demo-line" id="p2line"></div>' +
+      '<div class="demo-line" id="p2ans" style="display:none;background:#E6FFFA;color:#0F766E;font-size:16px;"></div>' +
+      '<div class="rule-box"><b>看清楚：</b>likes 变否定和疑问时，s 要还给 does —— doesn\'t <b>like</b> / Does he <b>like</b>?（does 后面的动词要还原！）</div>';
+    var cur = "he", mode = "base";
+    var line = box.querySelector("#p2line"), ans = box.querySelector("#p2ans");
+    function show() {
+      var d = sets[cur];
+      box.querySelectorAll("[data-s]").forEach(function(b) { b.classList.toggle("on", b.getAttribute("data-s") === cur); });
+      box.querySelectorAll("[data-m]").forEach(function(b) { b.classList.toggle("on", b.getAttribute("data-m") === mode); });
+      var txt = mode === "base" ? d.base : (mode === "neg" ? d.neg : d.q);
+      if (mode === "neg") txt = txt.replace(/(doesn't|don't)/, '<span class="hl">$1</span>');
+      if (mode === "q") txt = txt.replace(/^(Does|Do)/, '<span class="hl">$1</span>');
+      line.innerHTML = txt;
+      if (mode === "q") {
+        ans.style.display = "block";
+        ans.innerHTML = '<span class="who-tag">回答</span>' + esc(d.ans);
+      } else {
+        ans.style.display = "none";
+      }
+    }
+    box.querySelectorAll("[data-s]").forEach(function(b) { b.onclick = function() { cur = b.getAttribute("data-s"); show(); }; });
+    box.querySelectorAll("[data-m]").forEach(function(b) { b.onclick = function() { mode = b.getAttribute("data-m"); show(); }; });
+    show();
+  }
+
+  /* 第3页：Would you like...? 礼貌地问（场景判断互动） */
+  function buildP3(box) {
+    var SCENES = [
+      { tag: "🍰 场景1", t: "做客时，阿姨端来蛋糕问你吃不吃", ok: "Would you like some cake?", bad: "Do you like some cake?", why: "递东西给你，问「现在想不想要」，用 Would you like" },
+      { tag: "🍎 场景2", t: "同学问你平时喜不喜欢苹果", ok: "Do you like apples?", bad: "Would you like apples?", why: "问「平时的喜好」，用 Do you like" },
+      { tag: "🧃 场景3", t: "你在食品店，自己想要果汁", ok: "Can I have some juice, please?", bad: "Would you like some juice?", why: "自己想要东西，问 Can I have..., please?" }
+    ];
+    box.innerHTML =
+      '<div class="lesson-sub" style="margin-bottom:6px;">别人<b>递东西、请吃东西</b>的时候，礼貌地问：<b>Would you like + 某物？</b>——would 不变形，谁问都一样！</div>' +
+      '<div class="demo-btns" id="p3scenes" style="margin-top:0;">' +
+        SCENES.map(function(s) { return '<button class="demo-btn" data-s="' + s.tag + '">' + s.tag + '</button>'; }).join("") +
+      '</div>' +
+      '<div class="demo-line" id="p3line" style="text-align:center;color:#94A3B8;font-weight:600;">👆 先点一个场景</div>' +
+      '<div class="demo-btns" id="p3opts" style="justify-content:center;"></div>' +
+      '<div class="rule-box">Would you like...? 问的是<b>现在想不想要</b>；Do you like...? 问的是<b>平时喜不喜欢</b>——别搞混！</div>';
+    var line = box.querySelector("#p3line");
+    var optRow = box.querySelector("#p3opts");
+    box.querySelectorAll("#p3scenes .demo-btn").forEach(function(b) {
+      b.onclick = function() {
+        box.querySelectorAll("#p3scenes .demo-btn").forEach(function(x) { x.classList.remove("on"); });
+        b.classList.add("on");
+        var s = SCENES.filter(function(x) { return x.tag === b.getAttribute("data-s"); })[0];
+        line.style.color = "#0F2B46";
+        line.style.fontWeight = "600";
+        line.innerHTML = esc(s.t);
+        optRow.innerHTML = "";
+        var pair = shuffle([{ t: s.ok, ok: true }, { t: s.bad, ok: false }]);
+        pair.forEach(function(o) {
+          var ob = document.createElement("button");
+          ob.className = "demo-btn";
+          ob.textContent = o.t;
+          ob.onclick = function() {
+            if (o.ok) {
+              ob.classList.add("on");
+              line.innerHTML = "✓ " + esc(o.t) + "<br><span style='color:#0F766E;font-weight:600;'>" + esc(s.why) + "</span>";
+            } else {
+              ob.classList.add("wrong-pick");
+              setTimeout(function() { ob.classList.remove("wrong-pick"); }, 450);
+            }
+          };
+          optRow.appendChild(ob);
+        });
+      };
+    });
+  }
+
+  /* 第4页：Can I have…, please? */
+  function buildP4(box) {
+    box.innerHTML =
+      '<div class="lesson-sub" style="margin-bottom:6px;">🍔 在食品店：想要什么，礼貌地问出来！</div>' +
+      '<div class="demo-btns" style="margin-top:0;">' +
+        '<button class="demo-btn" data-r="ask">🙋 顾客开口问</button>' +
+        '<button class="demo-btn" data-r="yes">👍 店员·有</button>' +
+        '<button class="demo-btn" data-r="no">👎 店员·没有</button>' +
+      '</div>' +
+      '<div class="demo-line" id="p4line" style="color:#94A3B8;font-weight:600;text-align:center;">👆 点上面的按钮，看看他们说什么</div>' +
+      '<div class="rule-box"><b>两个要点：</b>① can 后面用原形 <b>have</b>（✗ Can I has）② 句尾别忘了 <b>please</b>，接过东西说 <b>Thank you!</b></div>';
+    var L = {
+      ask: '<span class="who-tag">顾客</span>Can I have a burger, <b>please</b>?',
+      yes: '<span class="who-tag">店员</span>Sure. <b>Here you are.</b>',
+      no:  '<span class="who-tag">店员</span>I\'m sorry. I <b>haven\'t got any</b> burgers.'
+    };
+    var line = box.querySelector("#p4line");
+    box.querySelectorAll("[data-r]").forEach(function(b) {
+      b.onclick = function() {
+        box.querySelectorAll("[data-r]").forEach(function(x) { x.classList.remove("on"); });
+        b.classList.add("on");
+        line.style.color = "#0F2B46";
+        line.style.fontWeight = "700";
+        line.style.textAlign = "left";
+        line.innerHTML = L[b.getAttribute("data-r")];
+      };
+    });
+  }
+
+  /* 第5页：双胞胎对比 + 口诀 */
+  function buildP5(box) {
+    box.innerHTML =
+      '<div class="lesson-sub">最容易搞混的两个问句，闯关前最后看一眼！</div>' +
+      '<table class="twin-table">' +
+        '<tr><th>问句</th><th>问什么</th><th>怎么回答</th></tr>' +
+        '<tr><td><b>Do you like</b> bananas?</td><td>问<b>喜好</b>：平时喜欢吗？</td><td>Yes, I <b>do</b>.<br>No, I <b>don\'t</b>.</td></tr>' +
+        '<tr><td><b>Would you like</b> a banana?</td><td>问<b>现在</b>：现在想要吗？</td><td>Yes, <b>please</b>.<br>No, <b>thank you</b>.</td></tr>' +
+      '</table>' +
+      '<div class="koujue">' +
+        '<div class="kj">一家人用 <span>like</span>，一个人用 <span>likes</span></div>' +
+        '<div class="kj">Would you like 答 <span>please</span>、<span>thank you</span></div>' +
+        '<div class="kj">can 后面用<span>原形 have</span></div>' +
+        '<div class="kj"><span>please</span>、<span>thank you</span> 不离口</div>' +
+      '</div>' +
+      '<div class="rule-box">🎤 跟着老师把口诀读两遍，就可以去闯关啦！</div>';
+  }
+
+  /* 知识点3第2页：递东西怎么回答 */
+  function buildP3b(box) {
+    box.innerHTML =
+      '<div class="lesson-sub">🍰 做客时阿姨问你："Would you like some cake?" —— 想不想要，都要礼貌地回答！</div>' +
+      '<div class="demo-line" style="text-align:center;"><span class="who-tag">阿姨</span>Would you like some cake?</div>' +
+      '<div class="demo-btns" style="justify-content:center;">' +
+        '<button class="demo-btn" data-r="want">😊 想要</button>' +
+        '<button class="demo-btn" data-r="no">🙅 不想要</button>' +
+      '</div>' +
+      '<div class="demo-line" id="p3bans" style="text-align:center;color:#94A3B8;font-weight:600;">👆 点「想要」或「不想要」，看看怎么回答</div>' +
+      '<div class="rule-box"><b>为什么不说 Yes, I would？</b>因为 Would you like...? 是把东西递到你面前——接受就说 <b>Yes, please.</b>，拒绝就说 <b>No, thank you.</b>，回答里不用 would。</div>';
+    var L = {
+      want: '<span class="who-tag">你</span><span class="hl">Yes, please.</span>　（好吃好吃！）',
+      no:   '<span class="who-tag">你</span><span class="hl">No, thank you.</span>　（我吃饱啦）'
+    };
+    var line = box.querySelector("#p3bans");
+    box.querySelectorAll("[data-r]").forEach(function(b) {
+      b.onclick = function() {
+        box.querySelectorAll("[data-r]").forEach(function(x) { x.classList.remove("on"); });
+        b.classList.add("on");
+        line.style.color = "#0F2B46";
+        line.style.fontWeight = "700";
+        line.innerHTML = L[b.getAttribute("data-r")];
+      };
+    });
+  }
+})();
+</script>
+</body>
+</html>
