@@ -210,7 +210,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
 .tok:disabled{cursor:default;}
 .tok.dim{opacity:.45;}
 .tok.bug{border-color:#E53E3E; background:var(--red-soft); color:#9B2C2C; box-shadow:0 0 0 3px rgba(229,62,62,.18); opacity:1;}
-.tok.wrongpick{border-color:var(--line-strong); background:var(--line); color:var(--muted); text-decoration:line-through; opacity:.9;}
+.tok.wrongpick{border-color:var(--amber); background:var(--amber-soft); color:var(--amber-ink); box-shadow:0 0 0 3px rgba(237,137,54,.22); opacity:1;}
+.l9-miss{display:inline-block; font-size:.76rem; font-weight:800; background:var(--amber-soft); color:var(--amber-ink); border-radius:999px; padding:.08rem .6rem; margin-left:.3rem; vertical-align:middle;}
+.l9-retry{margin-top:1rem; border-radius:14px; padding:1rem 1.2rem 1.1rem; background:var(--amber-soft); border:2px solid #F6E05E; animation:popIn .2s ease-out;}
+.l9-retry .fb-title{color:var(--amber-ink);}
+.l9-retry .fb-exp{background:rgba(255,255,255,.7);}
+.l9-retry .btn-primary{display:block; margin-left:auto;}
 .l9-step2{margin-top:1rem; animation:popIn .22s ease-out;}
 
 .feedback{margin-top:1.05rem; border-radius:14px; padding:1.05rem 1.2rem 1.15rem; border:2px solid; animation:popIn .2s ease-out;}
@@ -246,6 +251,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
 .err-item{background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:.8rem .95rem; text-align:left;}
 .err-q{font-weight:700; margin-bottom:.22rem; display:flex; align-items:baseline; gap:.5rem; flex-wrap:wrap;}
 .err-badge{font-size:.7rem; background:var(--red-soft); color:#9B2C2C; border-radius:.45rem; padding:.1rem .45rem; font-weight:800; flex:none;}
+.err-miss{font-size:.7rem; background:var(--amber-soft); color:var(--amber-ink); border-radius:.45rem; padding:.1rem .45rem; font-weight:800; flex:none;}
 .err-q .eq{font-weight:800; line-height:1.55; word-break:break-word;}
 .err-line{font-size:.86rem; display:flex; flex-wrap:wrap; gap:.2rem 1rem; margin:.15rem 0 .28rem;}
 .err-yours{color:#E53E3E; text-decoration:line-through;}
@@ -550,7 +556,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
   const ui = {
     view: "home", levelId: null, isReview: false, round: [], idx: 0, results: [],
     answered: false, last: null, picked: null, newStars: null,
-    l7Sel: [], l8Idx: [], l9Stage: 1, l9Fix: null, l9WrongChip: null, _scroll: false
+    l7Sel: [], l8Idx: [], l9Stage: 1, l9Fix: null, l9WrongChip: null, l9Misses: 0, _scroll: false
   };
 
   function save(){ storageSet(STORAGE_KEY, JSON.stringify(state)); }
@@ -581,7 +587,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
   function resetQuestionState(){
     ui.answered = false; ui.last = null; ui.picked = null;
     ui.l7Sel = []; ui.l8Idx = [];
-    ui.l9Stage = 1; ui.l9Fix = null; ui.l9WrongChip = null;
+    ui.l9Stage = 1; ui.l9Fix = null; ui.l9WrongChip = null; ui.l9Misses = 0;
     const prep = ui.round[ui.idx];
     if (prep && prep.level === 8){
       const slotCount = prep.parts.filter(function(p){ return typeof p !== "string"; }).length;
@@ -620,7 +626,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     const ct = correctText || answerText(prep.level, raw);
     ui.answered = true;
     ui.last = {correct: correct, userText: userText, correctText: ct, exp: raw.exp, head: head || null};
-    ui.results.push({prep: prep, level: prep.level, correct: correct, userText: userText, correctText: ct, exp: raw.exp});
+    ui.results.push({prep: prep, level: prep.level, correct: correct, userText: userText, correctText: ct, exp: raw.exp, misses: prep.level === 9 ? ui.l9Misses : 0});
   }
   function pickOption(val){
     if (ui.answered) return;
@@ -679,13 +685,16 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
       render();
       return;
     }
+    /* 点错不判题：提示「这里没错」，由学生点「回到原题」重来，不揭示真正的病词 */
+    ui.l9Misses++;
     ui.l9Stage = 3;
     ui.l9WrongChip = idx;
-    const userText = "点错了「" + raw.tokens[idx] + "」";
-    finishQuestion(false, userText, answerText(9, raw), "❌ 点错词块啦");
-    ui.last.exp = "你点的「" + raw.tokens[idx] + "」没毛病。真正藏雷的是「" + raw.tokens[raw.bugIdx] + "」——" + raw.exp;
-    ui.results[ui.results.length - 1].exp = ui.last.exp;
     ui._scroll = true; render();
+  }
+  function l9Back(){
+    if (ui.answered || ui.l9Stage !== 3 || ui.l9Fix !== null) return;
+    ui.l9Stage = 1; ui.l9WrongChip = null;
+    render(); scrollTop();
   }
   function l9Fix(val){
     if (ui.answered || ui.l9Stage !== 2) return;
@@ -895,18 +904,29 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     if (lv === 9){
       const chipsHTML = raw.tokens.map(function(t, i){
         let cls = "tok eng", dis = "";
-        if (ui.l9Stage === 1){ /* keep active */ }
+        if (ui.l9Stage === 1){ /* 全部词块都能点，不给任何提示 */ }
         else {
           dis = " disabled";
-          if (i === raw.bugIdx) cls += " bug";
-          else if (ui.l9WrongChip === i) cls += " wrongpick";
+          if (ui.l9Stage === 3 && ui.l9Fix === null){
+            /* 「再想想」状态：只标出刚点错的那块，不揭示病词 */
+            if (ui.l9WrongChip === i) cls += " wrongpick"; else cls += " dim";
+          }
+          else if (i === raw.bugIdx) cls += " bug";
           else cls += " dim";
         }
         return '<button class="' + cls + '" data-action="l9-chip" data-idx="' + i + '"' + dis + '>' + esc(t) + '</button>';
       }).join("");
+      const missNote = ui.l9Misses > 0 ? ' <span class="l9-miss">已选错 ' + ui.l9Misses + ' 次</span>' : "";
       let h = '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">🔍</span></div>'
-        + '<div class="q-ask strong">第一步：这句话里藏着 1 处错误，点出那个有问题的词块（没有提示哦）</div>'
+        + '<div class="q-ask strong">第一步：这句话里藏着 1 处错误。每个词块都能点，找出有问题的那一个' + missNote + '</div>'
         + '<div class="l9-sentence">' + chipsHTML + '</div>';
+      if (ui.l9Stage === 3 && ui.l9Fix === null){
+        h += '<div class="l9-retry" id="feedback">'
+          + '<div class="fb-title">🤔 「' + esc(raw.tokens[ui.l9WrongChip]) + '」这部分没有错，再想想</div>'
+          + '<div class="fb-exp">错的不在这里。回到原题，把整句话重新读一遍，看看哪个词用得不对劲。</div>'
+          + '<button class="btn-primary" data-action="l9-back">回到原题 🔍</button>'
+          + '</div>';
+      }
       if (ui.l9Stage === 2 || (ui.l9Stage === 3 && ui.l9Fix !== null)){
         const fixesHTML = prep.fixes.map(function(f){
           return '<button class="opt' + l9FixState(prep, f) + '" data-action="l9-fix" data-value="' + esc(f) + '"' + (ui.answered ? " disabled" : "") + '><span class="eng">' + esc(f) + '</span></button>';
@@ -964,6 +984,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     const errs = ui.results.filter(function(r){ return !r.correct; });
     const stars = ui.newStars;
     const best = state.stars[lv] || 0;
+    const totalMisses = ui.results.reduce(function(a, r){ return a + (r.misses || 0); }, 0);
     let h = '<div class="result-card">';
     h += '<div class="res-kicker">' + (ui.isReview ? "错题回炉" : "第 " + lv + " 关") + ' · ' + meta.icon + ' ' + meta.name + '</div>';
     if (ui.isReview){
@@ -981,11 +1002,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
       }
       h += '</div>';
     }
+    if (lv === 9 && totalMisses > 0) h += '<div class="res-chips" style="margin-top:-.5rem"><span class="res-chip review-note">本轮找茬时选错 <b>' + totalMisses + '</b> 次（不影响星级，但说明找错的眼力还要练）</span></div>';
     if (errs.length){
       h += '<div class="err-head">📌 本轮错题回看（' + errs.length + ' 题）</div><div class="err-list">';
       errs.forEach(function(r, i){
         h += '<div class="err-item">'
-          + '<div class="err-q"><span class="err-badge">错题 ' + (i + 1) + '</span><span class="eq eng">' + esc(promptText(r.level, r.prep.raw)) + '</span></div>'
+          + '<div class="err-q"><span class="err-badge">错题 ' + (i + 1) + '</span>' + (r.misses ? '<span class="err-miss">找茬时选错 ' + r.misses + ' 次</span>' : "") + '<span class="eq eng">' + esc(promptText(r.level, r.prep.raw)) + '</span></div>'
           + '<div class="err-line"><span class="err-yours">你的答案：<span class="eng">' + esc(r.userText) + '</span></span>'
           + '<span class="err-right">正确答案：<span class="eng">' + esc(r.correctText) + '</span></span></div>'
           + '<div class="err-exp">💡 ' + esc(r.exp) + '</div>'
@@ -1043,6 +1065,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     if (action === "l8-submit"){ l8Submit(); return; }
     if (action === "l9-chip"){ l9Click(Number(target.getAttribute("data-idx"))); return; }
     if (action === "l9-fix"){ l9Fix(target.getAttribute("data-value")); return; }
+    if (action === "l9-back"){ l9Back(); return; }
     if (action === "next"){ nextQuestion(); return; }
     if (action === "retry-round"){ retryRound(); return; }
     if (action === "review-wrong"){ reviewWrong(); return; }
@@ -1064,7 +1087,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     totalStarsEarned: totalStarsEarned, seenCountAll: seenCountAll,
     startRound: startRound, retryRound: retryRound, reviewWrong: reviewWrong,
     pickOption: pickOption, l7Pick: l7Pick, l7Unpick: l7Unpick, l7Submit: l7Submit,
-    l8Cycle: l8Cycle, l8Submit: l8Submit, l9Click: l9Click, l9Fix: l9Fix, nextQuestion: nextQuestion,
+    l8Cycle: l8Cycle, l8Submit: l8Submit, l9Click: l9Click, l9Fix: l9Fix, l9Back: l9Back, nextQuestion: nextQuestion,
     viewHome: viewHome, viewLevel: viewLevel, viewResult: viewResult, feedbackHTML: feedbackHTML,
     getState: function(){ return state; },
     setState: function(s){ state = sanitizeState(s); },
