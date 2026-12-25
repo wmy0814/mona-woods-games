@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Penny 的大采购 · NCE 1 Lesson 41–42 九关大闯关</title>
+<style>
+:root{
+  --bg:#0F2B46;
+  --card:#FFFFFF;
+  --ink:#0F2B46;
+  --ink2:#1E293B;
+  --muted:#718096;
+  --line:#E2E8F0;
+  --line-strong:#CBD5E0;
+  --soft:#F7FAFC;
+  --teal:#2DD4BF; --teal-dk:#1FB8A3; --teal-ink:#0F2B46; --teal-soft:#E6FFFA;
+  --blue:#4299E1; --blue-dk:#2B6CB0; --blue-ink:#2B6CB0; --blue-soft:#DFF6FF;
+  --amber:#ED8936; --amber-dk:#C05621; --amber-ink:#975A16; --amber-soft:#FEFCBF;
+  --green:#2DD4BF; --green-ink:#276749; --green-soft:#DEF7EC;
+  --red:#FC8181; --red-ink:#742A2A; --red-soft:#FED7D7;
+  --star:#FBBF24;
+  --on-dark:rgba(255,255,255,.72);
+  --pill-dark:rgba(255,255,255,.12);
+  --pill-line:rgba(255,255,255,.22);
+  --shadow:0 10px 40px rgba(0,0,0,.22);
+  --shadow-sm:0 4px 14px rgba(0,0,0,.16);
+  --radius:20px;
+}
+*{box-sizing:border-box;}
+html{font-size:16px;}
+html.big{font-size:19px;}
+body{
+  margin:0; min-height:100vh; color:var(--ink); line-height:1.55;
+  font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Noto Sans SC","Segoe UI",sans-serif;
+  background-color:var(--bg);
+  background-image:
+    radial-gradient(circle at 12% -4%, rgba(45,212,191,.14) 0, transparent 34%),
+    radial-gradient(circle at 90% 0%, rgba(66,153,225,.12) 0, transparent 30%);
+  background-attachment:fixed;
+}
+button{font:inherit; color:inherit; cursor:pointer;}
+button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offset:2px;}
+.eng{font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif;}
+.wrap{max-width:1000px; margin:0 auto; padding:20px 16px 64px;}
+@keyframes popIn{0%{transform:scale(.96); opacity:0} 100%{transform:scale(1); opacity:1}}
+@keyframes starPop{0%{transform:scale(0) rotate(-30deg)} 70%{transform:scale(1.25) rotate(8deg)} 100%{transform:scale(1) rotate(0)}}
+@keyframes shake{0%,100%{transform:translateX(0)} 25%{transform:translateX(-4px)} 75%{transform:translateX(4px)}}
+
+/* 站点顶栏（与 mona-woods-games 各游戏页一致） */
+.site-header{position:sticky; top:0; z-index:20; display:flex; align-items:center; gap:12px; padding:12px 20px; background:var(--bg); border-bottom:2px solid rgba(45,212,191,.2);}
+.site-logo{width:44px; height:44px; border-radius:50%; overflow:hidden; flex:none; box-shadow:0 2px 8px rgba(0,0,0,.2); background:var(--teal-soft);}
+.site-logo img{width:100%; height:100%; object-fit:cover; display:block;}
+.site-title{color:#fff; flex:1; min-width:0;}
+.site-title h1{font-size:18px; font-weight:600; margin:0; line-height:1.3; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+.site-title p{font-size:12px; color:rgba(255,255,255,.6); margin:2px 0 0;}
+.home-btn{display:inline-block; background:rgba(255,255,255,.15); color:#fff; border:1px solid rgba(255,255,255,.2); padding:6px 14px; border-radius:20px; font-size:13px; cursor:pointer; transition:.2s; white-space:nowrap;}
+.home-btn:hover{background:rgba(255,255,255,.25);}
+
+/* 首页 */
+.hero{background:var(--card); border-radius:var(--radius); box-shadow:var(--shadow); padding:1.7rem 1.5rem 1.5rem; margin:1rem 0 1rem; text-align:center; display:flex; flex-direction:column; align-items:center;}
+.hero-badge{width:5rem; height:5rem; border-radius:50%; overflow:hidden; display:flex; align-items:center; justify-content:center; font-size:2.6rem; background:var(--teal-soft); box-shadow:0 4px 14px rgba(0,0,0,.18); margin-bottom:.7rem;}
+.hero-badge img{width:100%; height:100%; object-fit:cover; display:block;}
+.hero-text{text-align:center;}
+.hero-kicker{display:inline-block; font-size:.78rem; font-weight:700; color:var(--ink); background:var(--teal-soft); border-radius:999px; padding:.25rem .85rem;}
+.hero h1{font-size:1.9rem; margin:.55rem 0 .25rem; line-height:1.25; color:var(--ink);}
+.hero-sub{margin:0; color:var(--muted); font-size:.95rem;}
+.toolbar{display:flex; flex-wrap:wrap; gap:.7rem; justify-content:space-between; align-items:center; margin-bottom:.55rem;}
+.seg{display:inline-flex; background:var(--pill-dark); border-radius:999px; padding:.25rem; gap:.15rem; flex-wrap:wrap;}
+.seg-btn{border:0; background:transparent; padding:.45rem .9rem; border-radius:999px; font-size:.86rem; font-weight:700; color:var(--on-dark); transition:.15s;}
+.seg-btn.active{background:var(--teal); color:var(--ink);}
+.toolbar-right{display:flex; gap:.5rem; flex-wrap:wrap;}
+.tool-btn{border:1px solid var(--pill-line); background:var(--pill-dark); color:#fff; border-radius:999px; padding:.45rem .9rem; font-size:.86rem; font-weight:700; transition:.15s;}
+.tool-btn:hover{background:rgba(255,255,255,.22);}
+.tool-btn.active{background:var(--teal); border-color:var(--teal); color:var(--ink);}
+.tool-btn.ghost{color:var(--on-dark); font-weight:600;}
+.summary{display:flex; flex-wrap:wrap; gap:.35rem .9rem; color:var(--on-dark); font-size:.86rem; margin:.2rem .5rem .4rem;}
+.summary b{color:#fff;}
+.summary .dot{opacity:.45;}
+
+.tier{margin:1.3rem 0 1.7rem;}
+.tier-head{display:flex; align-items:center; gap:.6rem; flex-wrap:wrap; margin-bottom:.75rem; padding-left:.15rem;}
+.tier-tag{font-size:.74rem; font-weight:800; letter-spacing:.06em; padding:.22rem .7rem; border-radius:999px; color:#fff;}
+.tier-head h2{font-size:1.12rem; margin:0; color:#fff;}
+.tier-note{font-size:.82rem; color:var(--on-dark);}
+.t-teal .tier-tag{background:linear-gradient(135deg,#2DD4BF,#1FB8A3); color:var(--ink);}
+.t-blue .tier-tag{background:linear-gradient(135deg,#4299E1,#2B6CB0);}
+.t-amber .tier-tag{background:linear-gradient(135deg,#ED8936,#C05621);}
+.level-grid{display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px;}
+@media (max-width:860px){.level-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:560px){.level-grid{grid-template-columns:1fr;}}
+
+.level-card{position:relative; text-align:left; border:0; border-radius:16px; padding:1rem 1.1rem .9rem; box-shadow:0 4px 14px rgba(0,0,0,.18); display:flex; flex-direction:column; gap:.45rem; transition:transform .16s, box-shadow .16s, filter .16s; overflow:hidden; min-height:11rem; width:100%;}
+.level-card.t-teal{background:linear-gradient(135deg,#2DD4BF 0%,#1FB8A3 100%); --on:#0F2B46; --on-soft:rgba(15,43,70,.78); --on-faint:rgba(15,43,70,.3); --on-pill:rgba(15,43,70,.16); --on-line:rgba(15,43,70,.22); --on-num:rgba(15,43,70,.16);}
+.level-card.t-blue{background:linear-gradient(135deg,#4299E1 0%,#2B6CB0 100%); --on:#fff; --on-soft:rgba(255,255,255,.85); --on-faint:rgba(255,255,255,.45); --on-pill:rgba(255,255,255,.22); --on-line:rgba(255,255,255,.3); --on-num:rgba(255,255,255,.25);}
+.level-card.t-amber{background:linear-gradient(135deg,#ED8936 0%,#C05621 100%); --on:#fff; --on-soft:rgba(255,255,255,.88); --on-faint:rgba(255,255,255,.5); --on-pill:rgba(255,255,255,.22); --on-line:rgba(255,255,255,.32); --on-num:rgba(255,255,255,.25);}
+.level-card:hover:not(.locked){transform:translateY(-3px); box-shadow:0 8px 22px rgba(0,0,0,.28);}
+.level-card.locked{filter:grayscale(.7); opacity:.5; cursor:not-allowed;}
+.lc-head{display:flex; justify-content:space-between; align-items:center; width:100%;}
+.lc-badge{font-size:.8rem; font-weight:800; border-radius:999px; padding:.2rem .65rem; background:var(--on-pill); color:var(--on);}
+.stars{font-size:1rem; letter-spacing:.08em; color:var(--on-faint);}
+.stars .on{color:var(--star);}
+.level-card.t-teal .stars .on{color:#fff; text-shadow:0 0 2px rgba(15,43,70,.5);}
+.lc-title{font-size:1.15rem; font-weight:800; display:flex; align-items:center; gap:.45rem; line-height:1.35; color:var(--on);}
+.lc-title .ic{font-size:1.35rem;}
+.lc-desc{color:var(--on-soft); font-size:.87rem; line-height:1.5; flex:1; display:block;}
+.lc-foot{display:flex; justify-content:space-between; align-items:center; gap:.4rem; font-size:.78rem; color:var(--on-soft); border-top:1px solid var(--on-line); padding-top:.55rem; margin-top:.15rem; width:100%;}
+.lc-go{font-weight:800; text-align:right; color:var(--on);}
+.home-note{font-size:.83rem; color:var(--on-dark); background:rgba(255,255,255,.06); border:1px dashed var(--pill-line); border-radius:14px; padding:.75rem .95rem; margin:1rem 0 0; line-height:1.65;}
+.up-link{display:inline-block; margin-top:1rem; color:var(--teal); font-size:.88rem; font-weight:700; text-decoration:none;}
+.up-link:hover{text-decoration:underline;}
+
+/* 答题页 */
+.level-top{display:flex; align-items:center; gap:.75rem; flex-wrap:wrap; margin:6px 0 .8rem;}
+.btn-ghost{border:1px solid var(--pill-line); background:var(--pill-dark); color:#fff; padding:.45rem .9rem; border-radius:999px; font-weight:700; font-size:.88rem; transition:.15s; text-decoration:none;}
+.btn-ghost:hover{background:rgba(255,255,255,.24);}
+.lv-title{font-size:1.18rem; font-weight:800; flex:1; min-width:11rem; display:flex; align-items:center; gap:.35rem; flex-wrap:wrap; color:#fff;}
+.lv-tag{font-size:.74rem; background:rgba(45,212,191,.22); color:#2DD4BF; padding:.2rem .6rem; border-radius:999px; font-weight:800;}
+.lv-review-badge{font-size:.74rem; background:var(--amber-soft); color:var(--amber-ink); padding:.2rem .6rem; border-radius:999px; font-weight:800;}
+.lv-score{font-size:.86rem; color:var(--on-dark); background:var(--pill-dark); border:1px solid var(--pill-line); border-radius:999px; padding:.4rem .85rem; white-space:nowrap;}
+.lv-score b{color:#fff; font-size:1.06rem;}
+.progress-row{display:flex; align-items:center; gap:.8rem; margin-bottom:.9rem;}
+.progress{flex:1; height:.62rem; background:rgba(255,255,255,.15); border-radius:999px; overflow:hidden;}
+.progress-fill{height:100%; background:var(--teal); border-radius:999px; transition:width .3s;}
+.progress-text{font-variant-numeric:tabular-nums; font-weight:800; color:var(--on-dark); font-size:.86rem; white-space:nowrap;}
+
+.q-card{background:var(--card); border-radius:var(--radius); padding:1.6rem 1.6rem 1.7rem; box-shadow:var(--shadow); animation:popIn .22s ease-out;}
+@media (max-width:560px){.q-card{padding:1.1rem 1rem 1.2rem;}}
+.q-top{display:flex; justify-content:space-between; align-items:center; gap:.75rem; margin-bottom:.9rem;}
+.q-badge{font-size:.78rem; font-weight:700; color:var(--muted); background:var(--soft); border-radius:999px; padding:.26rem .8rem;}
+.q-icon{width:3.1rem; height:3.1rem; display:flex; align-items:center; justify-content:center; font-size:1.95rem; background:var(--teal-soft); border-radius:1rem; flex:none;}
+.q-ask{color:var(--muted); margin:.4rem 0 1rem; font-size:.94rem; line-height:1.6;}
+.q-ask.strong{color:var(--ink); font-weight:800; font-size:1rem; margin-top:.2rem;}
+.q-word{font-size:2.6rem; font-weight:800; text-align:center; margin:.25rem 0 .05rem; line-height:1.2; word-break:break-word;}
+.q-cn{text-align:center; font-size:1.12rem; color:var(--muted); margin-bottom:.55rem;}
+.q-cn-big{font-size:1.5rem; font-weight:800; text-align:center; margin:.25rem 0 .1rem; line-height:1.4;}
+.q-cn-mid{font-size:1.12rem; font-weight:800; text-align:center; margin:.1rem 0 .2rem;}
+.q-mul{display:flex; justify-content:center; align-items:center; gap:.7rem; flex-wrap:wrap; margin:.35rem 0 .45rem;}
+.q-mul .base{font-size:1.65rem; font-weight:800;}
+.mul-x{font-size:1.15rem; font-weight:800; background:var(--teal-soft); color:var(--ink); padding:.18rem .7rem; border-radius:.7rem;}
+.q-sent{font-size:1.55rem; font-weight:700; line-height:1.7; text-align:center; margin:.5rem 0 .3rem; word-break:break-word;}
+.q-tag{display:inline-block; font-size:.84rem; font-weight:800; color:var(--teal-dk); background:var(--teal-soft); padding:.26rem .7rem; border-radius:.65rem; margin-bottom:.65rem;}
+.q-bubble{background:var(--soft); border:1px solid var(--line); border-radius:1.1rem; padding:.9rem 1.15rem; font-size:1.38rem; font-weight:700; line-height:1.5; margin-bottom:.85rem; word-break:break-word;}
+.q-bubble::before{content:"💬"; margin-right:.45rem;}
+
+.opt-row{display:grid; gap:.75rem;}
+.opt-row.three{grid-template-columns:repeat(3,minmax(0,1fr));}
+.opt-row.four{grid-template-columns:repeat(4,minmax(0,1fr));}
+.opt-row.four .opt{font-size:1.32rem;}
+.opt-grid{display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:.75rem;}
+.opt-grid.one{grid-template-columns:1fr;}
+@media (max-width:640px){.opt-row.three,.opt-row.four{grid-template-columns:repeat(2,minmax(0,1fr));} .opt-grid{grid-template-columns:1fr;}}
+.opt{display:flex; align-items:center; justify-content:center; gap:.45rem; min-height:3.9rem; padding:.75rem .9rem; border-radius:14px; border:2px solid var(--line); background:var(--soft); font-size:1.16rem; font-weight:600; transition:transform .12s, border-color .12s, background .12s, box-shadow .12s; text-align:center; line-height:1.35; cursor:pointer; color:var(--ink);}
+.opt:hover:not(:disabled){border-color:var(--teal); background:var(--teal-soft); transform:translateY(-2px); box-shadow:0 6px 16px rgba(45,212,191,.18);}
+.opt:disabled{cursor:default;}
+.opt.short{min-height:4.3rem; font-size:1.45rem;}
+.opt .opt-key{width:1.65rem; height:1.65rem; flex:none; border-radius:.5rem; background:var(--line); color:var(--muted); font-size:.82rem; font-weight:800; display:inline-flex; align-items:center; justify-content:center;}
+.opt.correct{border-color:var(--green); background:var(--green-soft); color:var(--green-ink); box-shadow:0 0 0 3px rgba(45,212,191,.18);}
+.opt.wrong{border-color:var(--red); background:var(--red-soft); color:var(--red-ink); animation:shake .3s;}
+.opt.dim{opacity:.5;}
+.opt.correct .opt-key{background:var(--teal); color:var(--ink);}
+.opt.wrong .opt-key{background:var(--red); color:var(--red-ink);}
+.blank{display:inline-block; min-width:5.4rem; padding:.02rem .55rem; border-bottom:3px solid var(--line-strong); color:#A0AEC0; text-align:center; margin:0 .2rem;}
+.blank.empty{border-bottom-style:dashed; letter-spacing:.03em;}
+.blank.ok{color:var(--green-ink); border-bottom-color:var(--teal); background:var(--green-soft); border-radius:.45rem .45rem 0 0;}
+.blank.bad{color:var(--red-ink); border-bottom-color:var(--red); background:var(--red-soft); border-radius:.45rem .45rem 0 0; text-decoration:line-through;}
+
+.tray-label{font-size:.8rem; font-weight:800; color:var(--muted); margin:.85rem 0 .4rem; letter-spacing:.02em;}
+.tray{border:2px dashed var(--line-strong); border-radius:14px; padding:.7rem; min-height:3.9rem; display:flex; flex-wrap:wrap; gap:.55rem; align-items:center; background:var(--soft);}
+.answer-tray{background:#fff; border-style:solid; border-color:var(--teal);}
+.answer-tray.bad{border-color:var(--red);}
+.tray-empty{color:#A0AEC0; font-size:.9rem;}
+.chip{border:2px solid var(--teal); background:var(--teal-soft); color:var(--ink); border-radius:10px; padding:.48rem .88rem; font-size:1.13rem; font-weight:700; line-height:1.2; transition:transform .1s, border-color .12s, background .12s; cursor:pointer;}
+.chip:hover:not(:disabled){background:var(--teal); transform:translateY(-2px);}
+.chip:disabled{cursor:default; opacity:1;}
+.chip.punct{border-style:solid; background:var(--amber-soft); color:var(--amber-ink); padding:.48rem .72rem; min-width:2.5rem;}
+.chip.punct:hover:not(:disabled){background:#FDE68A;}
+.answer-tray .chip{background:#fff;}
+.answer-tray .chip:hover:not(:disabled){background:var(--teal-soft);}
+.answer-tray.bad .chip{border-color:var(--line); background:var(--soft);}
+.chip.static{cursor:default;}
+.chip.static:hover{border-color:var(--teal); background:#fff; transform:none;}
+.chip.punct.static{background:var(--amber-soft);}
+.action-row{display:flex; justify-content:center; gap:.75rem; margin-top:1.05rem; flex-wrap:wrap;}
+
+.btn-primary{border:0; background:var(--teal); color:var(--ink); font-weight:800; font-size:1.02rem; padding:.78rem 1.55rem; border-radius:12px; box-shadow:0 4px 14px rgba(45,212,191,.25); transition:transform .12s, background .12s; cursor:pointer;}
+.btn-primary:hover{background:var(--teal-dk); transform:translateY(-2px);}
+.btn-primary:active{transform:scale(.97);}
+.btn-soft{border:0; background:var(--line); color:var(--ink); font-weight:800; font-size:1rem; padding:.78rem 1.25rem; border-radius:12px; cursor:pointer; transition:.15s;}
+.btn-soft:hover{background:var(--line-strong);}
+
+.q-orig{background:var(--soft); border:1px solid var(--line); border-radius:.9rem; padding:.7rem .95rem; font-size:1.12rem; display:flex; gap:.6rem; align-items:baseline; flex-wrap:wrap; margin-bottom:.6rem;}
+.lbl{font-size:.76rem; font-weight:800; color:var(--muted); background:var(--line); padding:.14rem .5rem; border-radius:.45rem; flex:none;}
+.q-inst{display:flex; gap:.55rem; align-items:center; flex-wrap:wrap; margin-bottom:.85rem; font-size:1.02rem;}
+.q-inst b{color:var(--amber-ink); background:var(--amber-soft); padding:.18rem .65rem; border-radius:.6rem;}
+.q-inst .hint{color:var(--muted); font-size:.82rem;}
+.transform-box{background:#fff; border:2px solid var(--line); border-radius:14px; padding:1.1rem 1.15rem; display:flex; flex-wrap:wrap; align-items:center; gap:.42rem .5rem; font-size:1.42rem; font-weight:700; line-height:1.65;}
+.transform-box .fixed{white-space:pre-wrap;}
+.slot{display:inline-flex; align-items:center; gap:.28rem; border:2px solid var(--teal); background:var(--teal-soft); color:var(--ink); border-radius:.75rem; padding:.08rem .55rem; font-size:1.3rem; font-weight:800; line-height:1.45; cursor:pointer; transition:transform .1s, background .12s; font-family:inherit;}
+.slot:hover:not(:disabled){background:var(--teal); transform:translateY(-1px);}
+.slot .cyc{font-size:.78rem; opacity:.55;}
+.slot:disabled{cursor:default;}
+.slot.correct{border-color:var(--teal); background:var(--green-soft); color:var(--green-ink);}
+.slot.wrong{border-color:var(--red); background:var(--red-soft); color:var(--red-ink);}
+.slot.correct .cyc,.slot.wrong .cyc{display:none;}
+
+.l9-sentence{display:flex; flex-wrap:wrap; gap:.52rem; align-items:center; margin:.35rem 0 .35rem; padding:.9rem; background:var(--soft); border:2px solid var(--line); border-radius:14px;}
+.tok{border:2px solid var(--line); background:#fff; border-radius:.85rem; padding:.48rem .82rem; font-size:1.22rem; font-weight:700; line-height:1.25; cursor:pointer; transition:transform .1s, border-color .12s, background .12s; font-family:inherit; text-align:left; color:var(--ink);}
+.tok:hover:not(:disabled){border-color:var(--teal); background:var(--teal-soft); transform:translateY(-2px);}
+.tok:disabled{cursor:default;}
+.tok.dim{opacity:.45;}
+.tok.bug{border-color:#E53E3E; background:var(--red-soft); color:#9B2C2C; box-shadow:0 0 0 3px rgba(229,62,62,.18); opacity:1;}
+.tok.wrongpick{border-color:var(--line-strong); background:var(--line); color:var(--muted); text-decoration:line-through; opacity:.9;}
+.l9-step2{margin-top:1rem; animation:popIn .22s ease-out;}
+
+.feedback{margin-top:1.05rem; border-radius:14px; padding:1.05rem 1.2rem 1.15rem; border:2px solid; animation:popIn .2s ease-out;}
+.feedback.ok{background:var(--green-soft); border-color:var(--teal);}
+.feedback.err{background:var(--red-soft); border-color:var(--red);}
+.fb-title{font-weight:800; font-size:1.08rem; margin-bottom:.35rem;}
+.feedback.ok .fb-title{color:var(--green-ink);}
+.feedback.err .fb-title{color:var(--red-ink);}
+.fb-ans{font-size:1.12rem; margin:.2rem 0 .3rem; line-height:1.55; word-break:break-word;}
+.fb-lbl{font-size:.76rem; font-weight:800; padding:.12rem .5rem; border-radius:.45rem; margin-right:.45rem; background:rgba(255,255,255,.85); color:var(--ink);}
+.fb-val{font-weight:800;}
+.feedback.ok .fb-val{color:var(--green-ink);}
+.feedback.err .fb-val{color:#9B2C2C;}
+.fb-yours{font-size:.9rem; color:var(--muted); margin-bottom:.25rem; text-decoration:line-through;}
+.fb-exp{background:rgba(255,255,255,.8); border-radius:.75rem; padding:.58rem .8rem; font-size:.92rem; line-height:1.65; color:#2D3748; margin:.45rem 0 .85rem;}
+.feedback .btn-next{display:block; margin-left:auto;}
+
+/* 结算页 */
+.result-card{background:var(--card); border-radius:var(--radius); padding:1.9rem 1.5rem 1.6rem; box-shadow:var(--shadow); text-align:center; margin:.5rem auto 0; max-width:820px;}
+.res-kicker{font-size:.8rem; font-weight:800; letter-spacing:.06em; color:var(--muted);}
+.res-stars{font-size:3.2rem; letter-spacing:.15em; margin:.4rem 0 .1rem; color:var(--line); line-height:1.2;}
+.res-stars .on{color:var(--star); display:inline-block; animation:starPop .45s ease-out both;}
+.res-stars .on:nth-child(2){animation-delay:.12s;}
+.res-stars .on:nth-child(3){animation-delay:.24s;}
+.result-card h2{font-size:1.85rem; margin:.15rem 0 .35rem;}
+.res-comment{color:var(--muted); margin:0 0 .95rem; font-size:1rem;}
+.res-chips{display:flex; flex-wrap:wrap; justify-content:center; gap:.5rem; margin-bottom:1.1rem;}
+.res-chip{background:var(--soft); border-radius:999px; padding:.34rem .85rem; font-size:.84rem; font-weight:600; color:var(--muted);}
+.res-chip b{color:var(--ink);}
+.res-chip.review-note{background:var(--amber-soft); color:var(--amber-ink);}
+.err-head{font-size:.94rem; font-weight:800; margin:1rem 0 .35rem; text-align:left; color:var(--ink);}
+.err-list{display:flex; flex-direction:column; gap:.7rem;}
+.err-item{background:var(--soft); border:1px solid var(--line); border-radius:14px; padding:.8rem .95rem; text-align:left;}
+.err-q{font-weight:700; margin-bottom:.22rem; display:flex; align-items:baseline; gap:.5rem; flex-wrap:wrap;}
+.err-badge{font-size:.7rem; background:var(--red-soft); color:#9B2C2C; border-radius:.45rem; padding:.1rem .45rem; font-weight:800; flex:none;}
+.err-q .eq{font-weight:800; line-height:1.55; word-break:break-word;}
+.err-line{font-size:.86rem; display:flex; flex-wrap:wrap; gap:.2rem 1rem; margin:.15rem 0 .28rem;}
+.err-yours{color:#E53E3E; text-decoration:line-through;}
+.err-right{color:var(--green-ink); font-weight:700;}
+.err-exp{font-size:.85rem; color:#4A5568; line-height:1.6;}
+.res-actions{display:flex; flex-wrap:wrap; gap:.65rem; justify-content:center; margin-top:1.3rem;}
+.res-note{font-size:.79rem; color:var(--muted); margin-top:.85rem;}
+.result-card .btn-ghost{border-color:var(--line); background:#fff; color:var(--ink);}
+.result-card .btn-ghost:hover{background:var(--soft);}
+@media (max-width:560px){.site-header{padding:10px 14px;} .site-logo{width:38px; height:38px;} .site-title h1{font-size:15px;} .site-title p{font-size:11px;}}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-logo"><img src="../../../../assets/logo.png" alt="Mona Woods"></div>
+  <div class="site-title"><h1>L41-42 语法闯关</h1><p>NCE 1 · Lesson 41–42 · there be · 量词 · some / any</p></div>
+  <button class="home-btn" data-action="go-home">🏠 主页</button>
+</header>
+<div id="app" class="wrap"></div>
+<script>
+(function(){
+  "use strict";
+  const BANK = {"1":[{"id":"L1_01","sub":"a","word":"bird","cn":"一只鸟","icon":"🕊️","ans":"a","options":["a","an","some"],"exp":"bird 是可数名词单数，以辅音音素 /b/ 开头，用 a bird。"},{"id":"L1_02","sub":"a","word":"passport","cn":"一本护照","icon":"🛂","ans":"a","options":["a","an","some"],"exp":"passport 是可数名词单数，辅音音素 /p/ 开头，用 a passport。"},{"id":"L1_03","sub":"a","word":"spoon","cn":"一把勺子","icon":"🥄","ans":"a","options":["a","an","some"],"exp":"spoon 是可数名词单数，辅音音素 /s/ 开头，用 a spoon。"},{"id":"L1_04","sub":"a","word":"tie","cn":"一条领带","icon":"👔","ans":"a","options":["a","an","some"],"exp":"tie 是可数名词单数，辅音音素 /t/ 开头，用 a tie。"},{"id":"L1_05","sub":"a","word":"hammer","cn":"一把锤子","icon":"🔨","ans":"a","options":["a","an","some"],"exp":"hammer 是可数名词单数，辅音音素 /h/ 开头，用 a hammer。"},{"id":"L1_06","sub":"a","word":"vase","cn":"一个花瓶","icon":"🏺","ans":"a","options":["a","an","some"],"exp":"vase 是可数名词单数，辅音音素 /v/ 开头，用 a vase。"},{"id":"L1_07","sub":"a","word":"suit","cn":"一套西装","icon":"🤵","ans":"a","options":["a","an","some"],"exp":"suit 是可数名词单数，辅音音素 /s/ 开头，用 a suit。"},{"id":"L1_08","sub":"a","word":"cup","cn":"一个杯子","icon":"☕","ans":"a","options":["a","an","some"],"exp":"cup 是可数名词单数，辅音音素 /k/ 开头，用 a cup。"},{"id":"L1_09","sub":"a","word":"car","cn":"一辆小汽车","icon":"🚗","ans":"a","options":["a","an","some"],"exp":"car 是可数名词单数，辅音音素 /k/ 开头，用 a car。"},{"id":"L1_10","sub":"a","word":"bag","cn":"一个包","icon":"👜","ans":"a","options":["a","an","some"],"exp":"bag 是可数名词单数，辅音音素 /b/ 开头，用 a bag。"},{"id":"L1_11","sub":"an","word":"apple","cn":"一个苹果","icon":"🍎","ans":"an","options":["a","an","some"],"exp":"apple 是可数名词单数，以元音音素 /æ/ 开头，要用 an apple！"},{"id":"L1_12","sub":"an","word":"orange","cn":"一个橙子","icon":"🍊","ans":"an","options":["a","an","some"],"exp":"orange 是可数名词单数，以元音音素 /ɒ/ 开头，要用 an orange！"},{"id":"L1_13","sub":"an","word":"egg","cn":"一个鸡蛋","icon":"🥚","ans":"an","options":["a","an","some"],"exp":"egg 是可数名词单数，以元音音素 /e/ 开头，要用 an egg！"},{"id":"L1_14","sub":"an","word":"umbrella","cn":"一把雨伞","icon":"☂️","ans":"an","options":["a","an","some"],"exp":"umbrella 是可数名词单数，以元音音素 /ʌ/ 开头，要用 an umbrella！"},{"id":"L1_15","sub":"an","word":"empty bottle","cn":"一个空瓶子","icon":"🍾","ans":"an","options":["a","an","some"],"exp":"empty 以元音音素 /e/ 开头，修饰单数 bottle，要用 an empty bottle！"},{"id":"L1_16","sub":"an","word":"old cup","cn":"一个旧杯子","icon":"🍵","ans":"an","options":["a","an","some"],"exp":"old 以元音音素 /əʊ/ 开头，修饰单数 cup，要用 an old cup！"},{"id":"L1_17","sub":"an","word":"ice cream","cn":"一个冰淇淋","icon":"🍦","ans":"an","options":["a","an","some"],"exp":"ice cream 以元音音素 /aɪ/ 开头，单数用 an ice cream！"},{"id":"L1_18","sub":"an","word":"armchair","cn":"一把扶手椅","icon":"🪑","ans":"an","options":["a","an","some"],"exp":"armchair 是可数名词单数，以元音音素 /ɑː/ 开头，要用 an armchair！"},{"id":"L1_19","sub":"u_some","word":"bread","cn":"一些面包","icon":"🍞","ans":"some","options":["a","an","some"],"exp":"bread 是不可数名词！前面绝不能加 a/an，肯定句说「一些」用 some bread。"},{"id":"L1_20","sub":"u_some","word":"cheese","cn":"一些乳酪","icon":"🧀","ans":"some","options":["a","an","some"],"exp":"cheese 是不可数名词！不能说 a cheese，笼统说一些用 some cheese。"},{"id":"L1_21","sub":"u_some","word":"soap","cn":"一些肥皂","icon":"🧼","ans":"some","options":["a","an","some"],"exp":"soap 是不可数名词！前面不加 a/an，用 some soap。"},{"id":"L1_22","sub":"u_some","word":"chocolate","cn":"一些巧克力","icon":"🍫","ans":"some","options":["a","an","some"],"exp":"chocolate 是不可数名词！前面不加 a/an，用 some chocolate。"},{"id":"L1_23","sub":"u_some","word":"sugar","cn":"一些糖","icon":"🧂","ans":"some","options":["a","an","some"],"exp":"sugar 是不可数名词！颗粒状数不清，用 some sugar，不加 a/an。"},{"id":"L1_24","sub":"u_some","word":"coffee","cn":"一些咖啡","icon":"☕","ans":"some","options":["a","an","some"],"exp":"coffee 是不可数名词！不能加 a/an，用 some coffee。"},{"id":"L1_25","sub":"u_some","word":"tea","cn":"一些茶","icon":"🍵","ans":"some","options":["a","an","some"],"exp":"tea 是不可数名词！液体/茶叶类不能直接加 a/an，用 some tea。"},{"id":"L1_26","sub":"u_some","word":"tobacco","cn":"一些烟丝","icon":"🚬","ans":"some","options":["a","an","some"],"exp":"tobacco 是不可数名词！前面不加 a/an，用 some tobacco。"},{"id":"L1_27","sub":"u_some","word":"milk","cn":"一些牛奶","icon":"🥛","ans":"some","options":["a","an","some"],"exp":"milk 是液体不可数名词！不能说 a milk，用 some milk。"},{"id":"L1_28","sub":"u_some","word":"water","cn":"一些水","icon":"💧","ans":"some","options":["a","an","some"],"exp":"water 是液体不可数名词！前面不加 a/an，用 some water。"},{"id":"L1_29","sub":"u_some","word":"butter","cn":"一些黄油","icon":"🧈","ans":"some","options":["a","an","some"],"exp":"butter 是不可数名词！块状/膏状食物不直接加 a，用 some butter。"},{"id":"L1_30","sub":"u_some","word":"jam","cn":"一些果酱","icon":"🍓","ans":"some","options":["a","an","some"],"exp":"jam 是不可数名词！前面不加 a/an，用 some jam。"},{"id":"L1_31","sub":"p_some","word":"birds","cn":"一些鸟","icon":"🕊️","ans":"some","options":["a","an","some"],"exp":"birds 已经是复数了！前面不能用 a/an，肯定句用 some birds。"},{"id":"L1_32","sub":"p_some","word":"spoons","cn":"一些勺子","icon":"🥄","ans":"some","options":["a","an","some"],"exp":"spoons 是可数名词复数，不能配 a/an，要用 some spoons。"},{"id":"L1_33","sub":"p_some","word":"plates","cn":"一些盘子","icon":"🍽️","ans":"some","options":["a","an","some"],"exp":"plates 是可数名词复数，前面不能加 a/an，用 some plates。"},{"id":"L1_34","sub":"p_some","word":"apples","cn":"一些苹果","icon":"🍎","ans":"some","options":["a","an","some"],"exp":"注意！虽然 apple 开头是元音，但 apples 是复数！复数绝不能用 an，要用 some apples。"},{"id":"L1_35","sub":"p_some","word":"cups","cn":"一些杯子","icon":"☕","ans":"some","options":["a","an","some"],"exp":"cups 是可数名词复数，前面不用 a/an，用 some cups。"},{"id":"L1_36","sub":"p_some","word":"flowers","cn":"一些花","icon":"🌸","ans":"some","options":["a","an","some"],"exp":"flowers 是可数名词复数，肯定句表示「一些」用 some flowers。"}],"2":[{"id":"L2_01","sub":"piece","cn":"一块乳酪","icon":"🧀","ans":"a piece of cheese","options":["a piece of cheese","a loaf of cheese","a bar of cheese","a piece cheese"],"exp":"乳酪用 piece：「一块乳酪」= a piece of cheese，千万别漏掉 of！"},{"id":"L2_02","sub":"piece","cn":"一片面包","icon":"🍞","ans":"a piece of bread","options":["a piece of bread","a bar of bread","a tin of bread","a bottle of bread"],"exp":"切成片的面包用 piece：a piece of bread（一整条才用 loaf）。"},{"id":"L2_03","sub":"piece","cn":"一张纸","icon":"📄","ans":"a piece of paper","options":["a piece of paper","a bar of paper","a loaf of paper","a pound of paper"],"exp":"「一张纸」固定用 a piece of paper。"},{"id":"L2_04","sub":"piece","cn":"一块蛋糕","icon":"🍰","ans":"a piece of cake","options":["a piece of cake","a loaf of cake","a tin of cake","a piece for cake"],"exp":"「一块蛋糕」用 a piece of cake，量词和名词之间必须用 of 连接。"},{"id":"L2_05","sub":"piece","cn":"一块巧克力（小片）","icon":"🍫","ans":"a piece of chocolate","options":["a piece of chocolate","a bottle of chocolate","a loaf of chocolate","a piece to chocolate"],"exp":"表示「一小块」用 a piece of chocolate，中间介词是 of 不是 to。"},{"id":"L2_06","sub":"loaf","cn":"一条/一个大面包","icon":"🥖","ans":"a loaf of bread","options":["a loaf of bread","a bar of bread","a loaf bread","a tin of bread"],"exp":"整条/整块大面包专属量词是 loaf：a loaf of bread，不能漏 of。"},{"id":"L2_07","sub":"loaf","cn":"盘子上一条面包","icon":"🥖","ans":"a loaf of bread","options":["a loaf of bread","a piece for bread","a loaf of breads","a bottle of bread"],"exp":"记住两条铁律：整条面包用 loaf，且 bread 不可数绝不加 s！"},{"id":"L2_08","sub":"loaf","cn":"给妈妈的一条面包","icon":"🥖","ans":"a loaf of bread","options":["a loaf of bread","an loaf of bread","a loafs of bread","a loaf off bread"],"exp":"一个面包用单数 a loaf of bread，of 只有一个 f，不是 off。"},{"id":"L2_09","sub":"loaf","cn":"书桌上的一条面包","icon":"🥖","ans":"a loaf of bread","options":["a loaf of bread","a bar of bread","a bread of loaf","a loafs of breads"],"exp":"语序是「数词 + 量词 + of + 不可数名词」：a loaf of bread。"},{"id":"L2_10","sub":"bar","cn":"一块肥皂","icon":"🧼","ans":"a bar of soap","options":["a bar of soap","a loaf of soap","a bottle of soap","a bar soap"],"exp":"肥皂是长条/方块状，专属量词 bar：a bar of soap。"},{"id":"L2_11","sub":"bar","cn":"一块/一条巧克力","icon":"🍫","ans":"a bar of chocolate","options":["a bar of chocolate","a loaf of chocolate","a tin of chocolate","a bar of chocolates"],"exp":"排块巧克力用 a bar of chocolate，chocolate 不可数不加 s。"},{"id":"L2_12","sub":"bar","cn":"给苏珊的一块巧克力","icon":"🍫","ans":"a bar of chocolate","options":["a bar of chocolate","a pound of chocolate","a bar for chocolate","an bar of chocolate"],"exp":"量词短语中间用 of：a bar of chocolate（for 是给某人 for Susan）。"},{"id":"L2_13","sub":"bar","cn":"盒子里面一块肥皂","icon":"🧼","ans":"a bar of soap","options":["a bar of soap","a piece for soap","a tin of soap","a bar of soaps"],"exp":"一块肥皂 = a bar of soap，soap 不可数永远不加 s。"},{"id":"L2_14","sub":"bar","cn":"椅子底下一块肥皂","icon":"🧼","ans":"a bar of soap","options":["a bar of soap","a bottle of soap","a bars of soap","a soap of bar"],"exp":"a 后面跟单数量词 bar，不是 bars：a bar of soap。"},{"id":"L2_15","sub":"bottle","cn":"一瓶牛奶","icon":"🥛","ans":"a bottle of milk","options":["a bottle of milk","a bar of milk","a loaf of milk","a bottle milk"],"exp":"液体装瓶用 bottle：「一瓶牛奶」= a bottle of milk。"},{"id":"L2_16","sub":"bottle","cn":"一瓶水","icon":"💧","ans":"a bottle of water","options":["a bottle of water","a piece of water","a bottle of waters","a tin of water"],"exp":"一瓶水 = a bottle of water，water 不可数不能加 s。"},{"id":"L2_17","sub":"bottle","cn":"桌上一瓶牛奶","icon":"🥛","ans":"a bottle of milk","options":["a bottle of milk","a bottle of milks","a bottles of milk","a bottle for milk"],"exp":"a 配单数 bottle，of 连接，milk 不加 s → a bottle of milk。"},{"id":"L2_18","sub":"bottle","cn":"一瓶果汁","icon":"🧃","ans":"a bottle of juice","options":["a bottle of juice","a bar of juice","a loaf of juice","a bottle off juice"],"exp":"液体装瓶用 a bottle of juice，介词是 of 不是 off。"},{"id":"L2_19","sub":"tin","cn":"一听烟丝","icon":"🥫","ans":"a tin of tobacco","options":["a tin of tobacco","a bottle of tobacco","a bar of tobacco","a tin tobacco"],"exp":"罐装/听装烟丝用 tin：「一听烟丝」= a tin of tobacco。"},{"id":"L2_20","sub":"tin","cn":"一听茶叶","icon":"🍵","ans":"a tin of tea","options":["a tin of tea","a loaf of tea","a bar of tea","a tin of teas"],"exp":"罐装茶叶用 a tin of tea，tea 不可数不加 s。"},{"id":"L2_21","sub":"tin","cn":"一听咖啡粉","icon":"☕","ans":"a tin of coffee","options":["a tin of coffee","a loaf of coffee","a piece of coffee","a tin for coffee"],"exp":"听装咖啡用 a tin of coffee，中间连接词固定是 of。"},{"id":"L2_22","sub":"tin","cn":"给爸爸的一听烟丝","icon":"🥫","ans":"a tin of tobacco","options":["a tin of tobacco","a tins of tobacco","a tin of tobaccos","a tin off tobacco"],"exp":"单数用 a tin，tobacco 不加 s，介词用 of → a tin of tobacco。"},{"id":"L2_23","sub":"tin","cn":"桌上一听茶叶","icon":"🍵","ans":"a tin of tea","options":["a tin of tea","a bottle of tea","an tin of tea","a tea of tin"],"exp":"「一听茶」= a tin of tea，tin 辅音开头用 a。"},{"id":"L2_24","sub":"pound","cn":"一磅糖","icon":"⚖️","ans":"a pound of sugar","options":["a pound of sugar","a loaf of sugar","a bar of sugar","a pound sugar"],"exp":"称重量用 pound：「一磅糖」= a pound of sugar，别漏 of。"},{"id":"L2_25","sub":"pound","cn":"一磅咖啡","icon":"⚖️","ans":"a pound of coffee","options":["a pound of coffee","a bottle of coffee","a pound of coffees","a loaf of coffee"],"exp":"一磅咖啡 = a pound of coffee，coffee 不可数不加 s。"},{"id":"L2_26","sub":"pound","cn":"一磅茶叶","icon":"⚖️","ans":"a pound of tea","options":["a pound of tea","a bar of tea","a pounds of tea","a pound for tea"],"exp":"一磅是单数 a pound，中间用 of → a pound of tea。"},{"id":"L2_27","sub":"pound","cn":"一磅乳酪","icon":"⚖️","ans":"a pound of cheese","options":["a pound of cheese","a bottle of cheese","a pound of cheeses","a cheese of pound"],"exp":"「一磅乳酪」= a pound of cheese，语序：数词 + pound + of + 名词。"},{"id":"L2_28","sub":"half","cn":"半磅咖啡","icon":"⚖️","ans":"half a pound of coffee","options":["half a pound of coffee","a half pound of coffee","half pound of coffee","half a pounds of coffee"],"exp":"头号语序考点！英文「半磅」说 half a pound of...（half 在 a 前面），不是 a half pound！"},{"id":"L2_29","sub":"half","cn":"半磅糖","icon":"⚖️","ans":"half a pound of sugar","options":["half a pound of sugar","a half pound of sugar","half a pound sugar","half an pound of sugar"],"exp":"记住固定搭配：half a pound of sugar，half 在最前面，后面带 a 和 of。"},{"id":"L2_30","sub":"half","cn":"半磅茶叶","icon":"⚖️","ans":"half a pound of tea","options":["half a pound of tea","a half of pound tea","half pound of tea","half a pound of teas"],"exp":"半磅茶 = half a pound of tea：half 在 a 前面，不能少 a，tea 不加 s。"},{"id":"L2_31","sub":"half","cn":"半磅乳酪","icon":"⚖️","ans":"half a pound of cheese","options":["half a pound of cheese","a half pound of cheese","half a pound off cheese","half a pounds of cheese"],"exp":"半磅乳酪 = half a pound of cheese（半磅不到一磅，pound 保持单数）。"},{"id":"L2_32","sub":"half","cn":"半磅巧克力","icon":"⚖️","ans":"half a pound of chocolate","options":["half a pound of chocolate","a half pound of chocolate","half a pound for chocolate","half pound chocolate"],"exp":"固定公式：half a pound of + 不可数名词 → half a pound of chocolate。"},{"id":"L2_33","sub":"quarter","cn":"四分之一磅茶叶","icon":"⚖️","ans":"a quarter of a pound of tea","options":["a quarter of a pound of tea","a pound of a quarter of tea","a quarter a pound of tea","a quarter of pound tea"],"exp":"课文王牌难句！「四分之一磅茶」= a quarter of a pound of tea，两个 a、两个 of 一个不能少！"},{"id":"L2_34","sub":"quarter","cn":"四分之一磅糖","icon":"⚖️","ans":"a quarter of a pound of sugar","options":["a quarter of a pound of sugar","a quarter of a pound sugar","a pound of a quarter of sugar","quarter of a pound of sugar"],"exp":"顺着中文语序记：四分之一（a quarter）的（of）一磅（a pound）的（of）糖（sugar）。"},{"id":"L2_35","sub":"quarter","cn":"四分之一磅咖啡","icon":"⚖️","ans":"a quarter of a pound of coffee","options":["a quarter of a pound of coffee","a quarter a pound of coffee","a quarter of a pounds of coffee","a quarter for a pound of coffee"],"exp":"四分之一磅咖啡 = a quarter of a pound of coffee，两个介词都是 of，pound 用单数。"},{"id":"L2_36","sub":"quarter","cn":"四分之一磅乳酪","icon":"⚖️","ans":"a quarter of a pound of cheese","options":["a quarter of a pound of cheese","a quarter of a pound of cheeses","a half of a pound of cheese","a pound of a quarter of cheese"],"exp":"四分之一是 a quarter（不是 half），完整写法：a quarter of a pound of cheese。"}],"3":[{"id":"L3_01","sub":"loaves","base":"a loaf of bread","num":2,"cn":"两条面包","icon":"🥖","ans":"two loaves of bread","options":["two loaves of bread","two loafs of bread","two loafes of bread","two loaves of breads"],"exp":"headshot 易错点！loaf 变复数要 f 变 v 加 es → loaves（绝不是 loafs / loafes），且 bread 不加 s！"},{"id":"L3_02","sub":"loaves","base":"a loaf of bread","num":3,"cn":"三条面包","icon":"🥖","ans":"three loaves of bread","options":["three loaves of bread","three loafs of bread","three loaf of bread","three loafs of breads"],"exp":"loaf → loaves（f 变 v 加 es），后面 bread 纹丝不动不加 s！"},{"id":"L3_03","sub":"loaves","base":"a loaf of bread","num":4,"cn":"四条面包","icon":"🥖","ans":"four loaves of bread","options":["four loaves of bread","four loafes of bread","four loafs of bread","four loaves of breads"],"exp":"不能直接加 s（loafs ×）也不能加 es（loafes ×），必须是 four loaves of bread！"},{"id":"L3_04","sub":"loaves","base":"a loaf of bread","num":5,"cn":"五条面包","icon":"🥖","ans":"five loaves of bread","options":["five loaves of bread","five loafs of bread","five loaf of breads","five loafes of bread"],"exp":"变前不变后：five loaves（f→ves）+ of + bread（原形）。"},{"id":"L3_05","sub":"loaves","base":"a loaf of bread","num":6,"cn":"六条面包","icon":"🥖","ans":"six loaves of bread","options":["six loaves of bread","six loafs of bread","six loaves bread","six loafes of bread"],"exp":"six loaves of bread：既要把 loaf 改成 loaves，又不能漏掉 of！"},{"id":"L3_06","sub":"loaves","base":"a loaf of bread","num":2,"cn":"桌上的两条面包","icon":"🥖","ans":"two loaves of bread","options":["two loaves of bread","two loafs of bread","two loaf of bread","two loaves for bread"],"exp":"看到 loaf 变复数，条件反射改成 loaves，中间用 of，bread 保持原形。"},{"id":"L3_07","sub":"loaves","base":"a loaf of bread","num":3,"cn":"包里的三条面包","icon":"🥖","ans":"three loaves of bread","options":["three loaves of bread","three loafs of breads","three loafes of bread","three loaf of bread"],"exp":"记住口诀：以 f 结尾的 loaf，变复数砍掉 f 换 ves → three loaves of bread。"},{"id":"L3_08","sub":"loaves","base":"a loaf of bread","num":4,"cn":"盘子里的四条面包","icon":"🥖","ans":"four loaves of bread","options":["four loaves of bread","four loafs of bread","four loaves of breads","four loafes of breads"],"exp":"四个面包 = four loaves of bread。loafs 和 breads 都是红牌错法！"},{"id":"L3_09","sub":"loaves","base":"a loaf of bread","num":7,"cn":"七条面包","icon":"🥖","ans":"seven loaves of bread","options":["seven loaves of bread","seven loafs of bread","seven loafes of bread","seven loaf of bread"],"exp":"七条面包 = seven loaves of bread，f 变 v 加 es 记牢！"},{"id":"L3_10","sub":"loaves","base":"a loaf of bread","num":10,"cn":"十条面包","icon":"🥖","ans":"ten loaves of bread","options":["ten loaves of bread","ten loafs of bread","ten loafes of bread","ten loaves of breads"],"exp":"不管几条，只要大于 1，loaf 一律变 loaves，bread 永远不加 s。"},{"id":"L3_11","sub":"bars","base":"a bar of soap","num":2,"cn":"两块肥皂","icon":"🧼","ans":"two bars of soap","options":["two bars of soap","two bar of soap","two bars of soaps","two bar of soaps"],"exp":"变前不变后：bar 变 bars，soap 不可数永远不加 s → two bars of soap。"},{"id":"L3_12","sub":"bars","base":"a bar of chocolate","num":3,"cn":"三块巧克力","icon":"🍫","ans":"three bars of chocolate","options":["three bars of chocolate","three bar of chocolate","three bars of chocolates","three bar of chocolates"],"exp":"变化在量词 bar 上加 s → three bars of chocolate，chocolate 保持原形。"},{"id":"L3_13","sub":"bars","base":"a bar of chocolate","num":4,"cn":"四块巧克力","icon":"🍫","ans":"four bars of chocolate","options":["four bars of chocolate","four bar of chocolate","four bars of chocolates","four bars chocolate"],"exp":"four bars of chocolate：量词加 s，of 不能丢，chocolate 不加 s。"},{"id":"L3_14","sub":"bars","base":"a bar of chocolate","num":5,"cn":"五块巧克力","icon":"🍫","ans":"five bars of chocolate","options":["five bars of chocolate","five bar of chocolate","five bars of chocolates","five bares of chocolate"],"exp":"bar 直接加 s 变 bars → five bars of chocolate。"},{"id":"L3_15","sub":"bars","base":"a bar of soap","num":3,"cn":"三块肥皂","icon":"🧼","ans":"three bars of soap","options":["three bars of soap","three bar of soap","three bars of soaps","three bar soap"],"exp":"three bars of soap：记住「变量词、保名词、留 of」。"},{"id":"L3_16","sub":"bars","base":"a bar of soap","num":6,"cn":"六块肥皂","icon":"🧼","ans":"six bars of soap","options":["six bars of soap","six bar of soap","six bars of soaps","six bars for soap"],"exp":"六块肥皂 = six bars of soap，soap 不加 s。"},{"id":"L3_17","sub":"tins","base":"a tin of tobacco","num":2,"cn":"两听烟丝","icon":"🥫","ans":"two tins of tobacco","options":["two tins of tobacco","two tin of tobacco","two tins of tobaccos","two tines of tobacco"],"exp":"tin 变复数直接加 s → two tins of tobacco（不是 tines，tobacco 不加 s）。"},{"id":"L3_18","sub":"tins","base":"a tin of tea","num":3,"cn":"三听茶叶","icon":"🍵","ans":"three tins of tea","options":["three tins of tea","three tin of tea","three tins of teas","three tines of tea"],"exp":"三听茶 = three tins of tea，千万别手滑写成 teas 或 tines。"},{"id":"L3_19","sub":"tins","base":"a tin of tea","num":4,"cn":"四听茶叶","icon":"🍵","ans":"four tins of tea","options":["four tins of tea","four tin of tea","four tins of teas","four tin of teas"],"exp":"四听茶 = four tins of tea，复数只加在量词 tin 上。"},{"id":"L3_20","sub":"tins","base":"a tin of coffee","num":2,"cn":"两听咖啡","icon":"☕","ans":"two tins of coffee","options":["two tins of coffee","two tin of coffee","two tins of coffees","two tins coffee"],"exp":"两听咖啡 = two tins of coffee，of 不能漏，coffee 不加 s。"},{"id":"L3_21","sub":"tins","base":"a tin of tobacco","num":5,"cn":"五听烟丝","icon":"🥫","ans":"five tins of tobacco","options":["five tins of tobacco","five tin of tobacco","five tins of tobaccos","five tin of tobaccos"],"exp":"五听烟丝 = five tins of tobacco。"},{"id":"L3_22","sub":"bottles","base":"a bottle of milk","num":2,"cn":"两瓶牛奶","icon":"🥛","ans":"two bottles of milk","options":["two bottles of milk","two bottle of milk","two bottles of milks","two bottle of milks"],"exp":"两瓶牛奶 = two bottles of milk，milk 不可数绝对不加 s！"},{"id":"L3_23","sub":"bottles","base":"a bottle of milk","num":4,"cn":"四瓶牛奶","icon":"🥛","ans":"four bottles of milk","options":["four bottles of milk","four bottle of milk","four bottles of milks","four bottles milk"],"exp":"四瓶牛奶 = four bottles of milk，量词 bottle 变复数 bottles。"},{"id":"L3_24","sub":"bottles","base":"a bottle of water","num":3,"cn":"三瓶水","icon":"💧","ans":"three bottles of water","options":["three bottles of water","three bottle of water","three bottles of waters","three bottle of waters"],"exp":"三瓶水 = three bottles of water，water 保持原形。"},{"id":"L3_25","sub":"bottles","base":"a bottle of milk","num":5,"cn":"五瓶牛奶","icon":"🥛","ans":"five bottles of milk","options":["five bottles of milk","five bottle of milk","five bottles of milks","five bottles for milk"],"exp":"五瓶牛奶 = five bottles of milk，连接词是 of。"},{"id":"L3_26","sub":"bottles","base":"a bottle of water","num":6,"cn":"六瓶水","icon":"💧","ans":"six bottles of water","options":["six bottles of water","six bottle of water","six bottles of waters","six bottle water"],"exp":"六瓶水 = six bottles of water。"},{"id":"L3_27","sub":"pieces","base":"a piece of cheese","num":2,"cn":"两块乳酪","icon":"🧀","ans":"two pieces of cheese","options":["two pieces of cheese","two piece of cheese","two pieces of cheeses","two piece of cheeses"],"exp":"两块乳酪 = two pieces of cheese，piece 加 s，cheese 不加 s。"},{"id":"L3_28","sub":"pieces","base":"a piece of cheese","num":3,"cn":"三块乳酪","icon":"🧀","ans":"three pieces of cheese","options":["three pieces of cheese","three piece of cheese","three pieces of cheeses","three pieces cheese"],"exp":"三块乳酪 = three pieces of cheese，别漏 of。"},{"id":"L3_29","sub":"pieces","base":"a piece of bread","num":4,"cn":"四片面包","icon":"🍞","ans":"four pieces of bread","options":["four pieces of bread","four piece of bread","four pieces of breads","four loafs of bread"],"exp":"四片面包 = four pieces of bread（注意：论整条才用 loaves，切开的片用 pieces，bread 不加 s）。"},{"id":"L3_30","sub":"pieces","base":"a piece of paper","num":5,"cn":"五张纸","icon":"📄","ans":"five pieces of paper","options":["five pieces of paper","five piece of paper","five pieces of papers","five piece of papers"],"exp":"五张纸 = five pieces of paper，paper 作「纸张」不可数不加 s。"},{"id":"L3_31","sub":"pieces","base":"a piece of cheese","num":6,"cn":"六块乳酪","icon":"🧀","ans":"six pieces of cheese","options":["six pieces of cheese","six piece of cheese","six pieces of cheeses","six peices of cheese"],"exp":"注意 piece 拼写是 i 在 e 前面 → six pieces of cheese。"},{"id":"L3_32","sub":"pounds","base":"a pound of sugar","num":2,"cn":"两磅糖","icon":"⚖️","ans":"two pounds of sugar","options":["two pounds of sugar","two pound of sugar","two pounds of sugars","two pound of sugars"],"exp":"两磅糖 = two pounds of sugar，pound 变复数加 s，sugar 不加 s。"},{"id":"L3_33","sub":"pounds","base":"a pound of coffee","num":3,"cn":"三磅咖啡","icon":"⚖️","ans":"three pounds of coffee","options":["three pounds of coffee","three pound of coffee","three pounds of coffees","three pounds coffee"],"exp":"三磅咖啡 = three pounds of coffee。"},{"id":"L3_34","sub":"pounds","base":"a pound of tea","num":2,"cn":"两磅茶叶","icon":"⚖️","ans":"two pounds of tea","options":["two pounds of tea","two pound of tea","two pounds of teas","two pound of teas"],"exp":"两磅茶叶 = two pounds of tea，tea 永远不加 s。"},{"id":"L3_35","sub":"pounds","base":"a pound of sugar","num":4,"cn":"四磅糖","icon":"⚖️","ans":"four pounds of sugar","options":["four pounds of sugar","four pound of sugar","four pounds of sugars","four pounds for sugar"],"exp":"四磅糖 = four pounds of sugar，用 of 连接。"},{"id":"L3_36","sub":"pounds","base":"a pound of cheese","num":3,"cn":"三磅乳酪","icon":"⚖️","ans":"three pounds of cheese","options":["three pounds of cheese","three pound of cheese","three pounds of cheeses","three pound cheese"],"exp":"三磅乳酪 = three pounds of cheese。"}],"4":[{"id":"L4_01","sub":"unc","tag":"肯定 · 有东西","icon":"🍞","sent":"There ___ some bread on the table.","ans":"is","options":["is","isn't","are","aren't"],"exp":"bread 是不可数名词，没有量词时当单数看，肯定句用 is！"},{"id":"L4_02","sub":"unc","tag":"肯定 · 有东西","icon":"🧀","sent":"There ___ some cheese on the plate.","ans":"is","options":["is","isn't","are","aren't"],"exp":"cheese 是不可数名词，无量词直接配 There is。"},{"id":"L4_03","sub":"unc","tag":"肯定 · 有东西","icon":"🥛","sent":"There ___ some milk in that bottle.","ans":"is","options":["is","isn't","are","aren't"],"exp":"milk 是不可数名词，肯定句用 There is some milk。"},{"id":"L4_04","sub":"unc","tag":"肯定 · 有东西","icon":"🍫","sent":"There ___ some chocolate on the desk.","ans":"is","options":["is","isn't","are","aren't"],"exp":"chocolate 是不可数名词，不用量词时 be 动词用单数 is。"},{"id":"L4_05","sub":"unc","tag":"肯定 · 有东西","icon":"🍵","sent":"There ___ some tea in the cup.","ans":"is","options":["is","isn't","are","aren't"],"exp":"tea 是不可数名词，肯定句配 There is。"},{"id":"L4_06","sub":"unc","tag":"否定 · 没有","icon":"🥛","sent":"There ___ any milk in the bottle.","ans":"isn't","options":["is","isn't","are","aren't"],"exp":"看到 any + 句号是「否定句」；milk 不可数，所以用 isn't！"},{"id":"L4_07","sub":"unc","tag":"否定 · 没有","icon":"🍵","sent":"There ___ any tea in the cup.","ans":"isn't","options":["is","isn't","are","aren't"],"exp":"any 在陈述句里表示否定，tea 不可数 → There isn't any tea。"},{"id":"L4_08","sub":"unc","tag":"否定 · 没有","icon":"🧼","sent":"There ___ any soap behind the door.","ans":"isn't","options":["is","isn't","are","aren't"],"exp":"any 提示否定，soap 不可数 → There isn't any soap。"},{"id":"L4_09","sub":"unc","tag":"否定 · 没有","icon":"🧂","sent":"There ___ any sugar in the bag.","ans":"isn't","options":["is","isn't","are","aren't"],"exp":"sugar 不可数，否定句（含 any）用 isn't。"},{"id":"L4_10","sub":"q_sg","tag":"肯定 · 一份","icon":"🥖","sent":"There ___ a loaf of bread on the table.","ans":"is","options":["is","isn't","are","aren't"],"exp":"眼睛盯量词！a loaf 是单数，所以用 There is。"},{"id":"L4_11","sub":"q_sg","tag":"肯定 · 一份","icon":"🧼","sent":"There ___ a bar of soap under the chair.","ans":"is","options":["is","isn't","are","aren't"],"exp":"量词 a bar 是单数 → There is a bar of soap。"},{"id":"L4_12","sub":"q_sg","tag":"肯定 · 一份","icon":"🧀","sent":"There ___ a piece of cheese on the plate.","ans":"is","options":["is","isn't","are","aren't"],"exp":"量词 a piece 是单数 → There is a piece of cheese。"},{"id":"L4_13","sub":"q_sg","tag":"肯定 · 一份","icon":"🥛","sent":"There ___ a bottle of milk near the cup.","ans":"is","options":["is","isn't","are","aren't"],"exp":"量词 a bottle 是单数 → There is a bottle of milk。"},{"id":"L4_14","sub":"q_sg","tag":"肯定 · 一份","icon":"🥫","sent":"There ___ a tin of tobacco in the box.","ans":"is","options":["is","isn't","are","aren't"],"exp":"量词 a tin 是单数 → There is a tin of tobacco。"},{"id":"L4_15","sub":"q_sg","tag":"肯定 · 半磅","icon":"☕","sent":"There ___ half a pound of coffee on the table.","ans":"is","options":["is","isn't","are","aren't"],"exp":"half a pound 不满一磅，量词 pound 是单数 → 用 There is！"},{"id":"L4_16","sub":"q_sg","tag":"肯定 · 四分之一磅","icon":"🍵","sent":"There ___ a quarter of a pound of tea in the bag.","ans":"is","options":["is","isn't","are","aren't"],"exp":"a quarter of a pound 量词为单数 → 用 There is！"},{"id":"L4_17","sub":"q_sg","tag":"肯定 · 一磅","icon":"🧂","sent":"There ___ a pound of sugar in front of the bottle.","ans":"is","options":["is","isn't","are","aren't"],"exp":"量词 a pound 是单数 → There is a pound of sugar。"},{"id":"L4_18","sub":"q_sg","tag":"肯定 · 一份","icon":"🍫","sent":"There ___ a bar of chocolate in the middle of the desk.","ans":"is","options":["is","isn't","are","aren't"],"exp":"量词 a bar 是单数 → There is a bar of chocolate。"},{"id":"L4_19","sub":"q_pl","tag":"肯定 · 多份","icon":"🥖","sent":"There ___ two loaves of bread on the table.","ans":"are","options":["is","isn't","are","aren't"],"exp":"头号陷阱！别看 bread，盯住前面的量词 two loaves（复数）→ 必须用 are！"},{"id":"L4_20","sub":"q_pl","tag":"肯定 · 多份","icon":"🍵","sent":"There ___ four tins of tea in the box.","ans":"are","options":["is","isn't","are","aren't"],"exp":"be 动词看量词单复数：four tins 是复数 → 用 There are！"},{"id":"L4_21","sub":"q_pl","tag":"肯定 · 多份","icon":"🥛","sent":"There ___ two bottles of milk on the table.","ans":"are","options":["is","isn't","are","aren't"],"exp":"two bottles 是复数！哪怕后面是不可数名词 milk，也要用 There are！"},{"id":"L4_22","sub":"q_pl","tag":"肯定 · 多份","icon":"🍫","sent":"There ___ five bars of chocolate in the bag.","ans":"are","options":["is","isn't","are","aren't"],"exp":"盯量词：five bars 是复数 → There are five bars of chocolate。"},{"id":"L4_23","sub":"q_pl","tag":"肯定 · 多份","icon":"🧼","sent":"There ___ three bars of soap under the chair.","ans":"are","options":["is","isn't","are","aren't"],"exp":"three bars 是复数 → There are three bars of soap。"},{"id":"L4_24","sub":"q_pl","tag":"肯定 · 多份","icon":"🧀","sent":"There ___ two pieces of cheese on the plate.","ans":"are","options":["is","isn't","are","aren't"],"exp":"two pieces 是复数 → There are two pieces of cheese。"},{"id":"L4_25","sub":"q_pl","tag":"肯定 · 多份","icon":"🥫","sent":"There ___ three tins of tobacco behind the box.","ans":"are","options":["is","isn't","are","aren't"],"exp":"three tins 是复数 → There are three tins of tobacco。"},{"id":"L4_26","sub":"q_pl","tag":"肯定 · 多份","icon":"⚖️","sent":"There ___ two pounds of sugar in the bag.","ans":"are","options":["is","isn't","are","aren't"],"exp":"two pounds 是复数 → There are two pounds of sugar。"},{"id":"L4_27","sub":"q_pl","tag":"肯定 · 多份","icon":"🥖","sent":"There ___ three loaves of bread between the two plates.","ans":"are","options":["is","isn't","are","aren't"],"exp":"three loaves 是复数 → There are！绝不被 bread 骗成 is。"},{"id":"L4_28","sub":"q_pl","tag":"肯定 · 多份","icon":"💧","sent":"There ___ four bottles of water on the chair.","ans":"are","options":["is","isn't","are","aren't"],"exp":"four bottles 是复数 → There are four bottles of water。"},{"id":"L4_29","sub":"cnt","tag":"肯定 · 单数","icon":"🕊️","sent":"There ___ a bird in that tree.","ans":"is","options":["is","isn't","are","aren't"],"exp":"a bird 是可数名词单数 → 用 There is。"},{"id":"L4_30","sub":"cnt","tag":"肯定 · 单数","icon":"☕","sent":"There ___ a cup in the middle of the table.","ans":"is","options":["is","isn't","are","aren't"],"exp":"a cup 是可数名词单数 → 用 There is。"},{"id":"L4_31","sub":"cnt","tag":"肯定 · 单数","icon":"🚗","sent":"There ___ a car in front of the house.","ans":"is","options":["is","isn't","are","aren't"],"exp":"a car 是可数名词单数 → 用 There is。"},{"id":"L4_32","sub":"cnt","tag":"肯定 · 复数","icon":"🕊️","sent":"There ___ some birds near that tree.","ans":"are","options":["is","isn't","are","aren't"],"exp":"birds 是可数名词复数，肯定句用 There are。"},{"id":"L4_33","sub":"cnt","tag":"肯定 · 复数","icon":"🥄","sent":"There ___ some spoons on the plate.","ans":"are","options":["is","isn't","are","aren't"],"exp":"spoons 是可数名词复数 → 用 There are。"},{"id":"L4_34","sub":"cnt","tag":"否定 · 复数","icon":"🕊️","sent":"There ___ any birds in that tree.","ans":"aren't","options":["is","isn't","are","aren't"],"exp":"any 提示否定句，birds 是复数 → 必须用 aren't！"},{"id":"L4_35","sub":"cnt","tag":"否定 · 复数","icon":"🥄","sent":"There ___ any spoons on the table.","ans":"aren't","options":["is","isn't","are","aren't"],"exp":"any 提示否定，spoons 是复数 → There aren't any spoons。"},{"id":"L4_36","sub":"cnt","tag":"否定 · 复数","icon":"🍎","sent":"There ___ any apples on the plate.","ans":"aren't","options":["is","isn't","are","aren't"],"exp":"any 提示否定，apples 是复数 → There aren't any apples。"}],"5":[{"id":"L5_01","sub":"pos_some","tag":"肯定句","icon":"🥛","sent":"There is ___ milk in that bottle.","ans":"some","options":["a","an","some","any"],"exp":"肯定句说「有一些」不可数名词 milk → 用 some！"},{"id":"L5_02","sub":"pos_some","tag":"肯定句","icon":"🍞","sent":"There is ___ bread on the table.","ans":"some","options":["a","an","some","any"],"exp":"肯定句 + 不可数 bread → 用 some（绝不能用 a 或 any）。"},{"id":"L5_03","sub":"pos_some","tag":"肯定句","icon":"🧀","sent":"There is ___ cheese on the plate.","ans":"some","options":["a","an","some","any"],"exp":"肯定句 + 不可数 cheese → 用 some。"},{"id":"L5_04","sub":"pos_some","tag":"肯定句","icon":"🍵","sent":"There is ___ tea in the cup.","ans":"some","options":["a","an","some","any"],"exp":"肯定句 + 不可数 tea → 用 some。"},{"id":"L5_05","sub":"pos_some","tag":"肯定句","icon":"🍫","sent":"There is ___ chocolate on the desk.","ans":"some","options":["a","an","some","any"],"exp":"肯定句 + 不可数 chocolate → 用 some。"},{"id":"L5_06","sub":"pos_some","tag":"肯定句","icon":"🧂","sent":"There is ___ sugar in the bag.","ans":"some","options":["a","an","some","any"],"exp":"肯定句 + 不可数 sugar → 用 some。"},{"id":"L5_07","sub":"pos_some","tag":"肯定句","icon":"🕊️","sent":"There are ___ birds in that tree.","ans":"some","options":["a","an","some","any"],"exp":"肯定句 + 复数 birds → 用 some！some 既能修饰不可数也能修饰复数。"},{"id":"L5_08","sub":"pos_some","tag":"肯定句","icon":"🥄","sent":"There are ___ spoons on the plate.","ans":"some","options":["a","an","some","any"],"exp":"肯定句 + 复数 spoons → 用 some。"},{"id":"L5_09","sub":"pos_some","tag":"肯定句","icon":"☕","sent":"There is ___ coffee in the tin.","ans":"some","options":["a","an","some","any"],"exp":"肯定句 + 不可数 coffee → 用 some。"},{"id":"L5_10","sub":"neg_any","tag":"否定句","icon":"🍫","sent":"There isn't ___ chocolate in the box.","ans":"any","options":["a","an","some","any"],"exp":"看到 isn't 是否定句！否定句表示「没有一些」必须把 some 换成 any。"},{"id":"L5_11","sub":"neg_any","tag":"否定句","icon":"🥛","sent":"There isn't ___ milk in that bottle.","ans":"any","options":["a","an","some","any"],"exp":"否定句（isn't）+ 不可数 milk → 用 any！"},{"id":"L5_12","sub":"neg_any","tag":"否定句","icon":"🍵","sent":"There isn't ___ tea in the cup.","ans":"any","options":["a","an","some","any"],"exp":"否定句（isn't）+ 不可数 tea → 用 any。"},{"id":"L5_13","sub":"neg_any","tag":"否定句","icon":"🧼","sent":"There isn't ___ soap on the plate.","ans":"any","options":["a","an","some","any"],"exp":"否定句（isn't）+ 不可数 soap → 用 any。"},{"id":"L5_14","sub":"neg_any","tag":"否定句","icon":"🧂","sent":"There isn't ___ sugar in the bag.","ans":"any","options":["a","an","some","any"],"exp":"否定句（isn't）+ 不可数 sugar → 用 any。"},{"id":"L5_15","sub":"neg_any","tag":"否定句","icon":"🍞","sent":"There isn't ___ bread on the table.","ans":"any","options":["a","an","some","any"],"exp":"否定句（isn't）+ 不可数 bread → 用 any。"},{"id":"L5_16","sub":"neg_any","tag":"否定句","icon":"🕊️","sent":"There aren't ___ birds in that tree.","ans":"any","options":["a","an","some","any"],"exp":"否定句（aren't）+ 复数 birds → 用 any！"},{"id":"L5_17","sub":"neg_any","tag":"否定句","icon":"🥄","sent":"There aren't ___ spoons on the table.","ans":"any","options":["a","an","some","any"],"exp":"否定句（aren't）+ 复数 spoons → 用 any。"},{"id":"L5_18","sub":"neg_any","tag":"否定句","icon":"💧","sent":"There isn't ___ water in the cup.","ans":"any","options":["a","an","some","any"],"exp":"否定句（isn't）+ 不可数 water → 用 any。"},{"id":"L5_19","sub":"q_any","tag":"疑问句","icon":"🍵","sent":"Is there ___ tea in the cup?","ans":"any","options":["a","an","some","any"],"exp":"一般疑问句问「有没有」不可数名词 tea → 必须用 any！"},{"id":"L5_20","sub":"q_any","tag":"疑问句","icon":"🥛","sent":"Is there ___ milk in the bottle?","ans":"any","options":["a","an","some","any"],"exp":"疑问句 + 不可数 milk → 用 any，不用 some。"},{"id":"L5_21","sub":"q_any","tag":"疑问句","icon":"🧼","sent":"Is there ___ soap in that box?","ans":"any","options":["a","an","some","any"],"exp":"疑问句 + 不可数 soap → 用 any。"},{"id":"L5_22","sub":"q_any","tag":"疑问句","icon":"🧀","sent":"Is there ___ cheese on the plate?","ans":"any","options":["a","an","some","any"],"exp":"疑问句 + 不可数 cheese → 用 any。"},{"id":"L5_23","sub":"q_any","tag":"疑问句","icon":"🍞","sent":"Is there ___ bread on the table?","ans":"any","options":["a","an","some","any"],"exp":"疑问句 + 不可数 bread → 用 any。"},{"id":"L5_24","sub":"q_any","tag":"疑问句","icon":"🧂","sent":"Is there ___ sugar in the bag?","ans":"any","options":["a","an","some","any"],"exp":"疑问句 + 不可数 sugar → 用 any。"},{"id":"L5_25","sub":"q_any","tag":"疑问句","icon":"☕","sent":"Is there ___ coffee in that cup?","ans":"any","options":["a","an","some","any"],"exp":"疑问句 + 不可数 coffee → 用 any。"},{"id":"L5_26","sub":"q_any","tag":"疑问句","icon":"🕊️","sent":"Are there ___ birds near that tree?","ans":"any","options":["a","an","some","any"],"exp":"疑问句 + 复数 birds → 用 any！"},{"id":"L5_27","sub":"q_any","tag":"疑问句","icon":"🥄","sent":"Are there ___ spoons on the table?","ans":"any","options":["a","an","some","any"],"exp":"疑问句 + 复数 spoons → 用 any。"},{"id":"L5_28","sub":"sg_aan","tag":"防过度套 any","icon":"🥖","sent":"Is there ___ loaf of bread on the table?","ans":"a","options":["a","an","some","any"],"exp":"防呆陷阱！别一见问号就填 any——loaf 是单数量词，「一条面包」必须用 a loaf of bread！"},{"id":"L5_29","sub":"sg_aan","tag":"防过度套 any","icon":"🕊️","sent":"Is there ___ bird in that tree?","ans":"a","options":["a","an","some","any"],"exp":"bird 是可数名词单数！「一只鸟」问句里照样用 a bird，不能用 any bird。"},{"id":"L5_30","sub":"sg_aan","tag":"防过度套 any","icon":"🍎","sent":"There is ___ apple on the plate.","ans":"an","options":["a","an","some","any"],"exp":"apple 是单数可数名词，元音音素 /æ/ 开头 → 用 an apple！"},{"id":"L5_31","sub":"sg_aan","tag":"防过度套 any","icon":"🍎","sent":"Is there ___ apple on the plate?","ans":"an","options":["a","an","some","any"],"exp":"问「有一个苹果吗」，apple 是元音开头的单数可数名词 → 用 an，不是 any！"},{"id":"L5_32","sub":"sg_aan","tag":"防过度套 any","icon":"🛂","sent":"Is there ___ passport on that table?","ans":"a","options":["a","an","some","any"],"exp":"passport 是单数可数名词 → 问句里用 a passport。"},{"id":"L5_33","sub":"sg_aan","tag":"防过度套 any","icon":"🥫","sent":"Is there ___ tin of tobacco in that box?","ans":"a","options":["a","an","some","any"],"exp":"tin 是单数量词，「一听烟丝」→ 用 a tin of tobacco。"},{"id":"L5_34","sub":"sg_aan","tag":"防过度套 any","icon":"🥚","sent":"Is there ___ egg on the plate?","ans":"an","options":["a","an","some","any"],"exp":"egg 是单数可数名词，元音音素 /e/ 开头 → 用 an egg！"},{"id":"L5_35","sub":"sg_aan","tag":"防过度套 any","icon":"👔","sent":"Is there ___ tie on that chair?","ans":"a","options":["a","an","some","any"],"exp":"tie 是单数可数名词 → 问句用 a tie。"},{"id":"L5_36","sub":"sg_aan","tag":"防过度套 any","icon":"🍊","sent":"There isn't ___ orange in the bag.","ans":"an","options":["a","an","some","any"],"exp":"orange 是单数可数名词（不是复数 oranges），元音开头 → There isn't an orange！"}],"6":[{"id":"L6_01","sub":"tb_sg","tag":"肯定回答 ✓","icon":"🥖","q":"Is there a loaf of bread on the table?","ans":"Yes, there is.","options":["Yes, there is.","Yes, it is.","Yes, there are.","Yes, there do."],"exp":"Is there 开头问，必须用 there is 回！绝不能串台成 Yes, it is.！"},{"id":"L6_02","sub":"tb_sg","tag":"否定回答 ✗","icon":"🥛","q":"Is there any milk in that bottle?","ans":"No, there isn't.","options":["No, there isn't.","No, it isn't.","No, there aren't.","No, there don't."],"exp":"问句是 Is there，否定短答必须是 No, there isn't.，不能用 it 或 don't！"},{"id":"L6_03","sub":"tb_sg","tag":"肯定回答 ✓","icon":"🥫","q":"Is there a tin of tobacco in that box?","ans":"Yes, there is.","options":["Yes, there is.","Yes, there are.","Yes, it is.","No, there don't."],"exp":"Is there a tin... 单数问，肯定答 Yes, there is.。"},{"id":"L6_04","sub":"tb_sg","tag":"否定回答 ✗","icon":"🕊️","q":"Is there a bird in that tree?","ans":"No, there isn't.","options":["No, there isn't.","No, there aren't.","No, it isn't.","Yes, there is."],"exp":"看提示「否定回答」+ 问句 Is there → No, there isn't.。"},{"id":"L6_05","sub":"tb_sg","tag":"肯定回答 ✓","icon":"🧀","q":"Is there any cheese on the plate?","ans":"Yes, there is.","options":["Yes, there is.","Yes, it is.","Yes, there are.","Yes, they are."],"exp":"cheese 不可数，Is there 问 → Yes, there is.。"},{"id":"L6_06","sub":"tb_sg","tag":"否定回答 ✗","icon":"🍵","q":"Is there any tea in the cup?","ans":"No, there isn't.","options":["No, there isn't.","No, there aren't.","No, it isn't.","No, there doesn't."],"exp":"Is there 问，否定短答 No, there isn't.，there be 句型里绝不出现 do/does！"},{"id":"L6_07","sub":"tb_sg","tag":"肯定回答 ✓","icon":"🛂","q":"Is there a passport on that table?","ans":"Yes, there is.","options":["Yes, there is.","Yes, it is.","Yes, there are.","No, there isn't."],"exp":"Is there 问，肯定回答 → Yes, there is.。"},{"id":"L6_08","sub":"tb_sg","tag":"否定回答 ✗","icon":"🧼","q":"Is there any soap in that box?","ans":"No, there isn't.","options":["No, there isn't.","No, it isn't.","No, there don't.","No, there aren't."],"exp":"Is there 问，否定回答 → No, there isn't.。"},{"id":"L6_09","sub":"tb_sg","tag":"肯定回答 ✓","icon":"👔","q":"Is there a tie on that chair?","ans":"Yes, there is.","options":["Yes, there is.","Yes, it is.","Yes, there are.","Yes, there am."],"exp":"Is there 问，肯定回答 → Yes, there is.。"},{"id":"L6_10","sub":"tb_sg","tag":"否定回答 ✗","icon":"🧂","q":"Is there any sugar in the bag?","ans":"No, there isn't.","options":["No, there isn't.","No, it isn't.","No, there aren't.","No, they aren't."],"exp":"sugar 不可数，Is there 问，否定答 No, there isn't.。"},{"id":"L6_11","sub":"tb_sg","tag":"肯定回答 ✓","icon":"🍫","q":"Is there a bar of chocolate in the box?","ans":"Yes, there is.","options":["Yes, there is.","Yes, it is.","Yes, there are.","Yes, there do."],"exp":"a bar of chocolate 是单数量词，Is there 问 → Yes, there is.。"},{"id":"L6_12","sub":"tb_sg","tag":"否定回答 ✗","icon":"☕","q":"Is there any coffee in that cup?","ans":"No, there isn't.","options":["No, there isn't.","No, it isn't.","No, there doesn't.","No, there aren't."],"exp":"Is there 问，否定短答 → No, there isn't.。"},{"id":"L6_13","sub":"tb_pl","tag":"肯定回答 ✓","icon":"🕊️","q":"Are there any birds in that tree?","ans":"Yes, there are.","options":["Yes, there are.","Yes, there is.","Yes, they are.","Yes, they do."],"exp":"Are there 开头问，必须用 there are 回！不能写成 Yes, they are. 或 Yes, there is.。"},{"id":"L6_14","sub":"tb_pl","tag":"否定回答 ✗","icon":"🥖","q":"Are there two loaves of bread on the table?","ans":"No, there aren't.","options":["No, there aren't.","No, there isn't.","No, they aren't.","No, there don't."],"exp":"Are there 问复数量词 two loaves，否定回答必须用 No, there aren't.！"},{"id":"L6_15","sub":"tb_pl","tag":"肯定回答 ✓","icon":"🍵","q":"Are there three tins of tea in the box?","ans":"Yes, there are.","options":["Yes, there are.","Yes, there is.","Yes, it is.","Yes, they are."],"exp":"Are there 开头问 → 肯定答 Yes, there are.，别被 tea 骗回 is！"},{"id":"L6_16","sub":"tb_pl","tag":"否定回答 ✗","icon":"🥄","q":"Are there any spoons on the table?","ans":"No, there aren't.","options":["No, there aren't.","No, there isn't.","No, there don't.","No, it isn't."],"exp":"Are there 问，否定回答 → No, there aren't.。"},{"id":"L6_17","sub":"tb_pl","tag":"肯定回答 ✓","icon":"🥛","q":"Are there two bottles of milk on the table?","ans":"Yes, there are.","options":["Yes, there are.","Yes, there is.","Yes, they are.","Yes, it is."],"exp":"Are there 问 two bottles，肯定答 Yes, there are.。"},{"id":"L6_18","sub":"tb_pl","tag":"否定回答 ✗","icon":"🍫","q":"Are there four bars of chocolate in the box?","ans":"No, there aren't.","options":["No, there aren't.","No, there isn't.","No, they aren't.","No, there doesn't."],"exp":"Are there 问，否定答 No, there aren't.。"},{"id":"L6_19","sub":"tb_pl","tag":"肯定回答 ✓","icon":"🧼","q":"Are there two bars of soap under the chair?","ans":"Yes, there are.","options":["Yes, there are.","Yes, there is.","Yes, it is.","Yes, there do."],"exp":"Are there 问 → Yes, there are.。"},{"id":"L6_20","sub":"tb_pl","tag":"否定回答 ✗","icon":"🧀","q":"Are there two pieces of cheese on the plate?","ans":"No, there aren't.","options":["No, there aren't.","No, there isn't.","No, they aren't.","No, it isn't."],"exp":"Are there 问 two pieces → No, there aren't.。"},{"id":"L6_21","sub":"tb_pl","tag":"肯定回答 ✓","icon":"🍎","q":"Are there any apples on the plate?","ans":"Yes, there are.","options":["Yes, there are.","Yes, there is.","Yes, they are.","No, there aren't."],"exp":"看清提示是肯定回答，Are there 问 → Yes, there are.。"},{"id":"L6_22","sub":"tb_pl","tag":"否定回答 ✗","icon":"🥫","q":"Are there two tins of tobacco in the bag?","ans":"No, there aren't.","options":["No, there aren't.","No, there isn't.","No, it isn't.","No, there don't."],"exp":"Are there 问 → 否定答 No, there aren't.。"},{"id":"L6_23","sub":"l41_it","tag":"肯定回答 ✓ · 注意主语！","icon":"🍫","q":"Is a bar of chocolate for Susan?","ans":"Yes, it is.","options":["Yes, it is.","Yes, there is.","Yes, they are.","Yes, there are."],"exp":"擦亮眼睛！这句不是 Is there，主语是 a bar of chocolate（单数物），所以回答要用 Yes, it is.！"},{"id":"L6_24","sub":"l41_it","tag":"否定回答 ✗ · 注意主语！","icon":"🥫","q":"Is that tin of tobacco for me?","ans":"No, it isn't.","options":["No, it isn't.","No, there isn't.","No, they aren't.","No, it don't."],"exp":"L41 课文原句！问句是 Is that tin...（不是 Is there），答语主语换成 it → No, it isn't.！"},{"id":"L6_25","sub":"l41_it","tag":"否定回答 ✗ · 注意主语！","icon":"👜","q":"Is your bag very heavy?","ans":"No, it isn't.","options":["No, it isn't.","No, there isn't.","No, it aren't.","No, it heavy."],"exp":"主语是 your bag（单数物），不是 there be 句型，回答用 No, it isn't.（或课文里 Not very.）。"},{"id":"L6_26","sub":"l41_it","tag":"课文原味回答","icon":"👜","q":"Is that bag heavy, Penny?","ans":"Not very.","options":["Not very.","No, there isn't.","Yes, it heavy.","No, it are heavy."],"exp":"L41 课文第一句！Penny 回答「不太重」= Not very.。"},{"id":"L6_27","sub":"l41_it","tag":"肯定回答 ✓ · 注意主语！","icon":"🥖","q":"Is this loaf of bread for Mum?","ans":"Yes, it is.","options":["Yes, it is.","Yes, there is.","Yes, they are.","Yes, there are."],"exp":"问句没有 there！主语是 this loaf of bread → 回答 Yes, it is.。"},{"id":"L6_28","sub":"l41_it","tag":"否定回答 ✗ · 注意主语！","icon":"🍫","q":"Is the bar of chocolate for Leo?","ans":"No, it isn't.","options":["No, it isn't.","No, there isn't.","No, there aren't.","No, he isn't."],"exp":"主语是 the bar of chocolate（物），用 it 代指 → No, it isn't.。"},{"id":"L6_29","sub":"l41_it","tag":"问答匹配","icon":"👜","q":"What's in that bag?","ans":"A loaf of bread and a bar of soap.","options":["A loaf of bread and a bar of soap.","Yes, there is.","No, there isn't.","Yes, it is."],"exp":"What 引导的特殊疑问句不能用 Yes/No 回答！要直接说出里面有什么。"},{"id":"L6_30","sub":"l41_it","tag":"肯定回答 ✓ · 注意主语！","icon":"🥛","q":"Is that bottle of milk on the table?","ans":"Yes, it is.","options":["Yes, it is.","Yes, there is.","Yes, they are.","Yes, there are."],"exp":"看清句头！Is that bottle... 不是 Is there...，必须答 Yes, it is.！"},{"id":"L6_31","sub":"followup","tag":"肯定并补充位置 · 可数单数","icon":"🛂","q":"Is there a passport here?","ans":"Yes, there is. There's one on the table.","options":["Yes, there is. There's one on the table.","Yes, there is. There's some on the table.","Yes, there are. There's one on the table.","Yes, it is. There's one on the table."],"exp":"L42 课文核心追答！passport 是可数单数，避免重复用 one（不是 some）→ There's one on the table."},{"id":"L6_32","sub":"followup","tag":"肯定并补充位置 · 不可数","icon":"🍞","q":"Is there any bread here?","ans":"Yes, there is. There's some on the table.","options":["Yes, there is. There's some on the table.","Yes, there is. There's one on the table.","Yes, there is. There's any on the table.","Yes, there are. There's some on the table."],"exp":"bread 不可数，肯定追答用 some（不能用 one，肯定句也不用 any）→ There's some on the table."},{"id":"L6_33","sub":"followup","tag":"肯定并补充位置 · 可数单数","icon":"🥄","q":"Is there a spoon here?","ans":"Yes, there is. There's one on the plate.","options":["Yes, there is. There's one on the plate.","Yes, there is. There's some on the plate.","Yes, it is. There's one on the plate.","Yes, there are. There's one on the plate."],"exp":"spoon 是可数单数 → 追答用 one 指代「一把」：There's one on the plate."},{"id":"L6_34","sub":"followup","tag":"肯定并补充位置 · 不可数","icon":"🥛","q":"Is there any milk here?","ans":"Yes, there is. There's some on the table.","options":["Yes, there is. There's some on the table.","Yes, there is. There's one on the table.","Yes, there is. There's any on the table.","Yes, it is. There's some on the table."],"exp":"milk 不可数，问用 any、肯定答改用 some → Yes, there is. There's some on the table."},{"id":"L6_35","sub":"followup","tag":"肯定并补充位置 · 可数单数","icon":"🔨","q":"Is there a hammer here?","ans":"Yes, there is. There's one on the bookcase.","options":["Yes, there is. There's one on the bookcase.","Yes, there is. There's some on the bookcase.","Yes, there is. There's any on the bookcase.","Yes, there are. There's one on the bookcase."],"exp":"hammer 是可数单数，用 one 代指「一把」→ Yes, there is. There's one on the bookcase."},{"id":"L6_36","sub":"followup","tag":"肯定并补充位置 · 不可数","icon":"🧀","q":"Is there any cheese here?","ans":"Yes, there is. There's some on the plate.","options":["Yes, there is. There's some on the plate.","Yes, there is. There's one on the plate.","Yes, there is. There's any on the plate.","Yes, there are. There's some on the plate."],"exp":"cheese 不可数，问用 any，肯定追答换回 some → Yes, there is. There's some on the plate."}],"7":[{"id":"L7_01","sub":"pos","cn":"桌子上有一条面包。","tokens":["There","is","a","loaf","of","bread","on","the","table","."],"exp":"肯定句：There is + a loaf of bread + on the table."},{"id":"L7_02","sub":"pos","cn":"盘子里有一块乳酪。","tokens":["There","is","a","piece","of","cheese","on","the","plate","."],"exp":"肯定句：There is + a piece of cheese + on the plate."},{"id":"L7_03","sub":"pos","cn":"盒子里面有两听茶叶。","tokens":["There","are","two","tins","of","tea","in","the","box","."],"exp":"two tins 是复数 → There are + two tins of tea + in the box."},{"id":"L7_04","sub":"pos","cn":"桌子上有一瓶牛奶。","tokens":["There","is","a","bottle","of","milk","on","the","table","."],"exp":"There is + a bottle of milk + on the table."},{"id":"L7_05","sub":"pos","cn":"包里有一块巧克力。","tokens":["There","is","a","bar","of","chocolate","in","the","bag","."],"exp":"There is + a bar of chocolate + in the bag."},{"id":"L7_06","sub":"pos","cn":"桌子上有两条面包。","tokens":["There","are","two","loaves","of","bread","on","the","table","."],"exp":"two loaves 复数 → There are two loaves of bread on the table."},{"id":"L7_07","sub":"pos","cn":"那棵树上有一只鸟。","tokens":["There","is","a","bird","in","that","tree","."],"exp":"There is + a bird + in that tree."},{"id":"L7_08","sub":"pos","cn":"椅子底下有一块肥皂。","tokens":["There","is","a","bar","of","soap","under","the","chair","."],"exp":"There is + a bar of soap + under the chair."},{"id":"L7_09","sub":"pos","cn":"书桌上有一些巧克力。","tokens":["There","is","some","chocolate","on","the","desk","."],"exp":"肯定句不可数用 some → There is some chocolate on the desk."},{"id":"L7_10","sub":"pos","cn":"盒子里面有三块巧克力。","tokens":["There","are","three","bars","of","chocolate","in","the","box","."],"exp":"three bars 复数 → There are three bars of chocolate in the box."},{"id":"L7_11","sub":"pos","cn":"盘子里有两块乳酪。","tokens":["There","are","two","pieces","of","cheese","on","the","plate","."],"exp":"two pieces 复数 → There are two pieces of cheese on the plate."},{"id":"L7_12","sub":"pos","cn":"这听烟丝是给爸爸的。","tokens":["This","tin","of","tobacco","is","for","Dad","."],"exp":"L41 核心句型：This tin of tobacco is for Dad."},{"id":"L7_13","sub":"neg","cn":"瓶子里没有牛奶。","tokens":["There","isn't","any","milk","in","the","bottle","."],"exp":"否定句用 isn't + any：There isn't any milk in the bottle."},{"id":"L7_14","sub":"neg","cn":"盒子里没有巧克力。","tokens":["There","isn't","any","chocolate","in","the","box","."],"exp":"否定句：There isn't any chocolate in the box."},{"id":"L7_15","sub":"neg","cn":"杯子里没有茶。","tokens":["There","isn't","any","tea","in","the","cup","."],"exp":"否定句：There isn't any tea in the cup."},{"id":"L7_16","sub":"neg","cn":"门后面没有肥皂。","tokens":["There","isn't","any","soap","behind","the","door","."],"exp":"否定句 + 方位 behind：There isn't any soap behind the door."},{"id":"L7_17","sub":"neg","cn":"袋子里没有糖。","tokens":["There","isn't","any","sugar","in","the","bag","."],"exp":"否定句：There isn't any sugar in the bag."},{"id":"L7_18","sub":"neg","cn":"盘子里没有肥皂。","tokens":["There","isn't","any","soap","on","the","plate","."],"exp":"否定句：There isn't any soap on the plate."},{"id":"L7_19","sub":"neg","cn":"那棵树上没有鸟。","tokens":["There","aren't","any","birds","in","that","tree","."],"exp":"birds 复数否定用 aren't + any：There aren't any birds in that tree."},{"id":"L7_20","sub":"neg","cn":"桌子上没有勺子。","tokens":["There","aren't","any","spoons","on","the","table","."],"exp":"spoons 复数否定：There aren't any spoons on the table."},{"id":"L7_21","sub":"que","cn":"瓶子里有牛奶吗？","tokens":["Is","there","any","milk","in","the","bottle","?"],"exp":"一般疑问句把 Is 提前，加 any 和问号：Is there any milk in the bottle?"},{"id":"L7_22","sub":"que","cn":"那棵树附近有鸟吗？","tokens":["Are","there","any","birds","near","that","tree","?"],"exp":"复数疑问把 Are 提前：Are there any birds near that tree?"},{"id":"L7_23","sub":"que","cn":"杯子里有茶吗？","tokens":["Is","there","any","tea","in","the","cup","?"],"exp":"Is there any tea in the cup?"},{"id":"L7_24","sub":"que","cn":"桌子上有两条面包吗？","tokens":["Are","there","two","loaves","of","bread","on","the","table","?"],"exp":"two loaves 复数疑问 → Are there two loaves of bread on the table?"},{"id":"L7_25","sub":"que","cn":"盘子里有乳酪吗？","tokens":["Is","there","any","cheese","on","the","plate","?"],"exp":"Is there any cheese on the plate?"},{"id":"L7_26","sub":"que","cn":"袋子里有糖吗？","tokens":["Is","there","any","sugar","in","the","bag","?"],"exp":"Is there any sugar in the bag?"},{"id":"L7_27","sub":"que","cn":"桌子上有两听茶吗？","tokens":["Are","there","two","tins","of","tea","on","the","table","?"],"exp":"two tins 复数疑问 → Are there two tins of tea on the table?"},{"id":"L7_28","sub":"que","cn":"那把椅子上有一条领带吗？","tokens":["Is","there","a","tie","on","that","chair","?"],"exp":"可数单数疑问：Is there a tie on that chair?"},{"id":"L7_29","sub":"que","cn":"你的包很重吗？","tokens":["Is","your","bag","very","heavy","?"],"exp":"L41 核心问句：Is your bag very heavy?"},{"id":"L7_30","sub":"adv","cn":"桌子上有半磅咖啡。","tokens":["There","is","half","a","pound","of","coffee","on","the","table","."],"exp":"注意语序 half a pound of：There is half a pound of coffee on the table."},{"id":"L7_31","sub":"adv","cn":"我想要半磅糖。","tokens":["I","want","half","a","pound","of","sugar","."],"exp":"half 在 a 前面：I want half a pound of sugar."},{"id":"L7_32","sub":"adv","cn":"我想要四分之一磅茶。","tokens":["I","want","a","quarter","of","a","pound","of","tea","."],"exp":"双 a 双 of 语序：I want a quarter of a pound of tea."},{"id":"L7_33","sub":"adv","cn":"桌子正中间有一个杯子。","tokens":["There","is","a","cup","in","the","middle","of","the","table","."],"exp":"复杂方位 in the middle of：There is a cup in the middle of the table."},{"id":"L7_34","sub":"adv","cn":"两个盒子中间有一个杯子。","tokens":["There","is","a","cup","between","the","two","boxes","."],"exp":"between the two boxes：There is a cup between the two boxes."},{"id":"L7_35","sub":"adv","cn":"房子前面有一辆小汽车。","tokens":["There","is","a","car","in","front","of","the","house","."],"exp":"in front of：There is a car in front of the house."},{"id":"L7_36","sub":"adv","cn":"盒子里面有四分之一磅茶。","tokens":["There","is","a","quarter","of","a","pound","of","tea","in","the","box","."],"exp":"There is + a quarter of a pound of tea + in the box."}],"8":[{"id":"L8_01","sub":"to_neg","inst":"改为否定句","orig":"There is some sugar in the bag.","parts":["There",{"opts":["is","isn't","aren't"],"init":0,"ans":"isn't"},{"opts":["some","any","a"],"init":0,"ans":"any"},"sugar in the bag."],"exp":"否定句两处联动：① is → isn't；② some 必须变成 any！"},{"id":"L8_02","sub":"to_neg","inst":"改为否定句","orig":"There is some milk in the bottle.","parts":["There",{"opts":["is","isn't","aren't"],"init":0,"ans":"isn't"},{"opts":["some","any","a"],"init":0,"ans":"any"},"milk in the bottle."],"exp":"两处都要改：is → isn't，some → any！漏掉 any 就算半拉子工程。"},{"id":"L8_03","sub":"to_neg","inst":"改为否定句","orig":"There is some chocolate in the box.","parts":["There",{"opts":["is","isn't","aren't"],"init":0,"ans":"isn't"},{"opts":["some","any","a"],"init":0,"ans":"any"},"chocolate in the box."],"exp":"is → isn't + some → any → There isn't any chocolate in the box."},{"id":"L8_04","sub":"to_neg","inst":"改为否定句","orig":"There is some tea in the cup.","parts":["There",{"opts":["is","isn't","aren't"],"init":0,"ans":"isn't"},{"opts":["some","any","a"],"init":0,"ans":"any"},"tea in the cup."],"exp":"否定句两步走：is 变 isn't，some 变 any。"},{"id":"L8_05","sub":"to_neg","inst":"改为否定句","orig":"There is some soap behind the door.","parts":["There",{"opts":["is","isn't","aren't"],"init":0,"ans":"isn't"},{"opts":["some","any","a"],"init":0,"ans":"any"},"soap behind the door."],"exp":"There isn't any soap behind the door."},{"id":"L8_06","sub":"to_neg","inst":"改为否定句","orig":"There is some cheese on the plate.","parts":["There",{"opts":["is","isn't","aren't"],"init":0,"ans":"isn't"},{"opts":["some","any","a"],"init":0,"ans":"any"},"cheese on the plate."],"exp":"There isn't any cheese on the plate."},{"id":"L8_07","sub":"to_neg","inst":"改为否定句","orig":"There are some birds in that tree.","parts":["There",{"opts":["are","aren't","isn't"],"init":0,"ans":"aren't"},{"opts":["some","any","a"],"init":0,"ans":"any"},"birds in that tree."],"exp":"复数否定两处联动：are → aren't，some → any！"},{"id":"L8_08","sub":"to_neg","inst":"改为否定句","orig":"There are some spoons on the table.","parts":["There",{"opts":["are","aren't","isn't"],"init":0,"ans":"aren't"},{"opts":["some","any","a"],"init":0,"ans":"any"},"spoons on the table."],"exp":"are → aren't 且 some → any → There aren't any spoons on the table."},{"id":"L8_09","sub":"to_neg","inst":"改为否定句","orig":"A bar of chocolate is for Susan.","parts":["A bar of chocolate",{"opts":["is","isn't","aren't"],"init":0,"ans":"isn't"},"for Susan."],"exp":"L41 四步变身原题！be 动词 is 直接变 isn't → A bar of chocolate isn't for Susan."},{"id":"L8_10","sub":"to_q","inst":"改为一般疑问句","orig":"There is some milk in the bottle.","parts":[{"opts":["There is","Is there","Are there"],"init":0,"ans":"Is there"},{"opts":["some","any","a"],"init":0,"ans":"any"},"milk in the bottle",{"opts":[".","?"],"init":0,"ans":"?"}],"exp":"疑问句三联动：① There is → Is there；② some → any；③ 句号变问号！"},{"id":"L8_11","sub":"to_q","inst":"改为一般疑问句","orig":"There is some tea in the cup.","parts":[{"opts":["There is","Is there","Are there"],"init":0,"ans":"Is there"},{"opts":["some","any","a"],"init":0,"ans":"any"},"tea in the cup",{"opts":[".","?"],"init":0,"ans":"?"}],"exp":"Is there any tea in the cup? 三处一处都不能漏。"},{"id":"L8_12","sub":"to_q","inst":"改为一般疑问句","orig":"There is some bread on the table.","parts":[{"opts":["There is","Is there","Are there"],"init":0,"ans":"Is there"},{"opts":["some","any","a"],"init":0,"ans":"any"},"bread on the table",{"opts":[".","?"],"init":0,"ans":"?"}],"exp":"Is there any bread on the table?"},{"id":"L8_13","sub":"to_q","inst":"改为一般疑问句","orig":"There is some chocolate on the desk.","parts":[{"opts":["There is","Is there","Are there"],"init":0,"ans":"Is there"},{"opts":["some","any","a"],"init":0,"ans":"any"},"chocolate on the desk",{"opts":[".","?"],"init":0,"ans":"?"}],"exp":"Is there any chocolate on the desk?"},{"id":"L8_14","sub":"to_q","inst":"改为一般疑问句","orig":"There are two loaves of bread on the table.","parts":[{"opts":["There are","Are there","Is there"],"init":0,"ans":"Are there"},"two",{"opts":["loaves","loafs","loaf"],"init":0,"ans":"loaves"},"of bread on the table",{"opts":[".","?"],"init":0,"ans":"?"}],"exp":"倒装成 Are there，loaves 保持复数不要改坏，句尾换问号！"},{"id":"L8_15","sub":"to_q","inst":"改为一般疑问句","orig":"There are two tins of tea on the table.","parts":[{"opts":["There are","Are there","Is there"],"init":0,"ans":"Are there"},"two tins of tea on the table",{"opts":[".","?"],"init":0,"ans":"?"}],"exp":"two tins 是复数 → Are there two tins of tea on the table?"},{"id":"L8_16","sub":"to_q","inst":"改为一般疑问句","orig":"There is a passport on the table.","parts":[{"opts":["There is","Is there","Are there"],"init":0,"ans":"Is there"},{"opts":["a","any","some"],"init":0,"ans":"a"},"passport on the table",{"opts":[".","?"],"init":0,"ans":"?"}],"exp":"注意防套路！a passport 是单数可数名词，改疑问句时 a 保持不动（别手滑改成 any）！"},{"id":"L8_17","sub":"to_q","inst":"改为一般疑问句","orig":"There are some birds near that tree.","parts":[{"opts":["There are","Are there","Is there"],"init":0,"ans":"Are there"},{"opts":["some","any","a"],"init":0,"ans":"any"},"birds near that tree",{"opts":[".","?"],"init":0,"ans":"?"}],"exp":"复数疑问：There are → Are there，some → any，句尾改问号。"},{"id":"L8_18","sub":"to_q","inst":"改为一般疑问句","orig":"There is a loaf of bread on the table.","parts":[{"opts":["There is","Is there","Are there"],"init":0,"ans":"Is there"},{"opts":["a","any","some"],"init":0,"ans":"a"},"loaf of bread on the table",{"opts":[".","?"],"init":0,"ans":"?"}],"exp":"单数量词 a loaf 改疑问句，a 保持不动 → Is there a loaf of bread on the table?"},{"id":"L8_19","sub":"sg_pl","inst":"改为复数句子（数量用 two）","orig":"There is a loaf of bread on the table.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["a","two","some"],"init":0,"ans":"two"},{"opts":["loaf","loaves","loafs","loafes"],"init":0,"ans":"loaves"},"of",{"opts":["bread","breads"],"init":0,"ans":"bread"},"on the table."],"exp":"王牌联动题！is → are，a → two，loaf → loaves（不是 loafs），bread 死守原形不加 s！"},{"id":"L8_20","sub":"sg_pl","inst":"改为复数句子（数量用 three）","orig":"There is a bar of chocolate in the box.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["a","three"],"init":0,"ans":"three"},{"opts":["bar","bars"],"init":0,"ans":"bars"},"of",{"opts":["chocolate","chocolates"],"init":0,"ans":"chocolate"},"in the box."],"exp":"L42 回家练习原题！is → are，a bar → three bars，chocolate 保持原形！"},{"id":"L8_21","sub":"sg_pl","inst":"改为复数句子（数量用 four）","orig":"There is a bottle of milk on the table.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["a","four"],"init":0,"ans":"four"},{"opts":["bottle","bottles"],"init":0,"ans":"bottles"},"of",{"opts":["milk","milks"],"init":0,"ans":"milk"},"on the table."],"exp":"is → are，a bottle → four bottles，milk 不可数绝对不加 s！"},{"id":"L8_22","sub":"sg_pl","inst":"改为复数句子（数量用 three）","orig":"There is a loaf of bread in the bag.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["a","three"],"init":0,"ans":"three"},{"opts":["loaf","loaves","loafs","loafes"],"init":0,"ans":"loaves"},"of",{"opts":["bread","breads"],"init":0,"ans":"bread"},"in the bag."],"exp":"There are three loaves of bread in the bag. 牢记 loaf → loaves！"},{"id":"L8_23","sub":"sg_pl","inst":"改为复数句子（数量用 two）","orig":"There is a tin of tobacco in the box.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["a","two"],"init":0,"ans":"two"},{"opts":["tin","tins","tines"],"init":0,"ans":"tins"},"of",{"opts":["tobacco","tobaccos"],"init":0,"ans":"tobacco"},"in the box."],"exp":"is → are，a tin → two tins，tobacco 保持原形。"},{"id":"L8_24","sub":"sg_pl","inst":"改为复数句子（数量用 three）","orig":"There is a bar of soap under the chair.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["a","three"],"init":0,"ans":"three"},{"opts":["bar","bars"],"init":0,"ans":"bars"},"of",{"opts":["soap","soaps"],"init":0,"ans":"soap"},"under the chair."],"exp":"There are three bars of soap under the chair."},{"id":"L8_25","sub":"sg_pl","inst":"改为单数句子","orig":"There are two tins of tea in the box.","parts":["There",{"opts":["are","is"],"init":0,"ans":"is"},{"opts":["two","a","an"],"init":0,"ans":"a"},{"opts":["tins","tin"],"init":0,"ans":"tin"},"of tea in the box."],"exp":"L42 回家练习原题！复数变单数：are → is，two tins → a tin。"},{"id":"L8_26","sub":"sg_pl","inst":"改为单数句子","orig":"There are two loaves of bread on the table.","parts":["There",{"opts":["are","is"],"init":0,"ans":"is"},{"opts":["two","a","an"],"init":0,"ans":"a"},{"opts":["loaves","loaf","loafs"],"init":0,"ans":"loaf"},"of bread on the table."],"exp":"复数还原单数：are → is，two loaves → a loaf！"},{"id":"L8_27","sub":"sg_pl","inst":"改为单数句子","orig":"There are four bottles of milk on the chair.","parts":["There",{"opts":["are","is"],"init":0,"ans":"is"},{"opts":["four","a","an"],"init":0,"ans":"a"},{"opts":["bottles","bottle"],"init":0,"ans":"bottle"},"of milk on the chair."],"exp":"are → is，four bottles → a bottle → There is a bottle of milk on the chair."},{"id":"L8_28","sub":"sg_pl","inst":"改为单数句子","orig":"There are three pieces of cheese on the plate.","parts":["There",{"opts":["are","is"],"init":0,"ans":"is"},{"opts":["three","a","an"],"init":0,"ans":"a"},{"opts":["pieces","piece"],"init":0,"ans":"piece"},"of cheese on the plate."],"exp":"are → is，three pieces → a piece → There is a piece of cheese on the plate."},{"id":"L8_29","sub":"quant_rew","inst":"用 two pieces of 改写句子","orig":"There is some cheese on the plate.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["some","two pieces of","two piece of"],"init":0,"ans":"two pieces of"},{"opts":["cheese","cheeses"],"init":0,"ans":"cheese"},"on the plate."],"exp":"L42 回家练习原题！换成 two pieces of 后，量词变复数，所以 is 必须跟着变成 are！"},{"id":"L8_30","sub":"quant_rew","inst":"用 two loaves of 改写句子","orig":"There is some bread on the table.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["some","two loaves of","two loafs of"],"init":0,"ans":"two loaves of"},{"opts":["bread","breads"],"init":0,"ans":"bread"},"on the table."],"exp":"two loaves 是复数 → is 必须联动改成 are，且不是 loafs！"},{"id":"L8_31","sub":"quant_rew","inst":"用 three tins of 改写句子","orig":"There is some tea in the box.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["some","three tins of","three tin of"],"init":0,"ans":"three tins of"},{"opts":["tea","teas"],"init":0,"ans":"tea"},"in the box."],"exp":"three tins 复数 → There are three tins of tea in the box."},{"id":"L8_32","sub":"quant_rew","inst":"用 two bottles of 改写句子","orig":"There is some milk on the table.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["some","two bottles of","two bottle of"],"init":0,"ans":"two bottles of"},{"opts":["milk","milks"],"init":0,"ans":"milk"},"on the table."],"exp":"two bottles 复数 → is 改 are，milk 不加 s！"},{"id":"L8_33","sub":"quant_rew","inst":"用 five bars of 改写句子","orig":"There is some chocolate in the bag.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["some","five bars of","five bar of"],"init":0,"ans":"five bars of"},{"opts":["chocolate","chocolates"],"init":0,"ans":"chocolate"},"in the bag."],"exp":"five bars 复数 → There are five bars of chocolate in the bag."},{"id":"L8_34","sub":"quant_rew","inst":"用 half a pound of 改写句子","orig":"There is some coffee on the table.","parts":["There",{"opts":["is","are"],"init":0,"ans":"is"},{"opts":["some","half a pound of","a half pound of"],"init":0,"ans":"half a pound of"},"coffee on the table."],"exp":"注意防套路！half a pound 是单数量词，所以 is 保持不变，且语序是 half a pound of！"},{"id":"L8_35","sub":"quant_rew","inst":"用 a quarter of a pound of 改写句子","orig":"There is some tea in the bag.","parts":["There",{"opts":["is","are"],"init":0,"ans":"is"},{"opts":["some","a quarter of a pound of","a pound of a quarter of"],"init":0,"ans":"a quarter of a pound of"},"tea in the bag."],"exp":"a quarter of a pound 是单数，is 保持不动 → There is a quarter of a pound of tea in the bag."},{"id":"L8_36","sub":"quant_rew","inst":"用 two pounds of 改写句子","orig":"There is some sugar in the bag.","parts":["There",{"opts":["is","are"],"init":0,"ans":"are"},{"opts":["some","two pounds of","two pound of"],"init":0,"ans":"two pounds of"},{"opts":["sugar","sugars"],"init":0,"ans":"sugar"},"in the bag."],"exp":"two pounds 复数 → is 变 are，sugar 保持原形！"}],"9":[{"id":"L9_01","sub":"bad_aan","tokens":["There","is","a","bread","on","the","table."],"bugIdx":2,"fixes":["some","any","an"],"ans":"some","bugType":"不可数误加 a/an","exp":"bread 是不可数名词，肯定句不能直接加 a/an，也不能用 any！把 a 改成 some。"},{"id":"L9_02","sub":"bad_aan","tokens":["Is","there","a","soap","on","the","plate?"],"bugIdx":2,"fixes":["any","some","an"],"ans":"any","bugType":"不可数误加 a/an","exp":"soap 是不可数名词，不能加 a！又是疑问句，应该把 a 改成 any。"},{"id":"L9_03","sub":"bad_aan","tokens":["There","is","a","milk","in","that","bottle."],"bugIdx":2,"fixes":["some","any","an"],"ans":"some","bugType":"不可数误加 a/an","exp":"milk 是不可数名词，不能加 a！肯定句把 a 改成 some。"},{"id":"L9_04","sub":"bad_aan","tokens":["There","isn't","a","sugar","in","the","bag."],"bugIdx":2,"fixes":["any","some","an"],"ans":"any","bugType":"不可数误加 a/an","exp":"sugar 是不可数名词，且是否定句 isn't，把 a 改成 any！"},{"id":"L9_05","sub":"bad_aan","tokens":["There","is","an","cheese","on","the","plate."],"bugIdx":2,"fixes":["some","a","any"],"ans":"some","bugType":"不可数误加 a/an","exp":"cheese 是不可数名词，a 和 an 都不能直接加！肯定句改成 some。"},{"id":"L9_06","sub":"bad_uns","tokens":["There","is","some","breads","on","the","table."],"bugIdx":3,"fixes":["bread","loaf","a bread"],"ans":"bread","bugType":"不可数误加 s","exp":"bread 是不可数名词，永远不能加 s！把 breads 改成 bread。"},{"id":"L9_07","sub":"bad_uns","tokens":["There","are","two","tins","of","teas","on","the","table."],"bugIdx":5,"fixes":["tea","a tea","teaes"],"ans":"tea","bugType":"不可数误加 s","exp":"变化只在量词 tins 上，后面的不可数名词 tea 绝不加 s！"},{"id":"L9_08","sub":"bad_uns","tokens":["There","are","two","bottles","of","milks","in","the","bag."],"bugIdx":5,"fixes":["milk","a milk","milkes"],"ans":"milk","bugType":"不可数误加 s","exp":"milk 不可数，哪怕前面是 two bottles，milk 也不能加 s！"},{"id":"L9_09","sub":"bad_uns","tokens":["There","are","three","bars","of","soaps","under","the","chair."],"bugIdx":5,"fixes":["soap","a soap","soapes"],"ans":"soap","bugType":"不可数误加 s","exp":"soap 不可数永远不加 s！把 soaps 改回 soap。"},{"id":"L9_10","sub":"bad_uns","tokens":["I","want","two","pounds","of","sugars","."],"bugIdx":5,"fixes":["sugar","a sugar","sugares"],"ans":"sugar","bugType":"不可数误加 s","exp":"sugar 不可数，复数只加在 pound 上，把 sugars 改回 sugar！"},{"id":"L9_11","sub":"bad_qpl","tokens":["There","are","two","loafs","of","bread","on","the","table."],"bugIdx":3,"fixes":["loaves","loaf","loafes"],"ans":"loaves","bugType":"量词复数错拼","exp":"抓到经典大坑 loafs！loaf 变复数是 f 变 v 加 es → loaves！"},{"id":"L9_12","sub":"bad_qpl","tokens":["I","want","three","loafes","of","bread."],"bugIdx":3,"fixes":["loaves","loafs","loaf"],"ans":"loaves","bugType":"量词复数错拼","exp":"loafes 是错的！以 f 结尾砍掉 f 变 ves → loaves！"},{"id":"L9_13","sub":"bad_qpl","tokens":["There","are","four","bar","of","chocolate","in","the","box."],"bugIdx":3,"fixes":["bars","bares","a bar"],"ans":"bars","bugType":"量词漏变复数","exp":"前面是 four，量词 bar 必须变复数 → bars！"},{"id":"L9_14","sub":"bad_qpl","tokens":["There","are","two","tin","of","tea","on","the","table."],"bugIdx":3,"fixes":["tins","tines","a tin"],"ans":"tins","bugType":"量词漏变复数","exp":"前面是 two，量词 tin 要变复数 → tins（注意不是 tines）。"},{"id":"L9_15","sub":"bad_qpl","tokens":["There","are","three","bottle","of","milk","near","the","cup."],"bugIdx":3,"fixes":["bottles","bottls","a bottle"],"ans":"bottles","bugType":"量词漏变复数","exp":"前面是 three，量词 bottle 必须加 s → bottles！"},{"id":"L9_16","sub":"bad_of","tokens":["There","is","a","piece","for","cheese","on","the","plate."],"bugIdx":4,"fixes":["of","to","off"],"ans":"of","bugType":"量词介词错误","exp":"量词短语结构固定是「量词 + of + 名词」，把 for 改成 of！"},{"id":"L9_17","sub":"bad_of","tokens":["A","quarter","off","a","pound","of","tea,","please."],"bugIdx":2,"fixes":["of","for","to"],"ans":"of","bugType":"量词介词错误","exp":"少看一个 f 就栽了！量词连接词是 of（只有一个 f），不是 off！"},{"id":"L9_18","sub":"bad_of","tokens":["There","is","a","tin","to","tobacco","in","the","box."],"bugIdx":4,"fixes":["of","for","off"],"ans":"of","bugType":"量词介词错误","exp":"一听烟丝是 a tin of tobacco，连接量词和名词必须用 of！"},{"id":"L9_19","sub":"bad_of","tokens":["This","bar","of","chocolate","is","of","Susan."],"bugIdx":5,"fixes":["for","to","off"],"ans":"for","bugType":"for sb. 介词错误","exp":"反过来也要分清！前面 bar of chocolate 用 of，后面「给某人」要用 for Susan！"},{"id":"L9_20","sub":"bad_of","tokens":["There","is","a","bottle","for","milk","on","the","table."],"bugIdx":4,"fixes":["of","to","in"],"ans":"of","bugType":"量词介词错误","exp":"「一瓶牛奶」= a bottle of milk，不是 for！"},{"id":"L9_21","sub":"bad_be","tokens":["There","is","two","loaves","of","bread","on","the","table."],"bugIdx":1,"fixes":["are","aren't","isn't"],"ans":"are","bugType":"There be 单复数错","exp":"头号易错点！two loaves 是复数，be 动词看量词 → 把 is 改成 are！"},{"id":"L9_22","sub":"bad_be","tokens":["There","is","four","tins","of","tea","in","the","box."],"bugIdx":1,"fixes":["are","isn't","am"],"ans":"are","bugType":"There be 单复数错","exp":"four tins 是复数 → There are four tins of tea！"},{"id":"L9_23","sub":"bad_be","tokens":["There","are","a","bar","of","soap","under","the","chair."],"bugIdx":1,"fixes":["is","aren't","am"],"ans":"is","bugType":"There be 单复数错","exp":"a bar 是单数量词 → 把 are 改成 is！"},{"id":"L9_24","sub":"bad_be","tokens":["Are","there","any","tea","in","the","cup?"],"bugIdx":0,"fixes":["Is","Isn't","Aren't"],"ans":"Is","bugType":"There be 单复数错","exp":"tea 没有量词且不可数，当单数看 → 把 Are 改成 Is！"},{"id":"L9_25","sub":"bad_be","tokens":["There","isn't","any","birds","in","that","tree."],"bugIdx":1,"fixes":["aren't","are","is"],"ans":"aren't","bugType":"There be 单复数错","exp":"birds 是可数复数，否定句必须把 isn't 改成 aren't！"},{"id":"L9_26","sub":"bad_sa","tokens":["Is","there","some","milk","in","the","bottle?"],"bugIdx":2,"fixes":["any","a","an"],"ans":"any","bugType":"some/any 用反","exp":"一般疑问句问「有没有」不用 some，必须把 some 改成 any！"},{"id":"L9_27","sub":"bad_sa","tokens":["There","isn't","some","chocolate","in","the","box."],"bugIdx":2,"fixes":["any","a","an"],"ans":"any","bugType":"some/any 用反","exp":"否定句（isn't）里不能留 some，必须改成 any！"},{"id":"L9_28","sub":"bad_sa","tokens":["There","is","any","cheese","on","the","plate."],"bugIdx":2,"fixes":["some","a","an"],"ans":"some","bugType":"some/any 用反","exp":"这是肯定句！肯定句说「有一些」要用 some，把 any 改成 some！"},{"id":"L9_29","sub":"bad_sa","tokens":["Are","there","some","spoons","on","the","table?"],"bugIdx":2,"fixes":["any","a","an"],"ans":"any","bugType":"some/any 用反","exp":"疑问句里要用 any，把 some 改成 any！"},{"id":"L9_30","sub":"bad_sa","tokens":["There","aren't","some","birds","near","that","tree."],"bugIdx":2,"fixes":["any","a","an"],"ans":"any","bugType":"some/any 用反","exp":"否定句（aren't）必须用 any，把 some 改成 any！"},{"id":"L9_31","sub":"bad_half","tokens":["There","is","a half","pound","of","coffee","on","the","table."],"bugIdx":2,"fixes":["half a","a half of","half an"],"ans":"half a","bugType":"half 语序错","exp":"固定语序是 half a pound（half 跑在 a 前面），不是 a half pound！"},{"id":"L9_32","sub":"bad_half","tokens":["I","want","a half","pound","of","sugar,","please."],"bugIdx":2,"fixes":["half a","half","a half of"],"ans":"half a","bugType":"half 语序错","exp":"「半磅糖」= half a pound of sugar，把 a half 改成 half a！"},{"id":"L9_33","sub":"bad_half","tokens":["There","is","half","pound","of","tea","in","the","bag."],"bugIdx":2,"fixes":["half a","a half","half an"],"ans":"half a","bugType":"half 漏掉 a","exp":"漏了不定冠词 a！必须说 half a pound of tea！"},{"id":"L9_34","sub":"bad_half","tokens":["I","want","a quarter","a pound","of","tea."],"bugIdx":2,"fixes":["a quarter of","quarter of","a quarter for"],"ans":"a quarter of","bugType":"quarter 漏掉 of","exp":"四分之一磅是 a quarter of a pound of tea，两个 of 一个不能省！"},{"id":"L9_35","sub":"bad_half","tokens":["There","is","half","a","pounds","of","coffee","here."],"bugIdx":4,"fixes":["pound","poundes","a pound"],"ans":"pound","bugType":"半磅误用复数","exp":"半磅还不到一磅呢，pound 必须用单数，不能加 s！"},{"id":"L9_36","sub":"bad_ans","tokens":["— Is there a bird in that tree?","— No,","it","isn't."],"bugIdx":2,"fixes":["there","they","this"],"ans":"there","bugType":"短答主语串台","exp":"Is there 开头问，短答必须保留 there！把 it 改成 there → No, there isn't."},{"id":"L9_37","sub":"bad_ans","tokens":["— Is there any milk in the bottle?","— Yes,","it","is."],"bugIdx":2,"fixes":["there","they","this"],"ans":"there","bugType":"短答主语串台","exp":"经典串台！Is there 问，必须答 Yes, there is.，不是 it is！"},{"id":"L9_38","sub":"bad_ans","tokens":["— Are there two loaves of bread?","— Yes, there","is."],"bugIdx":2,"fixes":["are.","aren't.","do."],"ans":"are.","bugType":"短答单复数错","exp":"Are there 问复数，肯定回答必须用 are → Yes, there are."},{"id":"L9_39","sub":"bad_ans","tokens":["— Is there any tea in the cup?","— No, there","don't."],"bugIdx":2,"fixes":["isn't.","aren't.","doesn't."],"ans":"isn't.","bugType":"短答误用 don't","exp":"there be 句型里绝不出现 do/don't！Is there 问 → No, there isn't."},{"id":"L9_40","sub":"bad_ans","tokens":["— Is that tin of tobacco for me?","— No,","there","isn't."],"bugIdx":2,"fixes":["it","they","that"],"ans":"it","bugType":"L41 主语串台","exp":"反杀陷阱！这句问的是 Is that tin...（不是 Is there），答语主语要用 it → No, it isn't.！"}]};
+  const SITE = {"home": "../../", "logo": "../../../../assets/logo.png"};
+  const STORAGE_KEY = "nce1_l41_42_game_v1";
+  const TOTAL_LEVELS = 9;
+
+  const LEVEL_META = {
+    1: {name:"货架分拣台", icon:"🧺", desc:"可数 vs 不可数 · 初识 a / an / some", typeLabel:"给名词挑一个合适的包装词"},
+    2: {name:"量词包装工坊", icon:"🎁", desc:"L41 八种单数量词短语精准配对", typeLabel:"选出正确的量词短语"},
+    3: {name:"倍增称重台", icon:"🔢", desc:"数词 + 量词复数 + of + 不可数原形", typeLabel:"数量变多了，选出正确说法"},
+    4: {name:"天平判官", icon:"⚖️", desc:"There is / are × 量词单复数", typeLabel:"选出正确的 be 动词"},
+    5: {name:"探照灯切换", icon:"🔦", desc:"肯定 / 否定 / 疑问 × a / an / some / any", typeLabel:"选出最合适的限定词"},
+    6: {name:"对答收银台", icon:"💬", desc:"标准短答 · 防 it is 串台 · one / some 追答", typeLabel:"选出最合适的答语"},
+    7: {name:"磁贴排句机", icon:"🧩", desc:"连词成句（语序 + 标点）", typeLabel:"连词成句"},
+    8: {name:"魔法变身台", icon:"🪄", desc:"按要求改句（否定 / 疑问 / 单复 / 量词）", typeLabel:"按要求改写句子"},
+    9: {name:"终极质检官", icon:"🔍", desc:"无提示火眼金睛找茬改错（Boss 关）", typeLabel:"找茬改错"}
+  };
+  const TIERS = [
+    {key:"teal", tag:"第一阶", name:"名词怎么包装", note:"词与词组层 · 第 1–3 关", levels:[1,2,3]},
+    {key:"blue", tag:"第二阶", name:"放进 there be 怎么搭", note:"句法、限定词与对答层 · 第 4–6 关", levels:[4,5,6]},
+    {key:"amber", tag:"第三阶", name:"整句输出与终极诊断", note:"连词成句 · 改句 · 改错 · 第 7–9 关", levels:[7,8,9]}
+  ];
+  const QUOTAS = {
+    1:{a:2, an:2, u_some:3, p_some:1},
+    2:{piece:1, loaf:1, bar:1, bottle:1, tin:1, pound:1, half:1, quarter:1},
+    3:{loaves:2, bars:1, tins:1, bottles:1, pieces:1, pounds:1, _extra:1},
+    4:{unc:2, q_sg:2, q_pl:2, cnt:2},
+    5:{pos_some:2, neg_any:2, q_any:2, sg_aan:2},
+    6:{tb_sg:3, tb_pl:2, l41_it:2, followup:1},
+    7:{pos:3, neg:2, que:2, adv:1},
+    8:{to_neg:2, to_q:2, sg_pl:2, quant_rew:2},
+    9:{bad_aan:1, bad_uns:1, bad_qpl:1, bad_of:1, bad_be:1, bad_sa:1, bad_half:1, bad_ans:1}
+  };
+
+  /* ================= 纯逻辑层 ================= */
+  function shuffle(list, rng){
+    const a = list.slice();
+    const r = typeof rng === "function" ? rng : Math.random;
+    for (let i = a.length - 1; i > 0; i--){
+      const j = Math.floor(r() * (i + 1));
+      const t = a[i]; a[i] = a[j]; a[j] = t;
+    }
+    return a;
+  }
+  function esc(s){
+    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  function joinTokens(tokens){
+    let out = "";
+    tokens.forEach(function(t, i){
+      if (/^[.,?!]+$/.test(t)) out += t;
+      else out += (i ? " " : "") + t;
+    });
+    return out;
+  }
+  function seqEqual(a, b){
+    if (a.length !== b.length) return false;
+    for (let i = 0; i < a.length; i++) if (a[i] !== b[i]) return false;
+    return true;
+  }
+  function defaultState(){
+    return {v:1, mode:"class", big:false, stars:{}, seen:{}, recent:{}, plays:{}};
+  }
+  function sanitizeState(s){
+    const d = defaultState();
+    if (!s || typeof s !== "object") return d;
+    d.mode = (s.mode === "solo" || s.mode === "class") ? s.mode : "class";
+    d.big = !!s.big;
+    for (let i = 1; i <= TOTAL_LEVELS; i++){
+      if (s.stars && typeof s.stars === "object"){
+        const v = Number(s.stars[i]);
+        if (Number.isFinite(v) && v > 0) d.stars[i] = Math.min(3, Math.floor(v));
+      }
+      if (s.seen && Array.isArray(s.seen[i])){
+        const valid = {};
+        (BANK[String(i)] || []).forEach(function(q){ valid[q.id] = true; });
+        d.seen[i] = s.seen[i].filter(function(id, idx, arr){
+          return typeof id === "string" && valid[id] === true && arr.indexOf(id) === idx;
+        });
+      }
+      if (s.recent && Array.isArray(s.recent[i])){
+        const valid = {};
+        (BANK[String(i)] || []).forEach(function(q){ valid[q.id] = true; });
+        d.recent[i] = s.recent[i].filter(function(id){ return typeof id === "string" && valid[id] === true; });
+      }
+      if (s.plays && Number.isFinite(Number(s.plays[i])) && Number(s.plays[i]) > 0){
+        d.plays[i] = Math.floor(Number(s.plays[i]));
+      }
+    }
+    return d;
+  }
+  function loadState(rawStr){
+    if (!rawStr) return defaultState();
+    try { return sanitizeState(JSON.parse(rawStr)); } catch (e) { return defaultState(); }
+  }
+  function totalStarsEarned(st){
+    let t = 0;
+    for (let i = 1; i <= TOTAL_LEVELS; i++) t += (st.stars && st.stars[i]) ? st.stars[i] : 0;
+    return t;
+  }
+  function seenCountAll(st){
+    let n = 0;
+    for (let i = 1; i <= TOTAL_LEVELS; i++) n += (st.seen && st.seen[i]) ? st.seen[i].length : 0;
+    return n;
+  }
+  function starsFor(correct){
+    if (correct >= 8) return 3;
+    if (correct >= 6) return 2;
+    if (correct >= 4) return 1;
+    return 0;
+  }
+  function isUnlocked(levelId, st){
+    if (st.mode !== "solo") return true;
+    if (levelId === 1) return true;
+    return (st.stars[levelId - 1] || 0) >= 1;
+  }
+
+  /* ---------- 抽题：分层配额 + 未见优先 + 近轮防重 ---------- */
+  function pickRound(levelId, st, rng){
+    const lv = Number(levelId);
+    const items = BANK[String(lv)] || [];
+    const quota = QUOTAS[lv] || {};
+    const seen = (st.seen && st.seen[lv]) || [];
+    const recent = (st.recent && st.recent[lv]) || [];
+    const selected = [];
+    const selectedIds = {};
+
+    function take(sub, need){
+      const pool = items.filter(function(q){
+        return (sub === "_extra" ? true : q.sub === sub) && !selectedIds[q.id];
+      });
+      const unseen = shuffle(pool.filter(function(q){ return seen.indexOf(q.id) === -1; }), rng);
+      let picked = unseen.slice(0, need);
+      if (picked.length < need){
+        const pickedIds = {};
+        picked.forEach(function(q){ pickedIds[q.id] = true; });
+        const rest = pool.filter(function(q){ return !pickedIds[q.id]; });
+        const notRecent = shuffle(rest.filter(function(q){ return recent.indexOf(q.id) === -1; }), rng);
+        const wasRecent = shuffle(rest.filter(function(q){ return recent.indexOf(q.id) !== -1; }), rng);
+        picked = picked.concat(notRecent, wasRecent).slice(0, need);
+      }
+      picked.forEach(function(q){ selectedIds[q.id] = true; selected.push(q); });
+      return picked;
+    }
+
+    Object.keys(quota).forEach(function(sub){
+      if (sub === "_extra") return;
+      take(sub, quota[sub]);
+    });
+    if (quota._extra) take("_extra", quota._extra);
+
+    let needTotal = 0;
+    Object.keys(quota).forEach(function(k){ needTotal += quota[k]; });
+    if (selected.length < needTotal){
+      const left = items.filter(function(q){ return !selectedIds[q.id]; });
+      const more = shuffle(left, rng).slice(0, needTotal - selected.length);
+      more.forEach(function(q){ selectedIds[q.id] = true; selected.push(q); });
+    }
+    return shuffle(selected.slice(0, needTotal), rng);
+  }
+  function recordRound(st, levelId, ids){
+    st.seen = st.seen || {}; st.recent = st.recent || {}; st.plays = st.plays || {};
+    const cur = (st.seen[levelId] || []).slice();
+    ids.forEach(function(id){ if (cur.indexOf(id) === -1) cur.push(id); });
+    st.seen[levelId] = cur;
+    st.recent[levelId] = ids.slice();
+    st.plays[levelId] = (st.plays[levelId] || 0) + 1;
+  }
+
+  /* ---------- 题目实例化（选项/词块/修复项洗牌） ---------- */
+  function prepareQuestion(levelId, raw, rng){
+    const lv = Number(levelId);
+    const prep = {level: lv, raw: raw};
+    if (lv >= 1 && lv <= 6){
+      prep.options = shuffle(raw.options, rng);
+    } else if (lv === 7){
+      const base = raw.tokens.map(function(t, i){ return {id:i, text:t}; });
+      let chips = shuffle(base, rng), tries = 0;
+      while (tries < 20 && seqEqual(chips.map(function(c){ return c.text; }), raw.tokens)){
+        chips = shuffle(base, rng); tries++;
+      }
+      if (seqEqual(chips.map(function(c){ return c.text; }), raw.tokens) && chips.length > 1){
+        chips = chips.slice(1).concat(chips.slice(0, 1));
+      }
+      prep.chips = chips;
+    } else if (lv === 8){
+      prep.parts = raw.parts.map(function(p){
+        return typeof p === "string" ? p : {opts: p.opts.slice(), ans: p.ans};
+      });
+    } else if (lv === 9){
+      prep.fixes = shuffle(raw.fixes, rng);
+    }
+    return prep;
+  }
+
+  function partsToSentence(parts, values){
+    let out = "";
+    parts.forEach(function(p, i){
+      const v = typeof p === "string" ? p : values[i];
+      if (/^[.,?!]+$/.test(v)) out += v;
+      else out += (out ? " " : "") + v;
+    });
+    return out;
+  }
+  function answerText(level, raw){
+    const lv = Number(level);
+    if (lv === 1) return raw.ans + " " + raw.word;
+    if (lv === 2 || lv === 3) return raw.ans;
+    if (lv === 4 || lv === 5) return raw.sent.split("___").join(raw.ans);
+    if (lv === 6) return raw.ans;
+    if (lv === 7) return joinTokens(raw.tokens);
+    if (lv === 8){
+      const vals = raw.parts.map(function(p){ return typeof p === "string" ? "" : p.ans; });
+      return partsToSentence(raw.parts, vals);
+    }
+    if (lv === 9){
+      const t = raw.tokens.slice();
+      t[raw.bugIdx] = raw.ans;
+      return joinTokens(t);
+    }
+    return "";
+  }
+  function promptText(level, raw){
+    const lv = Number(level);
+    if (lv === 1) return raw.word + "（" + raw.cn + "）";
+    if (lv === 2) return raw.cn;
+    if (lv === 3) return raw.base + " × " + raw.num + "（" + raw.cn + "）";
+    if (lv === 4 || lv === 5) return raw.sent;
+    if (lv === 6) return raw.q;
+    if (lv === 7) return raw.cn;
+    if (lv === 8) return raw.orig + "（" + raw.inst + "）";
+    if (lv === 9) return joinTokens(raw.tokens);
+    return "";
+  }
+  function evaluate(level, prep, resp){
+    const lv = Number(level);
+    const raw = prep.raw;
+    if (lv >= 1 && lv <= 6){
+      return {correct: resp === raw.ans, userText: String(resp), correctText: answerText(lv, raw)};
+    }
+    if (lv === 7){
+      const correct = seqEqual(resp || [], raw.tokens);
+      return {correct: correct, userText: joinTokens(resp || []), correctText: joinTokens(raw.tokens)};
+    }
+    if (lv === 8){
+      let ok = true, si = 0;
+      const vals = raw.parts.map(function(p){
+        if (typeof p === "string") return "";
+        const v = resp[si++];
+        if (v !== p.ans) ok = false;
+        return v;
+      });
+      return {correct: ok, userText: partsToSentence(raw.parts, vals), correctText: answerText(8, raw)};
+    }
+    if (lv === 9){
+      const chip = resp ? resp.chip : -1;
+      const fix = resp ? resp.fix : null;
+      if (chip !== raw.bugIdx){
+        return {correct:false, userText:"点错了词块", correctText: answerText(9, raw)};
+      }
+      const correct = fix === raw.ans;
+      return {correct: correct, userText:"把「" + raw.tokens[raw.bugIdx] + "」改成「" + fix + "」", correctText: answerText(9, raw)};
+    }
+    return {correct:false, userText:"", correctText:""};
+  }
+
+  /* ================= 存储 ================= */
+  const memStore = {};
+  function storageGet(key){
+    try { if (typeof localStorage !== "undefined" && localStorage) return localStorage.getItem(key); } catch (e) {}
+    return memStore[key] !== undefined ? memStore[key] : null;
+  }
+  function storageSet(key, val){
+    try { if (typeof localStorage !== "undefined" && localStorage){ localStorage.setItem(key, val); return; } } catch (e) {}
+    memStore[key] = val;
+  }
+
+  /* ================= 视图状态 ================= */
+  let app = null;
+  let state = loadState(storageGet(STORAGE_KEY));
+  const ui = {
+    view: "home", levelId: null, isReview: false, round: [], idx: 0, results: [],
+    answered: false, last: null, picked: null, newStars: null,
+    l7Sel: [], l8Idx: [], l9Stage: 1, l9Fix: null, l9WrongChip: null, _scroll: false
+  };
+
+  function save(){ storageSet(STORAGE_KEY, JSON.stringify(state)); }
+  function applyFontClass(){
+    if (typeof document !== "undefined" && document.documentElement && document.documentElement.classList){
+      document.documentElement.classList.toggle("big", !!state.big);
+    }
+  }
+  function render(){
+    if (!app) return;
+    if (ui.view === "home") app.innerHTML = viewHome();
+    else if (ui.view === "level") app.innerHTML = viewLevel();
+    else app.innerHTML = viewResult();
+    applyFontClass();
+    if (ui._scroll){
+      ui._scroll = false;
+      if (typeof document !== "undefined" && document.getElementById){
+        const fb = document.getElementById("feedback");
+        if (fb && fb.scrollIntoView){ try { fb.scrollIntoView({behavior:"smooth", block:"nearest"}); } catch (e) {} }
+      }
+    }
+  }
+  function scrollTop(){
+    if (typeof window !== "undefined" && window.scrollTo){
+      try { window.scrollTo({top:0, behavior:"smooth"}); } catch (e) { try { window.scrollTo(0, 0); } catch (e2) {} }
+    }
+  }
+  function resetQuestionState(){
+    ui.answered = false; ui.last = null; ui.picked = null;
+    ui.l7Sel = []; ui.l8Idx = [];
+    ui.l9Stage = 1; ui.l9Fix = null; ui.l9WrongChip = null;
+    const prep = ui.round[ui.idx];
+    if (prep && prep.level === 8){
+      const slotCount = prep.parts.filter(function(p){ return typeof p !== "string"; }).length;
+      ui.l8Idx = []; for (let i = 0; i < slotCount; i++) ui.l8Idx.push(0);
+    }
+  }
+
+  /* ================= 流程控制 ================= */
+  function startRound(levelId, reviewRaws){
+    ui.levelId = levelId;
+    let raws;
+    if (Array.isArray(reviewRaws) && reviewRaws.length){
+      ui.isReview = true;
+      raws = reviewRaws.slice();
+    } else {
+      ui.isReview = false;
+      raws = pickRound(levelId, state);
+      recordRound(state, levelId, raws.map(function(q){ return q.id; }));
+      save();
+    }
+    ui.round = raws.map(function(r){ return prepareQuestion(levelId, r); });
+    ui.idx = 0; ui.results = []; ui.newStars = null;
+    ui.view = "level";
+    resetQuestionState();
+    render(); scrollTop();
+  }
+  function retryRound(){ startRound(ui.levelId); }
+  function reviewWrong(){
+    const raws = ui.results.filter(function(r){ return !r.correct; }).map(function(r){ return r.prep.raw; });
+    if (raws.length) startRound(ui.levelId, raws);
+  }
+  function finishQuestion(correct, userText, correctText, head){
+    if (ui.answered) return;
+    const prep = ui.round[ui.idx];
+    const raw = prep.raw;
+    const ct = correctText || answerText(prep.level, raw);
+    ui.answered = true;
+    ui.last = {correct: correct, userText: userText, correctText: ct, exp: raw.exp, head: head || null};
+    ui.results.push({prep: prep, level: prep.level, correct: correct, userText: userText, correctText: ct, exp: raw.exp});
+  }
+  function pickOption(val){
+    if (ui.answered) return;
+    const prep = ui.round[ui.idx];
+    ui.picked = val;
+    const ev = evaluate(prep.level, prep, val);
+    finishQuestion(ev.correct, ev.userText, ev.correctText);
+    ui._scroll = true; render();
+  }
+  function l7Pick(chipId){
+    if (ui.answered) return;
+    if (ui.l7Sel.indexOf(chipId) === -1){ ui.l7Sel.push(chipId); render(); }
+  }
+  function l7Unpick(pos){
+    if (ui.answered) return;
+    if (pos >= 0 && pos < ui.l7Sel.length){ ui.l7Sel.splice(pos, 1); render(); }
+  }
+  function l7Submit(){
+    if (ui.answered) return;
+    const prep = ui.round[ui.idx];
+    if (ui.l7Sel.length !== prep.chips.length) return;
+    const texts = ui.l7Sel.map(function(id){
+      const c = prep.chips.find(function(x){ return x.id === id; });
+      return c ? c.text : "";
+    });
+    const ev = evaluate(7, prep, texts);
+    finishQuestion(ev.correct, ev.userText, ev.correctText);
+    ui._scroll = true; render();
+  }
+  function l8Cycle(si){
+    if (ui.answered) return;
+    const prep = ui.round[ui.idx];
+    if (prep.level !== 8) return;
+    const slots = prep.parts.filter(function(p){ return typeof p !== "string"; });
+    if (!slots[si]) return;
+    ui.l8Idx[si] = (ui.l8Idx[si] + 1) % slots[si].opts.length;
+    render();
+  }
+  function l8Submit(){
+    if (ui.answered) return;
+    const prep = ui.round[ui.idx];
+    if (prep.level !== 8) return;
+    const slots = prep.parts.filter(function(p){ return typeof p !== "string"; });
+    const vals = slots.map(function(s, i){ return s.opts[ui.l8Idx[i] || 0]; });
+    const ev = evaluate(8, prep, vals);
+    finishQuestion(ev.correct, ev.userText, ev.correctText);
+    ui._scroll = true; render();
+  }
+  function l9Click(idx){
+    if (ui.answered || ui.l9Stage !== 1) return;
+    const prep = ui.round[ui.idx];
+    if (prep.level !== 9) return;
+    const raw = prep.raw;
+    if (idx === raw.bugIdx){
+      ui.l9Stage = 2;
+      render();
+      return;
+    }
+    ui.l9Stage = 3;
+    ui.l9WrongChip = idx;
+    const userText = "点错了「" + raw.tokens[idx] + "」";
+    finishQuestion(false, userText, answerText(9, raw), "❌ 点错词块啦");
+    ui.last.exp = "你点的「" + raw.tokens[idx] + "」没毛病。真正藏雷的是「" + raw.tokens[raw.bugIdx] + "」——" + raw.exp;
+    ui.results[ui.results.length - 1].exp = ui.last.exp;
+    ui._scroll = true; render();
+  }
+  function l9Fix(val){
+    if (ui.answered || ui.l9Stage !== 2) return;
+    const prep = ui.round[ui.idx];
+    if (prep.level !== 9) return;
+    const raw = prep.raw;
+    const correct = val === raw.ans;
+    ui.l9Fix = val; ui.l9Stage = 3;
+    finishQuestion(correct, "把「" + raw.tokens[raw.bugIdx] + "」改成「" + val + "」", answerText(9, raw), correct ? null : "❌ 改法还没选对");
+    ui._scroll = true; render();
+  }
+  function nextQuestion(){
+    if (!ui.answered) return;
+    if (ui.idx < ui.round.length - 1){
+      ui.idx++; resetQuestionState();
+      render(); scrollTop();
+      return;
+    }
+    finishRound();
+  }
+  function finishRound(){
+    const correct = ui.results.filter(function(r){ return r.correct; }).length;
+    if (!ui.isReview){
+      const newStars = starsFor(correct);
+      const prev = state.stars[ui.levelId] || 0;
+      state.stars[ui.levelId] = Math.max(prev, newStars);
+      ui.newStars = newStars;
+      save();
+    }
+    ui.view = "result";
+    render(); scrollTop();
+  }
+
+  /* ================= 视图渲染 ================= */
+  function starsHTML(n){
+    let s = "";
+    for (let i = 1; i <= 3; i++) s += '<span class="' + (i <= n ? "on" : "") + '">★</span>';
+    return '<span class="stars" aria-label="' + n + ' 星">' + s + "</span>";
+  }
+  function commentFor(correct, n){
+    if (correct === n && n === 8) return "满分通关！这一关的考点被你彻底拿捏了。";
+    if (correct >= 6) return "很不错！把错题再顺一遍，下一轮直接冲三星。";
+    if (correct >= 4) return "过关啦，但还有几处易错点要补一补，别急着往下走。";
+    return "别急，把下面的解析看明白，再来一轮一定顺手很多。";
+  }
+
+  function viewHome(){
+    const totalStars = totalStarsEarned(state);
+    const totalBank = Object.keys(BANK).reduce(function(a, k){ return a + BANK[k].length; }, 0);
+    const seenCount = seenCountAll(state);
+    const modeNote = state.mode === "solo"
+      ? "学生模式：答对 ≥4 题（≥1★）解锁下一关"
+      : "课堂模式：九关全部解锁，讲到哪关点哪关";
+    let h = '<header class="hero">'
+      + '<div class="hero-badge" aria-hidden="true">' + (SITE && SITE.logo ? '<img src="' + esc(SITE.logo) + '" alt="Mona Woods">' : "🛍️") + '</div>'
+      + '<div class="hero-text"><div class="hero-kicker">NCE 1 · Lesson 41–42 · 九关大闯关</div>'
+      + '<h1>Penny 的大采购</h1>'
+      + '<p class="hero-sub">量词包装 × there be 句型 × a / an / some / any × 问答与改句 —— 每关 8 题，' + totalBank + ' 道题库自动换新</p></div></header>';
+    h += '<div class="toolbar">'
+      + '<div class="seg" role="tablist" aria-label="模式切换">'
+      + '<button class="seg-btn' + (state.mode === "class" ? " active" : "") + '" data-action="set-mode" data-mode="class">课堂投屏 · 全解锁</button>'
+      + '<button class="seg-btn' + (state.mode === "solo" ? " active" : "") + '" data-action="set-mode" data-mode="solo">学生闯关 · 逐关解锁</button>'
+      + '</div>'
+      + '<div class="toolbar-right">'
+      + '<button class="tool-btn' + (state.big ? " active" : "") + '" data-action="toggle-big" aria-pressed="' + state.big + '">A+ 投屏大字</button>'
+      + '<button class="tool-btn ghost" data-action="reset">重置进度</button>'
+      + '</div></div>';
+    h += '<div class="summary">'
+      + '<span>已获星星 <b>' + totalStars + '</b> / 27 ★</span><span class="dot">·</span>'
+      + '<span>已见题目 <b>' + seenCount + '</b> / ' + totalBank + '</span><span class="dot">·</span>'
+      + '<span>' + esc(modeNote) + '</span></div>';
+    TIERS.forEach(function(t){
+      h += '<section class="tier t-' + t.key + '">'
+        + '<div class="tier-head"><span class="tier-tag">' + t.tag + '</span><h2>' + t.name + '</h2><span class="tier-note">' + t.note + '</span></div>'
+        + '<div class="level-grid">';
+      t.levels.forEach(function(lv){
+        const m = LEVEL_META[lv];
+        const st = state.stars[lv] || 0;
+        const unlocked = isUnlocked(lv, state);
+        const seenN = (state.seen[lv] || []).length;
+        h += '<button class="level-card t-' + t.key + (unlocked ? "" : " locked") + '" data-action="open-level" data-level="' + lv + '"' + (unlocked ? "" : " disabled") + ' aria-label="第 ' + lv + ' 关 ' + m.name + '">'
+          + '<span class="lc-head"><span class="lc-badge">第 ' + lv + ' 关</span>' + (unlocked ? starsHTML(st) : '<span aria-hidden="true">🔒</span>') + '</span>'
+          + '<span class="lc-title"><span class="ic" aria-hidden="true">' + m.icon + '</span>' + m.name + '</span>'
+          + '<span class="lc-desc">' + m.desc + '</span>'
+          + '<span class="lc-foot"><span>题库 ' + BANK[lv].length + ' 题 · 已见 ' + seenN + '</span><span class="lc-go">'
+          + (unlocked ? (st > 0 ? "再练一轮 →" : "开始闯关 →") : "通过第 " + (lv - 1) + " 关解锁")
+          + '</span></span></button>';
+      });
+      h += '</div></section>';
+    });
+    h += '<p class="home-note">💡 玩法说明：每关固定抽 8 题，按考点配额抽题并优先避开你已经做过的题；同一道题的选项顺序每次也会重新打乱。做错立刻有错因拆解，结算页可以「换一批新题」或只把刚错的题「回炉」再练一遍。</p>';
+    if (SITE && SITE.home) h += '<a class="up-link" href="' + esc(SITE.home) + '">← 返回 NCE 一册目录</a>';
+    return h;
+  }
+
+  function optState(prep, opt, picked){
+    if (!ui.answered) return "";
+    if (opt === prep.raw.ans) return " correct";
+    if (opt === picked) return " wrong";
+    return " dim";
+  }
+  function l9FixState(prep, opt){
+    if (!ui.answered) return "";
+    if (opt === prep.raw.ans) return " correct";
+    if (opt === ui.l9Fix) return " wrong";
+    return " dim";
+  }
+  function sentHTML(raw, blankText, cls){
+    const parts = raw.sent.split("___");
+    const blank = '<span class="blank ' + cls + '">' + esc(blankText) + '</span>';
+    return parts.map(function(p){ return esc(p); }).join(blank);
+  }
+  function isPunct(t){ return /^[.,?!]+$/.test(t); }
+
+  function questionInner(prep, lv, raw, meta){
+    if (lv === 1){
+      const opts = prep.options.map(function(o){
+        return '<button class="opt short' + optState(prep, o, ui.picked) + '" data-action="pick-opt" data-value="' + esc(o) + '"' + (ui.answered ? " disabled" : "") + '><span class="eng">' + esc(o) + '</span></button>';
+      }).join("");
+      return '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">' + raw.icon + '</span></div>'
+        + '<div class="q-word eng">' + esc(raw.word) + '</div>'
+        + '<div class="q-cn">' + esc(raw.cn) + '</div>'
+        + '<p class="q-ask" style="text-align:center">这个名词前面，应该用哪个词来“包装”？</p>'
+        + '<div class="opt-row three">' + opts + '</div>';
+    }
+    if (lv === 2){
+      const opts = prep.options.map(function(o, i){
+        return '<button class="opt' + optState(prep, o, ui.picked) + '" data-action="pick-opt" data-value="' + esc(o) + '"' + (ui.answered ? " disabled" : "") + '><span class="opt-key eng">' + String.fromCharCode(65 + i) + '</span><span class="eng">' + esc(o) + '</span></button>';
+      }).join("");
+      return '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">' + raw.icon + '</span></div>'
+        + '<div class="q-cn-big">采购单：' + esc(raw.cn) + '</div>'
+        + '<p class="q-ask" style="text-align:center">Penny 要把它装进购物袋，选出正确的量词短语</p>'
+        + '<div class="opt-grid">' + opts + '</div>';
+    }
+    if (lv === 3){
+      const opts = prep.options.map(function(o, i){
+        return '<button class="opt' + optState(prep, o, ui.picked) + '" data-action="pick-opt" data-value="' + esc(o) + '"' + (ui.answered ? " disabled" : "") + '><span class="opt-key eng">' + String.fromCharCode(65 + i) + '</span><span class="eng">' + esc(o) + '</span></button>';
+      }).join("");
+      return '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">' + raw.icon + '</span></div>'
+        + '<div class="q-mul"><span class="eng base">' + esc(raw.base) + '</span><span class="mul-x eng">× ' + raw.num + '</span></div>'
+        + '<div class="q-cn-big">' + esc(raw.cn) + '</div>'
+        + '<p class="q-ask" style="text-align:center">数量变多了，选出正确的说法（留意量词怎么变复数）</p>'
+        + '<div class="opt-grid">' + opts + '</div>';
+    }
+    if (lv === 4 || lv === 5){
+      let blankText = "______", cls = "empty";
+      if (ui.answered){ blankText = ui.picked; cls = ui.last && ui.last.correct ? "ok" : "bad"; }
+      const opts = prep.options.map(function(o){
+        return '<button class="opt' + optState(prep, o, ui.picked) + '" data-action="pick-opt" data-value="' + esc(o) + '"' + (ui.answered ? " disabled" : "") + '><span class="eng">' + esc(o) + '</span></button>';
+      }).join("");
+      const ask = lv === 4
+        ? "天平提示：be 动词用 is / isn't 还是 are / aren't，要看量词的单复数；没有量词就看名词本身。"
+        : "探照灯提示：先看句子是肯定、否定还是疑问，再看名词是可数还是不可数。";
+      return '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">' + raw.icon + '</span></div>'
+        + '<div class="q-sent eng">' + sentHTML(raw, blankText, cls) + '</div>'
+        + '<p class="q-ask">' + ask + '</p>'
+        + '<div class="opt-row four">' + opts + '</div>';
+    }
+    if (lv === 6){
+      const longOpt = prep.options.some(function(o){ return o.length > 32; });
+      const opts = prep.options.map(function(o){
+        return '<button class="opt' + optState(prep, o, ui.picked) + '" data-action="pick-opt" data-value="' + esc(o) + '"' + (ui.answered ? " disabled" : "") + '><span class="eng">' + esc(o) + '</span></button>';
+      }).join("");
+      return '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">' + raw.icon + '</span></div>'
+        + (raw.tag ? '<div class="q-tag">' + esc(raw.tag) + '</div>' : "")
+        + '<div class="q-bubble eng">' + esc(raw.q) + '</div>'
+        + '<p class="q-ask">请选出最合适的答语</p>'
+        + '<div class="opt-grid' + (longOpt ? " one" : "") + '">' + opts + '</div>';
+    }
+    if (lv === 7){
+      const selected = ui.l7Sel.map(function(id, pos){
+        const c = prep.chips.find(function(x){ return x.id === id; });
+        if (!c) return "";
+        const punctCls = isPunct(c.text) ? " punct" : "";
+        if (ui.answered) return '<span class="chip static eng' + punctCls + '">' + esc(c.text) + '</span>';
+        return '<button class="chip eng' + punctCls + '" data-action="l7-unpick" data-pos="' + pos + '">' + esc(c.text) + '</button>';
+      }).join("");
+      const remaining = prep.chips.filter(function(c){ return ui.l7Sel.indexOf(c.id) === -1; });
+      const pool = remaining.map(function(c){
+        return '<button class="chip eng' + (isPunct(c.text) ? " punct" : "") + '" data-action="l7-pick" data-chip="' + c.id + '">' + esc(c.text) + '</button>';
+      }).join("");
+      return '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">🧩</span></div>'
+        + '<div class="q-cn-mid">中文提示：' + esc(raw.cn) + '</div>'
+        + '<div class="tray-label">你的句子（点已经放进去的词块可以撤回）</div>'
+        + '<div class="tray answer-tray' + (ui.answered && !(ui.last && ui.last.correct) ? " bad" : "") + '">' + (selected || '<span class="tray-empty">点下面的词块，按顺序拼成一句完整的话…</span>') + '</div>'
+        + '<div class="tray-label">词块仓库（还剩 ' + remaining.length + ' 块）</div>'
+        + '<div class="tray pool-tray">' + (pool || '<span class="tray-empty">词块都用完啦，点下面按钮检查你的句子！</span>') + '</div>'
+        + ((!ui.answered && remaining.length === 0) ? '<div class="action-row"><button class="btn-primary" data-action="l7-submit">检查这句 ✓</button></div>' : "");
+    }
+    if (lv === 8){
+      let si = 0;
+      const partsHTML = raw.parts.map(function(p){
+        if (typeof p === "string") return '<span class="fixed eng">' + esc(p) + '</span>';
+        const cur = ui.l8Idx[si] != null ? ui.l8Idx[si] : 0;
+        const val = p.opts[cur];
+        const cls = ui.answered ? (val === p.ans ? " correct" : " wrong") : "";
+        const btn = '<button class="slot' + cls + ' eng" data-action="l8-cycle" data-slot="' + si + '"' + (ui.answered ? " disabled" : "") + '><span>' + esc(val) + '</span><span class="cyc" aria-hidden="true">↻</span></button>';
+        si++;
+        return btn;
+      }).join(" ");
+      return '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">🪄</span></div>'
+        + '<div class="q-orig"><span class="lbl">原句</span><span class="eng">' + esc(raw.orig) + '</span></div>'
+        + '<div class="q-inst"><span class="lbl">任务</span><b>' + esc(raw.inst) + '</b><span class="hint">点带 ↻ 的词块切换，看看哪些地方需要联动变化</span></div>'
+        + '<div class="transform-box eng">' + partsHTML + '</div>'
+        + (!ui.answered ? '<div class="action-row"><button class="btn-primary" data-action="l8-submit">确认变身 ✨</button></div>' : "");
+    }
+    if (lv === 9){
+      const chipsHTML = raw.tokens.map(function(t, i){
+        let cls = "tok eng", dis = "";
+        if (ui.l9Stage === 1){ /* keep active */ }
+        else {
+          dis = " disabled";
+          if (i === raw.bugIdx) cls += " bug";
+          else if (ui.l9WrongChip === i) cls += " wrongpick";
+          else cls += " dim";
+        }
+        return '<button class="' + cls + '" data-action="l9-chip" data-idx="' + i + '"' + dis + '>' + esc(t) + '</button>';
+      }).join("");
+      let h = '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">🔍</span></div>'
+        + '<div class="q-ask strong">第一步：这句话里藏着 1 处错误，点出那个有问题的词块（没有提示哦）</div>'
+        + '<div class="l9-sentence">' + chipsHTML + '</div>';
+      if (ui.l9Stage === 2 || (ui.l9Stage === 3 && ui.l9Fix !== null)){
+        const fixesHTML = prep.fixes.map(function(f){
+          return '<button class="opt' + l9FixState(prep, f) + '" data-action="l9-fix" data-value="' + esc(f) + '"' + (ui.answered ? " disabled" : "") + '><span class="eng">' + esc(f) + '</span></button>';
+        }).join("");
+        h += '<div class="l9-step2">'
+          + '<div class="q-ask strong">第二步：选出正确的改法，替换红框里的「' + esc(raw.tokens[raw.bugIdx]) + '」</div>'
+          + '<div class="opt-row four">' + fixesHTML + '</div></div>';
+      }
+      return h;
+    }
+    return "";
+  }
+
+  function feedbackHTML(){
+    const last = ui.last;
+    if (!last) return "";
+    const prep = ui.round[ui.idx];
+    const raw = prep.raw;
+    const isLast = ui.idx === ui.round.length - 1;
+    const head = last.correct ? "✅ 答对了！" : (last.head || "❌ 差一点，再看一眼");
+    return '<section class="feedback ' + (last.correct ? "ok" : "err") + '" id="feedback">'
+      + '<div class="fb-title">' + head + '</div>'
+      + '<div class="fb-ans"><span class="fb-lbl">正确答案</span><span class="fb-val eng">' + esc(last.correctText) + '</span></div>'
+      + (!last.correct && last.userText ? '<div class="fb-yours">你的答案：<span class="eng">' + esc(last.userText) + '</span></div>' : "")
+      + '<div class="fb-exp">💡 ' + esc(last.exp) + '</div>'
+      + '<button class="btn-primary btn-next" data-action="next">' + (isLast ? "查看本轮成绩 →" : "下一题 →") + '</button>'
+      + '</section>';
+  }
+
+  function viewLevel(){
+    const prep = ui.round[ui.idx];
+    const lv = prep.level;
+    const meta = LEVEL_META[lv];
+    const raw = prep.raw;
+    const n = ui.round.length;
+    const num = ui.idx + 1;
+    const score = ui.results.filter(function(r){ return r.correct; }).length;
+    const done = ui.answered ? num : num - 1;
+    const pct = Math.round(done / n * 100);
+    return '<div class="level-top">'
+      + '<button class="btn-ghost" data-action="go-home">← 返回地图</button>'
+      + '<div class="lv-title">' + (ui.isReview ? '<span class="lv-review-badge">错题回炉</span>' : '<span class="lv-tag">第 ' + lv + ' 关</span>') + '<span aria-hidden="true">' + meta.icon + '</span> ' + meta.name + '</div>'
+      + '<div class="lv-score">答对 <b>' + score + '</b> / ' + n + '</div>'
+      + '</div>'
+      + '<div class="progress-row"><div class="progress"><div class="progress-fill" style="width:' + pct + '%"></div></div><span class="progress-text">第 ' + num + ' / ' + n + ' 题</span></div>'
+      + '<main class="q-card">' + questionInner(prep, lv, raw, meta) + '</main>'
+      + (ui.last ? feedbackHTML() : "");
+  }
+
+  function viewResult(){
+    const lv = ui.levelId;
+    const meta = LEVEL_META[lv];
+    const n = ui.round.length;
+    const correct = ui.results.filter(function(r){ return r.correct; }).length;
+    const errs = ui.results.filter(function(r){ return !r.correct; });
+    const stars = ui.newStars;
+    const best = state.stars[lv] || 0;
+    let h = '<div class="result-card">';
+    h += '<div class="res-kicker">' + (ui.isReview ? "错题回炉" : "第 " + lv + " 关") + ' · ' + meta.icon + ' ' + meta.name + '</div>';
+    if (ui.isReview){
+      h += '<div class="res-stars" aria-hidden="true">🔁</div>'
+        + '<h2>回炉答对 ' + correct + ' / ' + n + '</h2>'
+        + '<p class="res-comment">' + (correct === n ? "全部改对！这几道曾经绊倒你的题，现在拿下了。" : "还有几处没拿下，把下面的解析再看一遍。") + '</p>'
+        + '<div class="res-chips"><span class="res-chip">本次答对 <b>' + correct + '</b> / ' + n + '</span><span class="res-chip review-note">错题回炉不计入关卡星级</span><span class="res-chip">关卡最佳 <b>' + best + '</b> ★</span></div>';
+    } else {
+      h += '<div class="res-stars" aria-label="' + stars + ' 星">' + [1,2,3].map(function(i){ return '<span class="' + (i <= stars ? "on" : "") + '">★</span>'; }).join("") + '</div>'
+        + '<h2>答对 ' + correct + ' / ' + n + '</h2>'
+        + '<p class="res-comment">' + commentFor(correct, n) + '</p>'
+        + '<div class="res-chips"><span class="res-chip">本轮星级 <b>' + stars + '</b> ★</span><span class="res-chip">关卡最佳 <b>' + best + '</b> ★</span>';
+      if (state.mode === "solo" && lv < TOTAL_LEVELS){
+        h += '<span class="res-chip">' + (best >= 1 ? "第 " + (lv + 1) + " 关已解锁" : "答对 ≥4 题即可解锁第 " + (lv + 1) + " 关") + '</span>';
+      }
+      h += '</div>';
+    }
+    if (errs.length){
+      h += '<div class="err-head">📌 本轮错题回看（' + errs.length + ' 题）</div><div class="err-list">';
+      errs.forEach(function(r, i){
+        h += '<div class="err-item">'
+          + '<div class="err-q"><span class="err-badge">错题 ' + (i + 1) + '</span><span class="eq eng">' + esc(promptText(r.level, r.prep.raw)) + '</span></div>'
+          + '<div class="err-line"><span class="err-yours">你的答案：<span class="eng">' + esc(r.userText) + '</span></span>'
+          + '<span class="err-right">正确答案：<span class="eng">' + esc(r.correctText) + '</span></span></div>'
+          + '<div class="err-exp">💡 ' + esc(r.exp) + '</div>'
+          + '</div>';
+      });
+      h += '</div>';
+    }
+    h += '<div class="res-actions">';
+    if (ui.isReview){
+      h += '<button class="btn-primary" data-action="go-home">返回地图</button>'
+        + '<button class="btn-soft" data-action="retry-round">再来一轮新题</button>';
+    } else {
+      h += '<button class="btn-primary" data-action="retry-round">再来一轮（换新题）</button>';
+      if (errs.length) h += '<button class="btn-soft" data-action="review-wrong">错题回炉（' + errs.length + ' 题）</button>';
+      h += '<button class="btn-ghost" data-action="go-home">返回地图</button>';
+    }
+    h += '</div>';
+    if (!ui.isReview) h += '<div class="res-note">下一轮会优先抽题库里你还没见过的题，同一道题的选项顺序也会重新打乱。</div>';
+    h += '</div>';
+    return h;
+  }
+
+  /* ================= 事件绑定 ================= */
+  function onClick(e){
+    const target = e.target && e.target.closest ? e.target.closest("[data-action]") : null;
+    if (!target) return;
+    const action = target.getAttribute("data-action");
+    if (action === "set-mode"){
+      state.mode = target.getAttribute("data-mode") === "solo" ? "solo" : "class";
+      save(); render(); return;
+    }
+    if (action === "toggle-big"){
+      state.big = !state.big; save(); render(); return;
+    }
+    if (action === "reset"){
+      const ok = (typeof window !== "undefined" && window.confirm) ? window.confirm("确定要清空所有星星、已练题库和冷却记录吗？") : true;
+      if (ok){
+        const mode = state.mode, big = state.big;
+        state = defaultState(); state.mode = mode; state.big = big;
+        save(); ui.view = "home"; ui.levelId = null; render(); scrollTop();
+      }
+      return;
+    }
+    if (action === "open-level"){
+      const lv = Number(target.getAttribute("data-level"));
+      if (lv >= 1 && lv <= TOTAL_LEVELS && isUnlocked(lv, state)) startRound(lv);
+      return;
+    }
+    if (action === "go-home"){ ui.view = "home"; render(); scrollTop(); return; }
+    if (action === "pick-opt"){ pickOption(target.getAttribute("data-value")); return; }
+    if (action === "l7-pick"){ l7Pick(Number(target.getAttribute("data-chip"))); return; }
+    if (action === "l7-unpick"){ l7Unpick(Number(target.getAttribute("data-pos"))); return; }
+    if (action === "l7-submit"){ l7Submit(); return; }
+    if (action === "l8-cycle"){ l8Cycle(Number(target.getAttribute("data-slot"))); return; }
+    if (action === "l8-submit"){ l8Submit(); return; }
+    if (action === "l9-chip"){ l9Click(Number(target.getAttribute("data-idx"))); return; }
+    if (action === "l9-fix"){ l9Fix(target.getAttribute("data-value")); return; }
+    if (action === "next"){ nextQuestion(); return; }
+    if (action === "retry-round"){ retryRound(); return; }
+    if (action === "review-wrong"){ reviewWrong(); return; }
+  }
+  function boot(){
+    app = document.getElementById("app");
+    if (!app) return;
+    document.addEventListener("click", onClick);
+    applyFontClass();
+    render();
+  }
+
+  const API = {
+    BANK: BANK, LEVEL_META: LEVEL_META, TIERS: TIERS, QUOTAS: QUOTAS, STORAGE_KEY: STORAGE_KEY,
+    defaultState: defaultState, sanitizeState: sanitizeState, loadState: loadState,
+    pickRound: pickRound, recordRound: recordRound, prepareQuestion: prepareQuestion,
+    evaluate: evaluate, answerText: answerText, promptText: promptText,
+    starsFor: starsFor, isUnlocked: isUnlocked, joinTokens: joinTokens, partsToSentence: partsToSentence,
+    totalStarsEarned: totalStarsEarned, seenCountAll: seenCountAll,
+    startRound: startRound, retryRound: retryRound, reviewWrong: reviewWrong,
+    pickOption: pickOption, l7Pick: l7Pick, l7Unpick: l7Unpick, l7Submit: l7Submit,
+    l8Cycle: l8Cycle, l8Submit: l8Submit, l9Click: l9Click, l9Fix: l9Fix, nextQuestion: nextQuestion,
+    viewHome: viewHome, viewLevel: viewLevel, viewResult: viewResult, feedbackHTML: feedbackHTML,
+    getState: function(){ return state; },
+    setState: function(s){ state = sanitizeState(s); },
+    getUI: function(){ return ui; }
+  };
+  if (typeof globalThis !== "undefined") globalThis.__GAME__ = API;
+  if (typeof document !== "undefined") boot();
+})();
+</script>
+</body>
+</html>
