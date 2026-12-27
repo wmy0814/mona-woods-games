@@ -226,6 +226,33 @@ html,body{height:100%;overflow:hidden;background:#1A1430;-webkit-tap-highlight-c
 .res-item b{display:block;font-size:clamp(22px,2.4vw,40px);font-weight:900}
 .res-item span{font-size:clamp(11px,1vw,15px);opacity:.7}
 
+/* ================= 选关卡片 ================= */
+.lvl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.4vw,20px);margin-bottom:clamp(12px,1.6vw,24px)}
+.lvl-card{display:flex;flex-direction:column;align-items:center;gap:5px;cursor:pointer;
+  font-family:inherit;color:#2B1B0E;text-align:center;
+  background:linear-gradient(180deg,#FFFDF5,#FFEFD6);border:3px solid #fff;border-radius:22px;
+  padding:clamp(12px,1.4vw,20px) clamp(8px,1vw,16px);
+  box-shadow:0 8px 0 rgba(180,83,9,.55),0 16px 30px rgba(0,0,0,.32);
+  transition:transform .1s,box-shadow .1s}
+.lvl-card:hover{transform:translateY(-3px)}
+.lvl-card:active{transform:translateY(4px);box-shadow:0 4px 0 rgba(180,83,9,.55)}
+.lvl-card .lv-tag{font-size:clamp(11px,1vw,15px);font-weight:900;color:#fff;letter-spacing:1px;
+  padding:3px 14px;border-radius:999px;background:#F59E0B}
+.lvl-card:nth-child(2) .lv-tag{background:#0EA5E9}
+.lvl-card:nth-child(3) .lv-tag{background:#7C5CFA}
+.lvl-card .lv-title{font-size:clamp(15px,1.55vw,24px);font-weight:900;line-height:1.25;margin-top:4px}
+.lvl-card .lv-desc{font-size:clamp(11px,.95vw,15px);color:#7C5A3A;font-weight:700;line-height:1.35}
+.lvl-card .lv-ex{font-size:clamp(11px,.95vw,14px);color:#B45309;font-weight:800;background:rgba(245,158,11,.13);
+  padding:3px 10px;border-radius:8px;margin-top:4px}
+.lvl-card .lv-cnt{font-size:clamp(10px,.85vw,13px);color:#9A7B5F;font-weight:700}
+.res-lv{font-size:clamp(12px,1.15vw,17px);font-weight:800;color:#FDE68A;letter-spacing:1px;margin-bottom:2px}
+.btn-row{display:flex;gap:clamp(10px,1.2vw,18px);justify-content:center;flex-wrap:wrap;margin-bottom:4px}
+.res-links{display:flex;gap:clamp(14px,1.8vw,28px);justify-content:center;margin-top:12px;flex-wrap:wrap}
+
+@media (max-width:700px){
+  .lvl-grid{grid-template-columns:1fr}
+}
+
 @media (max-width:600px){
   .target-card .t-pos{display:none}
   .score-box{min-width:62px}
@@ -300,7 +327,7 @@ html,body{height:100%;overflow:hidden;background:#1A1430;-webkit-tap-highlight-c
         <div class="s-lbl">SCORE</div>
       </div>
       <button class="icon-btn" id="btnMute" title="音效">🔊</button>
-      <button class="icon-btn" id="btnRestart" title="重来">⟲</button>
+      <button class="icon-btn" id="btnRestart" title="重选关卡">⟲</button>
       <button class="icon-btn" id="btnBack" data-back="1" title="返回关卡选择">🏠</button>
     </div>
   </div>
@@ -718,37 +745,87 @@ function artHtml(key) {
 }
 
 // =====================================================
-//  题库（21 句，每轮随机抽 10 句）
+//  题库：三关分开（每轮从该关题库抽 10 句）
 // =====================================================
-var SEN = [
-  { zh: '在黑色照片里，我正在爬山。',                 icon: 'black',      words: ['In', 'the', 'black', 'picture', "I'm", 'climbing.'] },
-  { zh: '在蓝色照片里，我正在和我的朋友 Alice 踢足球。', icon: 'blue',       words: ['In', 'the', 'blue', 'picture', "I'm", 'playing', 'football', 'with', 'my', 'friend', 'Alice.'] },
-  { zh: '我正在紫色照片里跑步。',                     icon: 'purple',     words: ["I'm", 'running', 'in', 'the', 'purple', 'picture.'] },
-  { zh: '我正在红色照片里弹钢琴。',                   icon: 'red',        words: ["I'm", 'playing', 'the', 'piano', 'in', 'the', 'red', 'picture.'] },
-  { zh: '我正在唱歌，还在弹钢琴。',                   icon: 'singpiano',  words: ["I'm", 'singing', 'and', "I'm", 'playing', 'the', 'piano.'] },
-  { zh: '你在和你的姐姐踢足球吗？',                   icon: 'football',   words: ['Are', 'you', 'playing', 'football', 'with', 'your', 'sister?'] },
-  { zh: '我正在玩球。',                               icon: 'withball',   words: ["I'm", 'playing', 'with', 'a', 'ball.'] },
-  { zh: '我正在放飞我的飞机。',                       icon: 'plane',      words: ["I'm", 'flying', 'my', 'plane.'] },
-  { zh: '我的球又大又橙。',                           icon: 'withball',   words: ['My', "ball's", 'big', 'and', 'orange.'] },
-  { zh: '我正在画一条鱼。',                           icon: 'fish',       words: ["I'm", 'drawing', 'a', 'fish.'] },
-  { zh: '你正在做什么？',                             icon: '',           words: ['What', 'are', 'you', 'doing?'] },
-  { zh: '我的钢琴是棕色的。',                         icon: 'piano',      words: ['My', "piano's", 'brown.'] },
-  { zh: '我的飞机是白色和红色的。',                   icon: 'plane',      words: ['My', "plane's", 'white', 'and', 'red.'] },
-  { zh: '我的球是黑色和白色的。',                     icon: 'football',   words: ['My', "ball's", 'black', 'and', 'white.'] },
-  { zh: '我正在踢足球。',                             icon: 'football',   words: ["I'm", 'playing', 'football.'] },
-  { zh: '我正在弹钢琴。',                             icon: 'piano',      words: ["I'm", 'playing', 'the', 'piano.'] },
-  { zh: '我正在接住一个球。',                         icon: 'catch',      words: ["I'm", 'catching', 'a', 'ball.'] },
-  { zh: '我正在爬山。',                               icon: 'climb',      words: ["I'm", 'climbing.'] },
-  { zh: '我正在跑步。',                               icon: 'run',        words: ["I'm", 'running.'] },
-  { zh: '你也在唱歌吗？',                             icon: 'sing',       words: ['Are', 'you', 'singing', 'too?'] },
-  { zh: '学校今天是运动会。',                         icon: 'purple',     words: ["It's", 'sports', 'day', 'at', 'school.'] }
+var LEVELS = [
+  {
+    name: '第 1 关',
+    title: "I'm + 动词 ing",
+    desc: '我正在做某事 · 不加 with',
+    ex: "I'm climbing.",
+    pool: [
+      { zh: '我正在爬山。',               icon: 'climb',      words: ["I'm", 'climbing.'] },
+      { zh: '我正在跑步。',               icon: 'run',        words: ["I'm", 'running.'] },
+      { zh: '我正在跳。',                 icon: 'jump',       words: ["I'm", 'jumping.'] },
+      { zh: '我正在游泳。',               icon: 'swim',       words: ["I'm", 'swimming.'] },
+      { zh: '我正在走路。',               icon: 'walk',       words: ["I'm", 'walking.'] },
+      { zh: '我正在唱歌。',               icon: 'sing',       words: ["I'm", 'singing.'] },
+      { zh: '我正在踢足球。',             icon: 'football',   words: ["I'm", 'playing', 'football.'] },
+      { zh: '我正在打篮球。',             icon: 'basketball', words: ["I'm", 'playing', 'basketball.'] },
+      { zh: '我正在弹钢琴。',             icon: 'piano',      words: ["I'm", 'playing', 'the', 'piano.'] },
+      { zh: '我正在接住一个球。',         icon: 'catch',      words: ["I'm", 'catching', 'a', 'ball.'] },
+      { zh: '我正在画一条鱼。',           icon: 'fish',       words: ["I'm", 'drawing', 'a', 'fish.'] },
+      { zh: '我正在放飞我的飞机。',       icon: 'plane',      words: ["I'm", 'flying', 'my', 'plane.'] },
+      { zh: '在黑色照片里，我正在爬山。', icon: 'black',      words: ['In', 'the', 'black', 'picture', "I'm", 'climbing.'] },
+      { zh: '我正在紫色照片里跑步。',     icon: 'purple',     words: ["I'm", 'running', 'in', 'the', 'purple', 'picture.'] },
+      { zh: '我正在红色照片里弹钢琴。',   icon: 'red',        words: ["I'm", 'playing', 'the', 'piano', 'in', 'the', 'red', 'picture.'] },
+      { zh: '我正在唱歌，还在弹钢琴。',   icon: 'singpiano',  words: ["I'm", 'singing', 'and', "I'm", 'playing', 'the', 'piano.'] }
+    ]
+  },
+  {
+    name: '第 2 关',
+    title: "I'm … with 某人",
+    desc: '我正在和某人一起做某事',
+    ex: "I'm playing with my friend.",
+    pool: [
+      { zh: '我正在和我的朋友玩。',                     icon: 'blue',       words: ["I'm", 'playing', 'with', 'my', 'friend.'] },
+      { zh: '我正在和我的朋友 Alice 玩。',               icon: 'blue',       words: ["I'm", 'playing', 'with', 'my', 'friend', 'Alice.'] },
+      { zh: '我正在和我的朋友踢足球。',                 icon: 'football',   words: ["I'm", 'playing', 'football', 'with', 'my', 'friend.'] },
+      { zh: '我正在和我的朋友 Alice 踢足球。',           icon: 'football',   words: ["I'm", 'playing', 'football', 'with', 'my', 'friend', 'Alice.'] },
+      { zh: '我正在和我的朋友打篮球。',                 icon: 'basketball', words: ["I'm", 'playing', 'basketball', 'with', 'my', 'friend.'] },
+      { zh: '我正在和我的朋友弹钢琴。',                 icon: 'piano',      words: ["I'm", 'playing', 'the', 'piano', 'with', 'my', 'friend.'] },
+      { zh: '我正在和我的朋友唱歌。',                   icon: 'sing',       words: ["I'm", 'singing', 'with', 'my', 'friend.'] },
+      { zh: '我正在和我的朋友接住一个球。',             icon: 'catch',      words: ["I'm", 'catching', 'a', 'ball', 'with', 'my', 'friend.'] },
+      { zh: '我正在和我的朋友画一条鱼。',               icon: 'fish',       words: ["I'm", 'drawing', 'a', 'fish', 'with', 'my', 'friend.'] },
+      { zh: '我正在和我的朋友放飞我的飞机。',           icon: 'plane',      words: ["I'm", 'flying', 'my', 'plane', 'with', 'my', 'friend.'] },
+      { zh: '我正在和我的朋友走路。',                   icon: 'walk',       words: ["I'm", 'walking', 'with', 'my', 'friend.'] },
+      { zh: '我正在和我的朋友跑步。',                   icon: 'run',        words: ["I'm", 'running', 'with', 'my', 'friend.'] },
+      { zh: '我正在和我的朋友跳。',                     icon: 'jump',       words: ["I'm", 'jumping', 'with', 'my', 'friend.'] },
+      { zh: '我正在和我的朋友游泳。',                   icon: 'swim',       words: ["I'm", 'swimming', 'with', 'my', 'friend.'] },
+      { zh: '在蓝色照片里，我正在和我的朋友 Alice 踢足球。', icon: 'blue',   words: ['In', 'the', 'blue', 'picture', "I'm", 'playing', 'football', 'with', 'my', 'friend', 'Alice.'] }
+    ]
+  },
+  {
+    name: '第 3 关',
+    title: 'Are you …ing?',
+    desc: '你在做某事吗？',
+    ex: 'Are you running?',
+    pool: [
+      { zh: '你在爬山吗？',                   icon: 'climb',      words: ['Are', 'you', 'climbing?'] },
+      { zh: '你在跑步吗？',                   icon: 'run',        words: ['Are', 'you', 'running?'] },
+      { zh: '你在跳吗？',                     icon: 'jump',       words: ['Are', 'you', 'jumping?'] },
+      { zh: '你在游泳吗？',                   icon: 'swim',       words: ['Are', 'you', 'swimming?'] },
+      { zh: '你在走路吗？',                   icon: 'walk',       words: ['Are', 'you', 'walking?'] },
+      { zh: '你在唱歌吗？',                   icon: 'sing',       words: ['Are', 'you', 'singing?'] },
+      { zh: '你在踢足球吗？',                 icon: 'football',   words: ['Are', 'you', 'playing', 'football?'] },
+      { zh: '你在打篮球吗？',                 icon: 'basketball', words: ['Are', 'you', 'playing', 'basketball?'] },
+      { zh: '你在弹钢琴吗？',                 icon: 'piano',      words: ['Are', 'you', 'playing', 'the', 'piano?'] },
+      { zh: '你在接住一个球吗？',             icon: 'catch',      words: ['Are', 'you', 'catching', 'a', 'ball?'] },
+      { zh: '你在画一条鱼吗？',               icon: 'fish',       words: ['Are', 'you', 'drawing', 'a', 'fish?'] },
+      { zh: '你在放飞你的飞机吗？',           icon: 'plane',      words: ['Are', 'you', 'flying', 'your', 'plane?'] },
+      { zh: '你在和你的朋友踢足球吗？',       icon: 'football',   words: ['Are', 'you', 'playing', 'football', 'with', 'your', 'friend?'] },
+      { zh: '你在和你的姐姐踢足球吗？',       icon: 'football',   words: ['Are', 'you', 'playing', 'football', 'with', 'your', 'sister?'] },
+      { zh: '你也在唱歌吗？',                 icon: 'sing',       words: ['Are', 'you', 'singing', 'too?'] },
+      { zh: '你正在做什么？',                 icon: '',           words: ['What', 'are', 'you', 'doing?'] }
+    ]
+  }
 ];
 
 var ROUND = 10;
 var TIP_DEFAULT = '按顺序点下面的词，把这句话拼成一条胶片';
 
 var S = {
-  order: [], idx: 0, placed: 0,
+  level: 0, order: [], idx: 0, placed: 0,
   hearts: 3, score: 0, combo: 0, best: 0, wrong: 0,
   locked: true, playing: false, tiles: [], chips: []
 };
@@ -934,7 +1011,8 @@ function tileGeom(n){
   return { tw: tw, th: th, gap: gap, x0: x0, total: total };
 }
 
-function curSen(){ return SEN[S.order[S.idx]] || SEN[0]; }
+function curPool(){ return (LEVELS[S.level] || LEVELS[0]).pool; }
+function curSen(){ var p = curPool(); return p[S.order[S.idx]] || p[0]; }
 
 function buildTrack(){
   trackEl.innerHTML = '';
@@ -1235,7 +1313,7 @@ function nextSentence(){
   ic.className = 't-ico' + (sen.icon === 'singpiano' ? ' dual' : '');
   ic.innerHTML = artHtml(sen.icon);
   document.getElementById('tCn').textContent = sen.zh;
-  document.getElementById('tPos').textContent = '第 ' + (S.idx + 1) + ' / ' + S.order.length + ' 句';
+  document.getElementById('tPos').textContent = '第 ' + (S.level + 1) + ' 关 · 第 ' + (S.idx + 1) + ' / ' + S.order.length + ' 句';
   buildTrack();
   buildBank();
   showTip(TIP_DEFAULT);
@@ -1286,12 +1364,16 @@ function showTip(text){
 // =====================================================
 //  流程
 // =====================================================
-function startGame(){
-  S.order = shuffle(SEN.map(function(_, i){ return i; })).slice(0, ROUND);
+function startGame(level){
+  if (typeof level === 'number') S.level = level;
+  S.level = Math.max(0, Math.min(S.level, LEVELS.length - 1));
+  var pool = curPool();
+  S.order = shuffle(pool.map(function(_, i){ return i; })).slice(0, Math.min(ROUND, pool.length));
   S.idx = 0; S.placed = 0;
   S.hearts = 3; S.score = 0; S.combo = 0; S.best = 0; S.wrong = 0;
   S.locked = false; S.playing = true;
   parts = [];
+  document.getElementById('banner').classList.remove('show');
   drawScore(); renderHearts();
   document.getElementById('overlay').classList.add('hide');
   stage.classList.add('playing');
@@ -1305,19 +1387,30 @@ function showResult(){
   var miss = S.wrong;
   var stars = miss === 0 ? 3 : (miss <= 5 ? 2 : 1);
   var titles = { 3:'全对！太强了！', 2:'做得很好！', 1:'完成啦！' };
-  var html = '<h1>' + titles[stars] + '</h1>' +
+  var lv = LEVELS[S.level];
+  var hasNext = S.level < LEVELS.length - 1;
+  var html = '<div class="res-lv">' + lv.name + ' · ' + lv.title + '</div>' +
+    '<h1>' + titles[stars] + '</h1>' +
     '<div class="stars"><span class="st">⭐</span><span class="st">⭐</span><span class="st">⭐</span></div>' +
     '<div class="res-row">' +
       '<div class="res-item"><b>' + S.order.length + '</b><span>拼完句子</span></div>' +
       '<div class="res-item"><b>' + miss + '</b><span>点错次数</span></div>' +
       '<div class="res-item"><b>' + S.score + '</b><span>得分</span></div>' +
     '</div>' +
-    '<button class="big-btn" id="btnAgain">再拍一次</button>' +
-    '<div><button class="back-link" data-back="1">← 返回选关</button></div>';
+    '<div class="btn-row">' +
+      '<button class="big-btn" id="btnAgain">再拍一次</button>' +
+      (hasNext ? '<button class="big-btn" id="btnNext">下一关 →</button>' : '') +
+    '</div>' +
+    '<div class="res-links">' +
+      '<button class="back-link" id="btnLevels">↩ 重选关卡</button>' +
+      '<button class="back-link" data-back="1">← 回 U7 句型关</button>' +
+    '</div>';
   var panel = document.getElementById('panel');
   panel.innerHTML = html;
   document.getElementById('overlay').classList.remove('hide');
-  document.getElementById('btnAgain').addEventListener('click', startGame);
+  document.getElementById('btnAgain').addEventListener('click', function(){ startGame(S.level); });
+  if (hasNext) document.getElementById('btnNext').addEventListener('click', function(){ startGame(S.level + 1); });
+  document.getElementById('btnLevels').addEventListener('click', showStart);
   sfxDone();
   var sts = panel.querySelectorAll('.st');
   for (var i = 0; i < stars; i++) {
@@ -1331,15 +1424,26 @@ function showStart(){
   S.playing = false;
   stage.classList.remove('playing');
   var panel = document.getElementById('panel');
+  var cards = LEVELS.map(function(lv, i){
+    return '<button class="lvl-card" data-lv="' + i + '">' +
+      '<span class="lv-tag">' + lv.name + '</span>' +
+      '<b class="lv-title">' + lv.title + '</b>' +
+      '<span class="lv-desc">' + lv.desc + '</span>' +
+      '<span class="lv-ex">' + lv.ex + '</span>' +
+      '<span class="lv-cnt">' + lv.pool.length + ' 句题库 · 每轮 10 句</span>' +
+    '</button>';
+  }).join('');
   panel.innerHTML =
     '<h1>U7 胶片连句 🎞</h1>' +
-    '<div class="sub">按顺序点出单词，每对一个相机就咔嚓一下<br>I\'m …ing. · What are you doing? · Are you …ing?</div>' +
-    '<button class="big-btn" id="btnStart">点击开始</button>' +
-    '<div><button class="back-link" data-back="1">← 返回选关</button></div>';
+    '<div class="sub">按顺序点出单词，每对一个相机就咔嚓一下<br>三关分开练，选一关开始</div>' +
+    '<div class="lvl-grid">' + cards + '</div>' +
+    '<div><button class="back-link" data-back="1">← 回 U7 句型关</button></div>';
   document.getElementById('overlay').classList.remove('hide');
-  document.getElementById('btnStart').addEventListener('click', function(){
-    audio();
-    startGame();
+  Array.prototype.forEach.call(panel.querySelectorAll('.lvl-card'), function(btn){
+    btn.addEventListener('click', function(){
+      audio();
+      startGame(parseInt(this.getAttribute('data-lv'), 10));
+    });
   });
 }
 
