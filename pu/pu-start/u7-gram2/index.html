@@ -860,6 +860,7 @@
   .ing-option.disabled { pointer-events: none; }
   .q-art { display: flex; justify-content: center; align-items: center; gap: 6px; margin-bottom: 8px; }
   .q-art svg { height: clamp(76px, 10.5vh, 112px); width: auto; max-width: 46vw; display: block; border-radius: 12px; }
+  .q-art.photo svg { height: clamp(112px, 16vh, 176px); }
   .question-word .chinese { margin-bottom: 4px; }
   .qa-line { display: flex; align-items: center; justify-content: center; gap: 10px; flex-wrap: wrap; }
   .qa-text { font-size: clamp(19px, 2.2vw, 26px); font-weight: 700; color: #0F2B46; }
@@ -1279,6 +1280,12 @@ PHOTOS.blue = `<svg viewBox="0 0 400 300">
     <circle cx="333" cy="110" r="4" fill="#1F2937"/>
     <path d="M314 122 Q322 128 331 122" stroke="#B45309" stroke-width="3.4" fill="none" stroke-linecap="round"/>
   </g>
+  <!-- Alice 名牌：标明右边橙色头发的是 Alice -->
+  <g>
+    <path d="M314 50 L323 67 L333 50 Z" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="2.6" stroke-linejoin="round"/>
+    <rect x="284" y="20" width="82" height="33" rx="16.5" fill="#FFFFFF" stroke="#1D4ED8" stroke-width="3"/>
+    <text x="325" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#1D4ED8">Alice</text>
+  </g>
 </svg>`;
 
 PHOTOS.purple = `<svg viewBox="0 0 400 300">
@@ -1654,7 +1661,7 @@ function renderLevel2() {
       '<div class="card-title">第二关 · 我在做什么 🎯</div>' +
       '<div class="question-progress">' + progressText() + '</div>' +
       '<div class="question-word">' +
-        '<div class="q-art">' + artHtml(item.art) + '</div>' +
+        '<div class="q-art' + (PHOTOS[item.art] ? ' photo' : '') + '">' + artHtml(item.art) + '</div>' +
         '<div class="chinese">' + esc(item.zh) + '</div>' +
       '</div>' +
       '<div class="options long" id="options">' +
@@ -1697,7 +1704,7 @@ function renderLevel3() {
       '<div class="card-title">第三关 · 你问我答 🗣</div>' +
       '<div class="question-progress">' + progressText() + '</div>' +
       '<div class="question-word">' +
-        '<div class="q-art">' + artHtml(item.art) + '</div>' +
+        '<div class="q-art' + (PHOTOS[item.art] ? ' photo' : '') + '">' + artHtml(item.art) + '</div>' +
         '<div class="qa-line"><span class="qa-text">' + esc(item.q) + '</span>' +
           '<button class="sound-btn" onclick="playSay()">🔊 听问句</button></div>' +
         '<div class="qa-sub">看图，选出正确的回答</div>' +
