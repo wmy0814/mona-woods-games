@@ -422,16 +422,17 @@ var QUESTIONS = [
   { type: 'text', photo: 'purple', q: 'What are you doing in the purple picture?', ans: "I'm running.", wrong: ["I'm swimming.", "I'm jumping."] },
   { type: 'text', photo: 'red',    q: 'What are you doing in the red picture?',    ans: "I'm playing the piano and I'm singing.", wrong: ["I'm playing football.", "I'm catching a ball."] },
 
-  // ---------- 给句子找照片（4）----------
+  // ---------- 找照片（7）：给句子找 / 给问题找 ----------
   { type: 'find', sentence: "I'm climbing.", ans: 'black' },
   { type: 'find', sentence: "I'm playing football with my friend Alice.", ans: 'blue' },
   { type: 'find', sentence: "I'm running.", ans: 'purple' },
   { type: 'find', sentence: "I'm playing the piano and I'm singing.", ans: 'red' },
+  { type: 'find', q: 'In which picture are you climbing?',        ans: 'black' },
+  { type: 'find', q: 'In which picture are you playing the piano?', ans: 'red' },
+  { type: 'find', q: 'Which picture is sports day?',              ans: 'purple' },
 
-  // ---------- 细节问答（3）----------
+  // ---------- 细节问答（1）----------
   { type: 'text', photo: 'blue',  q: 'Who are you playing football with?',        ans: 'my friend Alice', wrong: ['my sister', 'my friend Anna'] },
-  { type: 'text', photo: 'black', q: 'In which picture are you climbing?',        ans: 'the black picture', wrong: ['the blue picture', 'the purple picture'] },
-  { type: 'text', photo: 'red',   q: 'In which picture are you playing the piano?', ans: 'the red picture', wrong: ['the purple picture', 'the black picture'] },
 
   // ---------- Yes / No 判断（9）----------
   { type: 'text', photo: 'black',  q: 'In the black picture, are you swimming?',              ans: "No. I'm climbing.", wrong: ['Yes, I am.', "No. I'm running."] },
@@ -440,7 +441,6 @@ var QUESTIONS = [
   { type: 'text', photo: 'red',    q: 'In the red picture, are you singing?',                 ans: 'Yes, I am.', wrong: ["No, I'm not.", "No. I'm playing the piano."] },
   { type: 'text', photo: 'red',    q: 'In the red picture, are you running?',                 ans: "No. I'm playing the piano and I'm singing.", wrong: ['Yes, I am.', "No. I'm climbing."] },
   { type: 'text', photo: 'blue',   q: 'In the blue picture, are you playing basketball?',     ans: "No. I'm playing football.", wrong: ['Yes, I am.', "No. I'm playing with a ball."] },
-  { type: 'text', photo: 'purple', q: 'Which picture is sports day?',                         ans: 'the purple picture', wrong: ['the blue picture', 'the red picture'] },
   { type: 'text', photo: 'black',  q: 'In the black picture, are you climbing?',              ans: 'Yes, I am.', wrong: ["No, I'm not.", "No. I'm running."] },
   { type: 'text', photo: 'red',    q: 'In the red picture, are you playing the piano?',       ans: 'Yes, I am.', wrong: ["No, I'm not.", "No. I'm singing."] }
 ];
@@ -652,8 +652,9 @@ function renderQuestion(){
 
   if (q.type === 'find') {
     document.getElementById('tTitle').textContent = '这是哪张照片？';
-    zone.innerHTML = '<div class="find-card"><div class="fc-sent">' + esc(q.sentence) +
-      '</div><div class="fc-sub">这是哪张照片？</div></div>';
+    var prompt = q.sentence || q.q;
+    zone.innerHTML = '<div class="find-card"><div class="fc-sent">' + esc(prompt) +
+      '</div><div class="fc-sub">' + (q.sentence ? '这是哪张照片？' : '选一选，是哪张照片？') + '</div></div>';
     qRow.innerHTML = '';
     qRow.style.display = 'none';
     opts.className = 'opts-photo';
@@ -661,7 +662,7 @@ function renderQuestion(){
       return '<button class="popt" data-k="' + k + '"><div class="popt-img">' + PHOTOS[k] +
         '</div><div class="lab">the ' + k + ' picture</div></button>';
     }).join('');
-    say(q.sentence);
+    say(prompt);
   } else {
     document.getElementById('tTitle').textContent = '看照片，选句子';
     zone.innerHTML = '<div class="polaroid" id="polaroid"><div class="ph-img">' + PHOTOS[q.photo] +
@@ -705,7 +706,7 @@ function onPickPhoto(k){
   if (k === q.ans) {
     S.locked = true;
     el.classList.add('correct');
-    rightFX(el, q.sentence);
+    rightFX(el, q.sentence || q.q);
   } else {
     if (el.classList.contains('wrong')) return;
     el.classList.add('wrong');
@@ -752,7 +753,7 @@ function missFX(){
 //  流程
 // =====================================================
 function startGame(){
-  var find = shuffle(QUESTIONS.filter(function(q){ return q.type === 'find'; }));
+  var find = shuffle(QUESTIONS.filter(function(q){ return q.type === 'find'; })).slice(0, 4);
   var text = shuffle(QUESTIONS.filter(function(q){ return q.type !== 'find'; })).slice(0, 6);
   S.order = shuffle(find.concat(text));
   S.total = S.order.length;
