@@ -818,6 +818,32 @@ var LEVELS = [
 ];
 
 var ROUND = 10;
+
+// 干扰词：1 个错拼的 -ing + 2 个本关其它实词（每句 3 个）
+var DECOY_BAD = {
+  'climbing.': ['climing.', 'climbbing.'],
+  'running.':  ['runing.'],
+  'jumping.':  ['jumpping.'],
+  'swimming.': ['swiming.'],
+  'walking.':  ['walkng.'],
+  'singing.':  ['singging.'],
+  'playing':   ['plaing.'],
+  'catching':  ['cachting.'],
+  'drawing':   ['drawin.'],
+  'flying':    ['flyying.']
+};
+var DECOY_WORDS = (function(){
+  var seen = {}, out = [];
+  var skip = { 'the': 1, 'a': 1, 'my': 1, "I'm": 1 };
+  LEVELS[0].pool.forEach(function(it){
+    it.words.forEach(function(w){
+      if (skip[w] || seen[w]) return;
+      seen[w] = 1; out.push(w);
+    });
+  });
+  return out;
+})();
+
 var TIP_DEFAULT = '按顺序点下面的词，把这句话拼成一条胶片';
 
 var S = {
@@ -1163,6 +1189,27 @@ function flashVignette(){
 // =====================================================
 //  词库
 // =====================================================
+function buildDecoys(words){
+  var seen = {}, out = [];
+  if (S.level !== 0) return out;   // 干扰词只在第 1 关（I'm + 动词 ing）加
+  words.forEach(function(w){ seen[w] = 1; });
+  // 1 个错拼的 -ing
+  for (var i = 0; i < words.length; i++) {
+    var bad = DECOY_BAD[words[i]];
+    if (bad) {
+      var b = bad[Math.floor(Math.random() * bad.length)];
+      if (!seen[b]) { out.push(b); seen[b] = 1; }
+      break;
+    }
+  }
+  // 2 个本关其它实词
+  var pool = shuffle(DECOY_WORDS.filter(function(w){ return !seen[w]; }));
+  for (var k = 0; k < pool.length && out.length < 3; k++) {
+    out.push(pool[k]); seen[pool[k]] = 1;
+  }
+  return out;
+}
+
 function buildBank(){
   var bank = document.getElementById('bank');
   bank.innerHTML = '';
@@ -1175,14 +1222,17 @@ function buildBank(){
     usedCount[w0] = (usedCount[w0] || 0) + 1;
   }
 
-  var idxs = shuffle(words.map(function(_, i){ return i; }));
-  idxs.forEach(function(srcIdx){
+  var items = words.map(function(w){ return { word: w, decoy: false }; })
+    .concat(buildDecoys(words).map(function(w){ return { word: w, decoy: true }; }));
+  items = shuffle(items);
+
+  items.forEach(function(it){
     var b = document.createElement('button');
     b.className = 'chip';
-    b.textContent = words[srcIdx];
-    b.dataset.word = words[srcIdx];
-    var rec = { el: b, word: words[srcIdx], used: false };
-    if (usedCount[rec.word] > 0) {
+    b.textContent = it.word;
+    b.dataset.word = it.word;
+    var rec = { el: b, word: it.word, used: false, decoy: it.decoy };
+    if (!rec.decoy && usedCount[rec.word] > 0) {
       usedCount[rec.word]--;
       rec.used = true;
       b.classList.add('gone');
@@ -1217,7 +1267,7 @@ function pickChip(rec){
     }
     camWobble('hurt');
     spawnSpark(S.tiles[Math.min(S.placed, S.tiles.length - 1)].x + 30, H - ROW() - 30);
-    showTip('这个词还不对，想想这句话开头是哪个词');
+    showTip(rec.decoy ? '这句话里没有这个词，再想想' : '这个词还不对，想想这句话开头是哪个词');
     if (S.hearts <= 0) setTimeout(retrySentence, 620);
   }
 }
