@@ -1,0 +1,7021 @@
+{
+ "book": "pep",
+ "stages": [
+  {
+   "id": 1,
+   "name": "三年级上册",
+   "tag": "3a",
+   "units": [
+    {
+     "id": "U1",
+     "title": "Unit 1",
+     "words": [
+      {
+       "k": "pep3aU1_name",
+       "w": "name",
+       "ph": "/neɪm/",
+       "zh": "名字",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_nice",
+       "w": "nice",
+       "ph": "/naɪs/",
+       "zh": "令人愉快的；友好的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_ear",
+       "w": "ear",
+       "ph": "/ɪə(r)/",
+       "zh": "耳朵",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_hand",
+       "w": "hand",
+       "ph": "/hænd/",
+       "zh": "手",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_eye",
+       "w": "eye",
+       "ph": "/aɪ/",
+       "zh": "眼睛",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_mouth",
+       "w": "mouth",
+       "ph": "/maʊθ/",
+       "zh": "嘴",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_arm",
+       "w": "arm",
+       "ph": "/ɑːm/",
+       "zh": "胳膊",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_can",
+       "w": "can",
+       "ph": "/kən, kæn/",
+       "zh": "可以",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_share",
+       "w": "share",
+       "ph": "/ʃeə(r)/",
+       "zh": "分享",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_smile",
+       "w": "smile",
+       "ph": "/smaɪl/",
+       "zh": "微笑；笑",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_listen",
+       "w": "listen",
+       "ph": "/ˈlɪsn/",
+       "zh": "听；倾听",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_help",
+       "w": "help",
+       "ph": "/help/",
+       "zh": "帮助",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_say",
+       "w": "say",
+       "ph": "/seɪ/",
+       "zh": "说；讲",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_friend",
+       "w": "friend",
+       "ph": "/frend/",
+       "zh": "朋友",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU1_good",
+       "w": "good",
+       "ph": "/ɡʊd/",
+       "zh": "好的",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你叫什么名字？",
+       "en": "What's your name?"
+      },
+      {
+       "zh": "我叫迈克·布莱克。",
+       "en": "My name is Mike Black."
+      },
+      {
+       "zh": "我是萨拉·米勒。",
+       "en": "I'm Sarah Miller."
+      },
+      {
+       "zh": "很高兴认识你。",
+       "en": "Nice to meet you."
+      },
+      {
+       "zh": "我也很高兴认识你。",
+       "en": "Nice to meet you too."
+      }
+     ]
+    },
+    {
+     "id": "U2",
+     "title": "Unit 2",
+     "words": [
+      {
+       "k": "pep3aU2_mum",
+       "w": "mum",
+       "ph": "/mʌm/",
+       "zh": "（口语）妈妈",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_dad",
+       "w": "dad",
+       "ph": "/dæd/",
+       "zh": "（口语）爸爸；爹爹",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_grandma",
+       "w": "grandma",
+       "ph": "/ˈɡrænmɑː/",
+       "zh": "奶奶；姥姥",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_grandpa",
+       "w": "grandpa",
+       "ph": "/ˈɡrænpɑː/",
+       "zh": "爷爷；姥爷",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_mother",
+       "w": "mother",
+       "ph": "/ˈmʌðə(r)/",
+       "zh": "母亲；妈妈",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_father",
+       "w": "father",
+       "ph": "/ˈfɑːðə(r)/",
+       "zh": "父亲；爸爸",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_me",
+       "w": "me",
+       "ph": "/miː/",
+       "zh": "我",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_sister",
+       "w": "sister",
+       "ph": "/ˈsɪstə(r)/",
+       "zh": "姐；妹",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_family",
+       "w": "family",
+       "ph": "/ˈfæməli/",
+       "zh": "家；家庭",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_have",
+       "w": "have",
+       "ph": "/hæv/",
+       "zh": "有",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_big",
+       "w": "big",
+       "ph": "/bɪɡ/",
+       "zh": "大的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_cousin",
+       "w": "cousin",
+       "ph": "/ˈkʌzn/",
+       "zh": "堂（表）兄弟；堂（表）姐妹",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_brother",
+       "w": "brother",
+       "ph": "/ˈbrʌðə(r)/",
+       "zh": "哥；弟",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_baby",
+       "w": "baby",
+       "ph": "/ˈbeɪbi/",
+       "zh": "婴儿",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_uncle",
+       "w": "uncle",
+       "ph": "/ˈʌŋkl/",
+       "zh": "伯父；叔父；舅父；姑父；姨父",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_aunt",
+       "w": "aunt",
+       "ph": "/ɑːnt/",
+       "zh": "伯母；婶母；舅母；姑母；姨母",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU2_small",
+       "w": "small",
+       "ph": "/smɔːl/",
+       "zh": "小的",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "这是我妈妈。",
+       "en": "This is my mum."
+      },
+      {
+       "zh": "这是我爸爸。",
+       "en": "This is my dad."
+      },
+      {
+       "zh": "这是我姐姐。",
+       "en": "This is my sister."
+      },
+      {
+       "zh": "很高兴认识你。",
+       "en": "Nice to meet you."
+      },
+      {
+       "zh": "你们好！",
+       "en": "How do you do?"
+      }
+     ]
+    },
+    {
+     "id": "U3",
+     "title": "Unit 3",
+     "words": [
+      {
+       "k": "pep3aU3_like",
+       "w": "like",
+       "ph": "/laɪk/",
+       "zh": "喜欢",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_dog",
+       "w": "dog",
+       "ph": "/dɒɡ/",
+       "zh": "狗",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_pet",
+       "w": "pet",
+       "ph": "/pet/",
+       "zh": "宠物",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_cat",
+       "w": "cat",
+       "ph": "/kæt/",
+       "zh": "猫",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_fish",
+       "w": "fish",
+       "ph": "/fɪʃ/",
+       "zh": "鱼；鱼肉",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_bird",
+       "w": "bird",
+       "ph": "/bɜːd/",
+       "zh": "鸟",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_rabbit",
+       "w": "rabbit",
+       "ph": "/ˈræbɪt/",
+       "zh": "兔",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_go",
+       "w": "go",
+       "ph": "/ɡəʊ/",
+       "zh": "去；走",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_zoo",
+       "w": "zoo",
+       "ph": "/zuː/",
+       "zh": "动物园",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_fox",
+       "w": "fox",
+       "ph": "/fɒks/",
+       "zh": "狐狸",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_Miss",
+       "w": "Miss",
+       "ph": "/mɪs/",
+       "zh": "（学生对女教师的；称呼）老师；女士",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_panda",
+       "w": "panda",
+       "ph": "/ˈpændə/",
+       "zh": "大熊猫",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_red panda",
+       "w": "red panda",
+       "ph": "/red/",
+       "zh": "小熊猫",
+       "type": "phrase"
+      },
+      {
+       "k": "pep3aU3_cute",
+       "w": "cute",
+       "ph": "/kjuːt/",
+       "zh": "可爱的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_monkey",
+       "w": "monkey",
+       "ph": "/ˈmʌŋki/",
+       "zh": "猴子",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_tiger",
+       "w": "tiger",
+       "ph": "/ˈtaɪɡə(r)/",
+       "zh": "老虎",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_elephant",
+       "w": "elephant",
+       "ph": "/ˈelɪfənt/",
+       "zh": "大象",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_lion",
+       "w": "lion",
+       "ph": "/ˈlaɪən/",
+       "zh": "狮；狮子",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_animal",
+       "w": "animal",
+       "ph": "/ˈænɪml/",
+       "zh": "动物",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_giraffe",
+       "w": "giraffe",
+       "ph": "/dʒəˈrɑːf/",
+       "zh": "长颈鹿",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_tall",
+       "w": "tall",
+       "ph": "/tɔːl/",
+       "zh": "高的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU3_fast",
+       "w": "fast",
+       "ph": "/fɑːst/",
+       "zh": "快的",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "这是什么？",
+       "en": "What's this?"
+      },
+      {
+       "zh": "它是一只熊猫。",
+       "en": "It's a panda."
+      },
+      {
+       "zh": "它是一只猴子。",
+       "en": "It's a monkey."
+      },
+      {
+       "zh": "它是一头大象。",
+       "en": "It's an elephant."
+      },
+      {
+       "zh": "你知道哪些野生动物？",
+       "en": "What wild animals do you know?"
+      }
+     ]
+    },
+    {
+     "id": "U4",
+     "title": "Unit 4",
+     "words": [
+      {
+       "k": "pep3aU4_apple",
+       "w": "apple",
+       "ph": "/ˈæpl/",
+       "zh": "苹果",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_banana",
+       "w": "banana",
+       "ph": "/bəˈnɑːnə/",
+       "zh": "香蕉",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_farm",
+       "w": "farm",
+       "ph": "/fɑːm/",
+       "zh": "农场",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_air",
+       "w": "air",
+       "ph": "/eə(r)/",
+       "zh": "空气",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_orange",
+       "w": "orange",
+       "ph": "/ˈɒrɪndʒ/",
+       "zh": "橙子；柑橘",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_grape",
+       "w": "grape",
+       "ph": "/ɡreɪp/",
+       "zh": "葡萄",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_school",
+       "w": "school",
+       "ph": "/skuːl/",
+       "zh": "学校",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_garden",
+       "w": "garden",
+       "ph": "/ˈɡɑːdn/",
+       "zh": "花园",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_need",
+       "w": "need",
+       "ph": "/niːd/",
+       "zh": "需要",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_water",
+       "w": "water",
+       "ph": "/ˈwɔːtə(r)/",
+       "zh": "给……浇水",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_flower",
+       "w": "flower",
+       "ph": "/ˈflaʊə(r)/",
+       "zh": "花；花朵",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_grass",
+       "w": "grass",
+       "ph": "/ɡrɑːs/",
+       "zh": "草；草地",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_plant",
+       "w": "plant",
+       "ph": "/plɑːnt/",
+       "zh": "种植；植物",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_new",
+       "w": "new",
+       "ph": "/njuː/",
+       "zh": "新的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_tree",
+       "w": "tree",
+       "ph": "/triː/",
+       "zh": "树",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_sun",
+       "w": "sun",
+       "ph": "/sʌn/",
+       "zh": "阳光；太阳",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_give",
+       "w": "give",
+       "ph": "/ɡɪv/",
+       "zh": "给",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU4_them",
+       "w": "them",
+       "ph": "/ðəm, ðem/",
+       "zh": "它们；他们；她们",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你喜欢苹果吗？",
+       "en": "Do you like apples?"
+      },
+      {
+       "zh": "不，我不喜欢。",
+       "en": "No, I don't."
+      },
+      {
+       "zh": "我喜欢香蕉。",
+       "en": "I like bananas."
+      },
+      {
+       "zh": "植物需要空气、水和阳光。",
+       "en": "Plants need air, water and sun."
+      },
+      {
+       "zh": "这些都能帮助植物生长。",
+       "en": "These can all help plants grow."
+      }
+     ]
+    },
+    {
+     "id": "U5",
+     "title": "Unit 5",
+     "words": [
+      {
+       "k": "pep3aU5_colour",
+       "w": "colour",
+       "ph": "/ˈkʌlə(r)/",
+       "zh": "颜色",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_orange",
+       "w": "orange",
+       "ph": "/ˈɒrɪndʒ/",
+       "zh": "橙红色；橙红色的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_green",
+       "w": "green",
+       "ph": "/ɡriːn/",
+       "zh": "绿色；绿色的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_red",
+       "w": "red",
+       "ph": "/red/",
+       "zh": "红色；红色的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_blue",
+       "w": "blue",
+       "ph": "/bluː/",
+       "zh": "蓝色；蓝色的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_make",
+       "w": "make",
+       "ph": "/meɪk/",
+       "zh": "使出现；做",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_purple",
+       "w": "purple",
+       "ph": "/ˈpɜːpl/",
+       "zh": "紫色；紫色的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_brown",
+       "w": "brown",
+       "ph": "/braʊn/",
+       "zh": "棕色；棕色的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_bear",
+       "w": "bear",
+       "ph": "/beə(r)/",
+       "zh": "熊",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_yellow",
+       "w": "yellow",
+       "ph": "/ˈjeləʊ/",
+       "zh": "黄色；黄色的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_duck",
+       "w": "duck",
+       "ph": "/dʌk/",
+       "zh": "鸭",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_sea",
+       "w": "sea",
+       "ph": "/siː/",
+       "zh": "海；海洋",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_some",
+       "w": "some",
+       "ph": "/səm, sʌm/",
+       "zh": "一些",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_pink",
+       "w": "pink",
+       "ph": "/pɪŋk/",
+       "zh": "粉色；粉色的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_draw",
+       "w": "draw",
+       "ph": "/drɔː/",
+       "zh": "画",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_white",
+       "w": "white",
+       "ph": "/waɪt/",
+       "zh": "白色；白色的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU5_black",
+       "w": "black",
+       "ph": "/blæk/",
+       "zh": "黑色；黑色的",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你看到了哪些颜色？",
+       "en": "What colours do you see?"
+      },
+      {
+       "zh": "我到处都能看到颜色。",
+       "en": "I see colours here and there."
+      },
+      {
+       "zh": "紫色的花、绿色的草和蓝色的大海。",
+       "en": "Purple flowers, green grass and blue sea."
+      },
+      {
+       "zh": "一只大棕熊。",
+       "en": "A big brown bear."
+      },
+      {
+       "zh": "你还能看到什么？",
+       "en": "What else can you see?"
+      }
+     ]
+    },
+    {
+     "id": "U6",
+     "title": "Unit 6",
+     "words": [
+      {
+       "k": "pep3aU6_old",
+       "w": "old",
+       "ph": "/əʊld/",
+       "zh": "（多少）岁；年纪；旧的",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_five",
+       "w": "five",
+       "ph": "/faɪv/",
+       "zh": "五",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_year",
+       "w": "year",
+       "ph": "/jɪə(r)/",
+       "zh": "年纪；年",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_one",
+       "w": "one",
+       "ph": "/wʌn/",
+       "zh": "一",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_two",
+       "w": "two",
+       "ph": "/tuː/",
+       "zh": "二",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_three",
+       "w": "three",
+       "ph": "/θriː/",
+       "zh": "三",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_four",
+       "w": "four",
+       "ph": "/fɔː(r)/",
+       "zh": "四",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_ten",
+       "w": "ten",
+       "ph": "/ten/",
+       "zh": "十",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_six",
+       "w": "six",
+       "ph": "/sɪks/",
+       "zh": "六",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_seven",
+       "w": "seven",
+       "ph": "/ˈsevn/",
+       "zh": "七",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_eight",
+       "w": "eight",
+       "ph": "/eɪt/",
+       "zh": "八",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_nine",
+       "w": "nine",
+       "ph": "/naɪn/",
+       "zh": "九",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_o'clock",
+       "w": "o'clock",
+       "ph": "/əˈklɒk/",
+       "zh": "（表示整点）；……点钟",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_cut",
+       "w": "cut",
+       "ph": "/kʌt/",
+       "zh": "切块",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_eat",
+       "w": "eat",
+       "ph": "/iːt/",
+       "zh": "吃",
+       "type": "word"
+      },
+      {
+       "k": "pep3aU6_cake",
+       "w": "cake",
+       "ph": "/keɪk/",
+       "zh": "蛋糕",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "一个头、两条腿、十根脚趾。",
+       "en": "One head, two legs, ten toes."
+      },
+      {
+       "zh": "给你。",
+       "en": "Here you are."
+      },
+      {
+       "zh": "一共十元。",
+       "en": "That's ten yuan, please."
+      },
+      {
+       "zh": "谢谢你。",
+       "en": "Thank you."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "三年级下册",
+   "tag": "3b",
+   "units": [
+    {
+     "id": "U1",
+     "title": "Unit 1",
+     "words": [
+      {
+       "k": "pep3bU1_where",
+       "w": "where",
+       "ph": "/weə(r)/",
+       "zh": "在哪里；到哪里",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_from",
+       "w": "from",
+       "ph": "/frɒm/",
+       "zh": "（表示来源）；来自，从……来",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_about",
+       "w": "about",
+       "ph": "/əˈbaʊt/",
+       "zh": "大约；左右",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_today",
+       "w": "today",
+       "ph": "/təˈdeɪ/",
+       "zh": "今天",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_teacher",
+       "w": "teacher",
+       "ph": "/ˈtiːtʃə(r)/",
+       "zh": "教师",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_student",
+       "w": "student",
+       "ph": "/ˈstjuːdnt/",
+       "zh": "学生",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_after",
+       "w": "after",
+       "ph": "/ˈɑːftə(r)/",
+       "zh": "在……后面",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_who",
+       "w": "who",
+       "ph": "/huː/",
+       "zh": "谁；什么人",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_girl",
+       "w": "girl",
+       "ph": "/ɡɜːl/",
+       "zh": "女孩",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_neighbour",
+       "w": "neighbour",
+       "ph": "/ˈneɪbə(r)/",
+       "zh": "邻居",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_boy",
+       "w": "boy",
+       "ph": "/bɔɪ/",
+       "zh": "男孩",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_woman",
+       "w": "woman",
+       "ph": "/ˈwʊmən/",
+       "zh": "成年女子；妇女",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_man",
+       "w": "man",
+       "ph": "/mæn/",
+       "zh": "成年男子；男人",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_Mr",
+       "w": "Mr",
+       "ph": "/ˈmɪstə(r)/",
+       "zh": "（用于男子的；姓氏或姓名前）先生",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_classmate",
+       "w": "classmate",
+       "ph": "/ˈklɑːsmeɪt/",
+       "zh": "同班；同学",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_he",
+       "w": "he",
+       "ph": "/hiː/",
+       "zh": "他",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_English",
+       "w": "English",
+       "ph": "/ˈɪŋɡlɪʃ/",
+       "zh": "英语的；英语",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_she",
+       "w": "she",
+       "ph": "/ʃiː/",
+       "zh": "她",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_very",
+       "w": "very",
+       "ph": "/ˈveri/",
+       "zh": "很；非常；十分",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_UK",
+       "w": "UK",
+       "ph": "/ˌjuː ˈkeɪ/",
+       "zh": "英国",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_China",
+       "w": "China",
+       "ph": "/ˈtʃaɪnə/",
+       "zh": "中国",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_Canada",
+       "w": "Canada",
+       "ph": "/ˈkænədə/",
+       "zh": "加拿大",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU1_USA",
+       "w": "USA",
+       "ph": "/ˌjuː es ˈeɪ/",
+       "zh": "美国",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "今天我们班来了两位新朋友。",
+       "en": "We have two new friends today."
+      },
+      {
+       "zh": "我是艾米，我来自英国。",
+       "en": "I'm Amy. I'm from the UK."
+      },
+      {
+       "zh": "那位男士是我的邻居。",
+       "en": "The man is my neighbour."
+      },
+      {
+       "zh": "很高兴见到你。",
+       "en": "Nice to see you."
+      },
+      {
+       "zh": "你今天怎么样？",
+       "en": "How are you today?"
+      }
+     ]
+    },
+    {
+     "id": "U2",
+     "title": "Unit 2",
+     "words": [
+      {
+       "k": "pep3bU2_has",
+       "w": "has",
+       "ph": "/hæz/",
+       "zh": "（ 的第三人称单数；形式）具有（某种外表、特性或；特征）",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_long",
+       "w": "long",
+       "ph": "/lɒŋ/",
+       "zh": "（长度或距离）长的",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_body",
+       "w": "body",
+       "ph": "/ˈbɒdi/",
+       "zh": "身体",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_short",
+       "w": "short",
+       "ph": "/ʃɔːt/",
+       "zh": "短的；个子矮的",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_leg",
+       "w": "leg",
+       "ph": "/leɡ/",
+       "zh": "腿",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_right",
+       "w": "right",
+       "ph": "/raɪt/",
+       "zh": "（意见或判断）；准确，确切，恰当",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_fat",
+       "w": "fat",
+       "ph": "/fæt/",
+       "zh": "肥的；肥胖的",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_thin",
+       "w": "thin",
+       "ph": "/θɪn/",
+       "zh": "瘦的",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_slow",
+       "w": "slow",
+       "ph": "/sləʊ/",
+       "zh": "缓慢的；慢的",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_love",
+       "w": "love",
+       "ph": "/lʌv/",
+       "zh": "喜爱；爱",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_tail",
+       "w": "tail",
+       "ph": "/teɪl/",
+       "zh": "尾；尾巴",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_her",
+       "w": "her",
+       "ph": "/hɜː(r)/",
+       "zh": "她；她的",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_gift",
+       "w": "gift",
+       "ph": "/ɡɪft/",
+       "zh": "礼物",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_picture",
+       "w": "picture",
+       "ph": "/ˈpɪktʃə(r)/",
+       "zh": "图画；绘画",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_card",
+       "w": "card",
+       "ph": "/kɑːd/",
+       "zh": "贺卡；慰问卡；卡片",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_sing",
+       "w": "sing",
+       "ph": "/sɪŋ/",
+       "zh": "唱（歌）；演唱",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_dance",
+       "w": "dance",
+       "ph": "/dɑːns/",
+       "zh": "跳舞",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_face",
+       "w": "face",
+       "ph": "/feɪs/",
+       "zh": "脸；面孔",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_all",
+       "w": "all",
+       "ph": "/ɔːl/",
+       "zh": "所有；全部",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_so",
+       "w": "so",
+       "ph": "/səʊ/",
+       "zh": "（表示大小或数量）；这么，那么",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_talk",
+       "w": "talk",
+       "ph": "/tɔːk/",
+       "zh": "（用某种语言）讲；说；说话",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_song",
+       "w": "song",
+       "ph": "/sɒŋ/",
+       "zh": "歌；歌曲",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_or",
+       "w": "or",
+       "ph": "/ɔː(r)/",
+       "zh": "或；或者；还是",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU2_much",
+       "w": "much",
+       "ph": "/mʌtʃ/",
+       "zh": "许多；大量",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "我有一只猫。",
+       "en": "I have a cat."
+      },
+      {
+       "zh": "它又老又胖。",
+       "en": "He's old and fat."
+      },
+      {
+       "zh": "它的尾巴很长。",
+       "en": "His tail is long."
+      },
+      {
+       "zh": "我爱我的兔子。",
+       "en": "I love my rabbit."
+      },
+      {
+       "zh": "它有长长的耳朵和一条短尾巴。",
+       "en": "It has long ears and a short tail."
+      },
+      {
+       "zh": "狗很友好。",
+       "en": "Dogs are friendly."
+      }
+     ]
+    },
+    {
+     "id": "U3",
+     "title": "Unit 3",
+     "words": [
+      {
+       "k": "pep3bU3_eraser",
+       "w": "eraser",
+       "ph": "/ɪˈreɪzə(r)/",
+       "zh": "橡皮",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_find",
+       "w": "find",
+       "ph": "/faɪnd/",
+       "zh": "找到；找回",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_ruler",
+       "w": "ruler",
+       "ph": "/ˈruːlə(r)/",
+       "zh": "直尺",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_pen",
+       "w": "pen",
+       "ph": "/pen/",
+       "zh": "钢笔",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_pencil",
+       "w": "pencil",
+       "ph": "/ˈpensl/",
+       "zh": "铅笔",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_book",
+       "w": "book",
+       "ph": "/bʊk/",
+       "zh": "书；书籍",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_bag",
+       "w": "bag",
+       "ph": "/bæɡ/",
+       "zh": "包；袋",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_paper",
+       "w": "paper",
+       "ph": "/ˈpeɪpə(r)/",
+       "zh": "纸",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_these",
+       "w": "these",
+       "ph": "/ðiːz/",
+       "zh": "这些",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_see",
+       "w": "see",
+       "ph": "/siː/",
+       "zh": "看见",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_smell",
+       "w": "smell",
+       "ph": "/smel/",
+       "zh": "闻（气味）",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_taste",
+       "w": "taste",
+       "ph": "/teɪst/",
+       "zh": "尝（味道）",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_hear",
+       "w": "hear",
+       "ph": "/hɪə(r)/",
+       "zh": "听见；听到",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_touch",
+       "w": "touch",
+       "ph": "/tʌtʃ/",
+       "zh": "触摸；碰",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_learn",
+       "w": "learn",
+       "ph": "/lɜːn/",
+       "zh": "学；学习",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_nose",
+       "w": "nose",
+       "ph": "/nəʊz/",
+       "zh": "鼻；鼻子",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_tongue",
+       "w": "tongue",
+       "ph": "/tʌŋ/",
+       "zh": "舌；舌头",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_class",
+       "w": "class",
+       "ph": "/klɑːs/",
+       "zh": "课；班级",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU3_in class",
+       "w": "in class",
+       "ph": "/ɪn/",
+       "zh": "在课堂上；计算机；电脑",
+       "type": "phrase"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "用你的铅笔写。",
+       "en": "Write with your pencil."
+      },
+      {
+       "zh": "用你的尺子画一条线。",
+       "en": "Draw a line with your ruler."
+      },
+      {
+       "zh": "把钢笔放进你的文具盒里。",
+       "en": "Put the pen in your pencil box."
+      },
+      {
+       "zh": "把所有的东西都放进书包里。",
+       "en": "Put everything in your bag."
+      },
+      {
+       "zh": "尝一尝苹果。",
+       "en": "Taste an apple."
+      }
+     ]
+    },
+    {
+     "id": "U4",
+     "title": "Unit 4",
+     "words": [
+      {
+       "k": "pep3bU4_breakfast",
+       "w": "breakfast",
+       "ph": "/ˈbrekfəst/",
+       "zh": "早餐；早饭",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_time",
+       "w": "time",
+       "ph": "/taɪm/",
+       "zh": "时间",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_bread",
+       "w": "bread",
+       "ph": "/bred/",
+       "zh": "面包",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_egg",
+       "w": "egg",
+       "ph": "/eɡ/",
+       "zh": "（作食物用的）蛋；鸡蛋",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_milk",
+       "w": "milk",
+       "ph": "/mɪlk/",
+       "zh": "（牛或羊等的）奶",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_noodle",
+       "w": "noodle",
+       "ph": "/ˈnuːdl/",
+       "zh": "（常用复数）；面条",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_juice",
+       "w": "juice",
+       "ph": "/dʒuːs/",
+       "zh": "果汁",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_rice",
+       "w": "rice",
+       "ph": "/raɪs/",
+       "zh": "大米",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_meat",
+       "w": "meat",
+       "ph": "/miːt/",
+       "zh": "肉",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_vegetable",
+       "w": "vegetable",
+       "ph": "/ˈvedʒtəbl/",
+       "zh": "蔬菜",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_healthy",
+       "w": "healthy",
+       "ph": "/ˈhelθi/",
+       "zh": "健康的",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_plate",
+       "w": "plate",
+       "ph": "/pleɪt/",
+       "zh": "盘子",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_soup",
+       "w": "soup",
+       "ph": "/suːp/",
+       "zh": "汤",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_fruit",
+       "w": "fruit",
+       "ph": "/fruːt/",
+       "zh": "水果",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_colourful",
+       "w": "colourful",
+       "ph": "/ˈkʌləfl/",
+       "zh": "五彩缤纷的",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_candy",
+       "w": "candy",
+       "ph": "/ˈkændi/",
+       "zh": "糖果",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU4_yummy",
+       "w": "yummy",
+       "ph": "/ˈjʌmi/",
+       "zh": "很好吃的",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "喝你的牛奶。",
+       "en": "Drink your milk."
+      },
+      {
+       "zh": "吃你的面条。",
+       "en": "Eat your noodles."
+      },
+      {
+       "zh": "分享这块蛋糕。",
+       "en": "Share the cake."
+      },
+      {
+       "zh": "我喜欢蔬菜。",
+       "en": "I like vegetables."
+      }
+     ]
+    },
+    {
+     "id": "U5",
+     "title": "Unit 5",
+     "words": [
+      {
+       "k": "pep3bU5_at",
+       "w": "at",
+       "ph": "/æt/",
+       "zh": "在（某处）",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_boat",
+       "w": "boat",
+       "ph": "/bəʊt/",
+       "zh": "小船；舟",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_cool",
+       "w": "cool",
+       "ph": "/kuːl/",
+       "zh": "（因时髦、漂亮且；与众不同而）酷的，绝妙的",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_keep",
+       "w": "keep",
+       "ph": "/kiːp/",
+       "zh": "保有；留着",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_home",
+       "w": "home",
+       "ph": "/həʊm/",
+       "zh": "家；住所",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_ball",
+       "w": "ball",
+       "ph": "/bɔːl/",
+       "zh": "球",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_doll",
+       "w": "doll",
+       "ph": "/dɒl/",
+       "zh": "玩偶；玩具娃娃",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_car",
+       "w": "car",
+       "ph": "/kɑː(r)/",
+       "zh": "小汽车；轿车",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_on",
+       "w": "on",
+       "ph": "/ɒn/",
+       "zh": "（覆盖、附着）；在……上",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_shelf",
+       "w": "shelf",
+       "ph": "/ʃelf/",
+       "zh": "（复数；架子",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_in",
+       "w": "in",
+       "ph": "/ɪn/",
+       "zh": "在……内；在……中",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_box",
+       "w": "box",
+       "ph": "/bɒks/",
+       "zh": "盒子",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_cap",
+       "w": "cap",
+       "ph": "/kæp/",
+       "zh": "帽子",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_map",
+       "w": "map",
+       "ph": "/mæp/",
+       "zh": "地图",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_under",
+       "w": "under",
+       "ph": "/ˈʌndə(r)/",
+       "zh": "在（或到、；通过）……下面",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_still",
+       "w": "still",
+       "ph": "/stɪl/",
+       "zh": "还是；仍然",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU5_put",
+       "w": "put",
+       "ph": "/pʊt/",
+       "zh": "放；安置",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "我有一个球。",
+       "en": "I have a ball."
+      },
+      {
+       "zh": "我有一个玩具娃娃。",
+       "en": "I have a doll."
+      },
+      {
+       "zh": "我有一辆玩具汽车。",
+       "en": "I have a car."
+      },
+      {
+       "zh": "我有一艘玩具船。",
+       "en": "I have a boat."
+      },
+      {
+       "zh": "我有许多旧玩具和旧书。",
+       "en": "I have many old toys and books."
+      },
+      {
+       "zh": "你家里有旧东西吗？",
+       "en": "Do you have old things at home?"
+      }
+     ]
+    },
+    {
+     "id": "U6",
+     "title": "Unit 6",
+     "words": [
+      {
+       "k": "pep3bU6_fifteen",
+       "w": "fifteen",
+       "ph": "/ˌfɪfˈtiːn/",
+       "zh": "十五",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU6_twelve",
+       "w": "twelve",
+       "ph": "/twelv/",
+       "zh": "十二",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU6_fourteen",
+       "w": "fourteen",
+       "ph": "/ˌfɔːˈtiːn/",
+       "zh": "十四",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU6_thirteen",
+       "w": "thirteen",
+       "ph": "/ˌθɜːˈtiːn/",
+       "zh": "十三",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU6_eleven",
+       "w": "eleven",
+       "ph": "/ɪˈlevn/",
+       "zh": "十一",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU6_twenty",
+       "w": "twenty",
+       "ph": "/ˈtwenti/",
+       "zh": "二十",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU6_seventeen",
+       "w": "seventeen",
+       "ph": "/ˌsevnˈtiːn/",
+       "zh": "十七",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU6_sixteen",
+       "w": "sixteen",
+       "ph": "/ˌsɪksˈtiːn/",
+       "zh": "十六",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU6_eighteen",
+       "w": "eighteen",
+       "ph": "/ˌeɪˈtiːn/",
+       "zh": "十八",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU6_nineteen",
+       "w": "nineteen",
+       "ph": "/ˌnaɪnˈtiːn/",
+       "zh": "十九；猪形储钱罐",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU6_pay",
+       "w": "pay",
+       "ph": "/peɪ/",
+       "zh": "付费",
+       "type": "word"
+      },
+      {
+       "k": "pep3bU6_back",
+       "w": "back",
+       "ph": "/bæk/",
+       "zh": "回到原处",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "五加六等于十一。",
+       "en": "Five and six makes eleven."
+      },
+      {
+       "zh": "再加一，就是十二。",
+       "en": "Add one, it's twelve."
+      },
+      {
+       "zh": "六加七等于十三。",
+       "en": "Six and seven makes thirteen."
+      },
+      {
+       "zh": "我们能数到十五啦！",
+       "en": "We can count to fifteen!"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "四年级上册",
+   "tag": "4a",
+   "units": [
+    {
+     "id": "U1",
+     "title": "Unit 1",
+     "words": [
+      {
+       "k": "pep4aU1_PE",
+       "w": "PE",
+       "ph": "",
+       "zh": "/体育（课）",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_job",
+       "w": "job",
+       "ph": "",
+       "zh": "工作；职业",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_doctor",
+       "w": "doctor",
+       "ph": "/'dpkta(r)/",
+       "zh": "医生",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_nurse",
+       "w": "nurse",
+       "ph": "",
+       "zh": "护士",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_worker",
+       "w": "worker",
+       "ph": "",
+       "zh": "工人",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_office worker",
+       "w": "office worker",
+       "ph": "/'pfis/",
+       "zh": "公司职员",
+       "type": "phrase"
+      },
+      {
+       "k": "pep4aU1_busy",
+       "w": "busy",
+       "ph": "",
+       "zh": "忙碌的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_tired",
+       "w": "tired",
+       "ph": "/'taad/",
+       "zh": "疲倦的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_chore",
+       "w": "chore",
+       "ph": "/tfo:(r)/",
+       "zh": "家庭杂务",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_cook",
+       "w": "cook",
+       "ph": "/kuk/",
+       "zh": "烹饪；煮",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_clean",
+       "w": "clean",
+       "ph": "/kli:n/",
+       "zh": "打扫；干净的 篮球运动",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_room",
+       "w": "room",
+       "ph": "/ru:m/",
+       "zh": "房间",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_also",
+       "w": "also",
+       "ph": "/'s:lsau/",
+       "zh": "也",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_sweep",
+       "w": "sweep",
+       "ph": "/swi:p/",
+       "zh": "扫",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_floor",
+       "w": "floor",
+       "ph": "/flo:(r)/",
+       "zh": "地板；地面",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_there",
+       "w": "there",
+       "ph": "/ea(r)/",
+       "zh": "（表示存在",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_together",
+       "w": "together",
+       "ph": "/ta'geia(r)/",
+       "zh": "在一起；或发生)；共同",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_fun",
+       "w": "fun",
+       "ph": "/fan/",
+       "zh": "享乐；乐趣",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_helpful",
+       "w": "helpful",
+       "ph": "",
+       "zh": "有帮助的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_people",
+       "w": "people",
+       "ph": "/'pipl/",
+       "zh": "人；人们",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU1_child",
+       "w": "child",
+       "ph": "/tfald/",
+       "zh": "（复数",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你家人可真多呀。",
+       "en": "You have a big family."
+      },
+      {
+       "zh": "这是你的爸爸吗？",
+       "en": "Is this your father?"
+      },
+      {
+       "zh": "你妈妈是做什么工作的？",
+       "en": "What's your mother's job?"
+      },
+      {
+       "zh": "她是位医生。",
+       "en": "She's a doctor."
+      },
+      {
+       "zh": "我们能为他们做些什么呢？",
+       "en": "What can we do for them?"
+      },
+      {
+       "zh": "我们可以做些家务活。",
+       "en": "We can do some chores."
+      }
+     ]
+    },
+    {
+     "id": "U2",
+     "title": "Unit 2",
+     "words": [
+      {
+       "k": "pep4aU2_his",
+       "w": "his",
+       "ph": "/hiz/",
+       "zh": "他的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_strong",
+       "w": "strong",
+       "ph": "/strpn/",
+       "zh": "强壮的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_hair",
+       "w": "hair",
+       "ph": "/hea(r)/",
+       "zh": "头发",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_farmer",
+       "w": "farmer",
+       "ph": "",
+       "zh": "农场主",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_kind",
+       "w": "kind",
+       "ph": "/kaind/",
+       "zh": "友好的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_quiet",
+       "w": "quiet",
+       "ph": "",
+       "zh": "文静的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_best",
+       "w": "best",
+       "ph": "/best/",
+       "zh": "最好的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_read",
+       "w": "read",
+       "ph": "/ri:d/",
+       "zh": "阅读",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_Chinese",
+       "w": "Chinese",
+       "ph": "/,tfar'niz/",
+       "zh": "中文",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_factory worker",
+       "w": "factory worker",
+       "ph": "/'faektri/",
+       "zh": "中国人；中国的",
+       "type": "phrase"
+      },
+      {
+       "k": "pep4aU2_play",
+       "w": "play",
+       "ph": "/plel/",
+       "zh": "玩耍",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_game",
+       "w": "game",
+       "ph": "/geim/",
+       "zh": "游戏",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_football",
+       "w": "football",
+       "ph": "/'futbo:l/",
+       "zh": "足球运动",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_both",
+       "w": "both",
+       "ph": "/bauo/",
+       "zh": "两者",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU2_always",
+       "w": "always",
+       "ph": "/'o:lweiz/",
+       "zh": "总是",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "妈妈，我交了一位新朋友。",
+       "en": "Mum, I have a new friend."
+      },
+      {
+       "zh": "你的朋友叫什么名字？",
+       "en": "What's your friend's name?"
+      },
+      {
+       "zh": "他叫张鹏。",
+       "en": "His name is Zhang Peng."
+      },
+      {
+       "zh": "他又高又壮。",
+       "en": "He's tall and strong."
+      },
+      {
+       "zh": "他经常帮助我。",
+       "en": "He often helps me."
+      }
+     ]
+    },
+    {
+     "id": "U3",
+     "title": "Unit 3",
+     "words": [
+      {
+       "k": "pep4aU3_afternoon",
+       "w": "afternoon",
+       "ph": "/,a:fta'nun/",
+       "zh": "下午",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_park",
+       "w": "park",
+       "ph": "/pa:k/",
+       "zh": "公园；over /'auva(r) 在.....的远端",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_hospital",
+       "w": "hospital",
+       "ph": "",
+       "zh": "医院",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_shop",
+       "w": "shop",
+       "ph": "",
+       "zh": "商店",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_toilet",
+       "w": "toilet",
+       "ph": "/'tolat/",
+       "zh": "网所；卫生间",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_old",
+       "w": "old",
+       "ph": "/auld/",
+       "zh": "过去的；年纪大的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_bus",
+       "w": "bus",
+       "ph": "/bAs/",
+       "zh": "公共汽车 老的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_stop",
+       "w": "stop",
+       "ph": "/stpp/",
+       "zh": "车站",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_sport",
+       "w": "sport",
+       "ph": "/spoit/",
+       "zh": "体育运动",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_walk",
+       "w": "walk",
+       "ph": "/wo:k/",
+       "zh": "散步；行走",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_favourite",
+       "w": "favourite",
+       "ph": "",
+       "zh": "最喜欢的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_place",
+       "w": "place",
+       "ph": "/pleis/",
+       "zh": "地方；场所",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_photo",
+       "w": "photo",
+       "ph": "/'fautau/",
+       "zh": "照片",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_story",
+       "w": "story",
+       "ph": "/'sto:ri/",
+       "zh": "故事",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU3_buy",
+       "w": "buy",
+       "ph": "/bal/",
+       "zh": "购买",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你的邻居们都很友好。",
+       "en": "Your neighbours are very friendly."
+      },
+      {
+       "zh": "那里有一个游乐场。",
+       "en": "There is a playground."
+      },
+      {
+       "zh": "我们都在那里玩。",
+       "en": "We all play there."
+      },
+      {
+       "zh": "那边还有一个很不错的公园。",
+       "en": "There is also a nice park over there."
+      },
+      {
+       "zh": "我们去看看吧！",
+       "en": "Let's go and see!"
+      }
+     ]
+    },
+    {
+     "id": "U4",
+     "title": "Unit 4",
+     "words": [
+      {
+       "k": "pep4aU4_tell",
+       "w": "tell",
+       "ph": "/tel/",
+       "zh": "讲述；告诉",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_everyone",
+       "w": "everyone",
+       "ph": "/'evriwAn/",
+       "zh": "每人",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_Library",
+       "w": "Library",
+       "ph": "/labrari/",
+       "zh": "图书馆",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_volunteer",
+       "w": "volunteer",
+       "ph": "/,vplan'ta(r)/",
+       "zh": "志愿者",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_Mrs",
+       "w": "Mrs",
+       "ph": "/'mISIz/",
+       "zh": "太太；夫人",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_take",
+       "w": "take",
+       "ph": "/teik/",
+       "zh": "（与名词连用；表示举动、动作等）；带走； 5；运走",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_why",
+       "w": "why",
+       "ph": "/wal/",
+       "zh": "为什么",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_driver",
+       "w": "driver",
+       "ph": "",
+       "zh": "司机",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_cleaner",
+       "w": "cleaner",
+       "ph": "",
+       "zh": "清洁工",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_cook",
+       "w": "cook",
+       "ph": "/kuk/",
+       "zh": "厨师",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_of",
+       "w": "of",
+       "ph": "/av/",
+       "zh": "大量； 许多",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_their",
+       "w": "their",
+       "ph": "/iea(r)/",
+       "zh": "他们的；她们的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU4_bed",
+       "w": "bed",
+       "ph": "/bed/",
+       "zh": "床",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "我们的邻居是一名消防员。",
+       "en": "Our neighbour is a firefighter."
+      },
+      {
+       "zh": "他经常帮助别人。",
+       "en": "He often helps people."
+      },
+      {
+       "zh": "他是一名校车司机。",
+       "en": "He's a school bus driver."
+      },
+      {
+       "zh": "他每天开校车送我们去学校。",
+       "en": "He takes us to school every day."
+      },
+      {
+       "zh": "那也是一份很重要的工作！",
+       "en": "That's an important job too!"
+      }
+     ]
+    },
+    {
+     "id": "U5",
+     "title": "Unit 5",
+     "words": [
+      {
+       "k": "pep4aU5_speak",
+       "w": "speak",
+       "ph": "/spi:k/",
+       "zh": "说话；发言",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_weather",
+       "w": "weather",
+       "ph": "/'weia(r)/",
+       "zh": "天气",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_sunny",
+       "w": "sunny",
+       "ph": "/'sani/",
+       "zh": "阳光充足的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_hot",
+       "w": "hot",
+       "ph": "/hpt/",
+       "zh": "热的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_bad",
+       "w": "bad",
+       "ph": "/bad/",
+       "zh": "令人不快的；坏的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_cold",
+       "w": "cold",
+       "ph": "/kauld/",
+       "zh": "冷的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_windy",
+       "w": "windy",
+       "ph": "",
+       "zh": "多风的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_cloudy",
+       "w": "cloudy",
+       "ph": "",
+       "zh": "多云的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_rainy",
+       "w": "rainy",
+       "ph": "/'reini/",
+       "zh": "阴雨的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_snowy",
+       "w": "snowy",
+       "ph": "/'snaui/",
+       "zh": "多雪的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_cool",
+       "w": "cool",
+       "ph": "/ku:l/",
+       "zh": "凉爽的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_warm",
+       "w": "warm",
+       "ph": "/wo:m/",
+       "zh": "温暖的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_tomorrow",
+       "w": "tomorrow",
+       "ph": "/ta'mprau/",
+       "zh": "在明天",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_rain",
+       "w": "rain",
+       "ph": "/rein/",
+       "zh": "下雨；雨",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_closed",
+       "w": "closed",
+       "ph": "/klauzd/",
+       "zh": "关闭的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_film",
+       "w": "film",
+       "ph": "/film/",
+       "zh": "电影",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_fly",
+       "w": "fly",
+       "ph": "/flal/",
+       "zh": "操纵（飞行器等）",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_police",
+       "w": "police",
+       "ph": "/pa'lis/",
+       "zh": "警察",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_kite",
+       "w": "kite",
+       "ph": "/kait/",
+       "zh": "风筝",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_snowman",
+       "w": "snowman",
+       "ph": "/'snauman/",
+       "zh": "雪人",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_those",
+       "w": "those",
+       "ph": "/aauz/",
+       "zh": "（ 的复数 它们的；形式）那些",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_swim",
+       "w": "swim",
+       "ph": "/swim/",
+       "zh": "游泳",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_Sydney",
+       "w": "Sydney",
+       "ph": "/'sidni/",
+       "zh": "悉尼",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU5_delivery worker",
+       "w": "delivery worker",
+       "ph": "",
+       "zh": "外卖员；快递员",
+       "type": "phrase"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "悉尼的天气怎么样？",
+       "en": "What's the weather like in Sydney?"
+      },
+      {
+       "zh": "今天是个大晴天。",
+       "en": "It's quite sunny today."
+      },
+      {
+       "zh": "天气热吗？",
+       "en": "Is it hot?"
+      },
+      {
+       "zh": "北京只有两度。",
+       "en": "It's only two degrees in Beijing."
+      },
+      {
+       "zh": "我们不能在公园里打篮球了。",
+       "en": "We can't play basketball in the park."
+      },
+      {
+       "zh": "我们可以去图书馆。",
+       "en": "We can go to the library."
+      }
+     ]
+    },
+    {
+     "id": "U6",
+     "title": "Unit 6",
+     "words": [
+      {
+       "k": "pep4aU6_snow",
+       "w": "snow",
+       "ph": "/snau/",
+       "zh": "下雪；雪",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_get",
+       "w": "get",
+       "ph": "/get/",
+       "zh": "（使）达到，处于",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_whose",
+       "w": "whose",
+       "ph": "/huz/",
+       "zh": "谁的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_sweater",
+       "w": "sweater",
+       "ph": "/'sweta(r)/",
+       "zh": "毛衣",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_spring",
+       "w": "spring",
+       "ph": "/sprin/",
+       "zh": "春天",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_sock",
+       "w": "sock",
+       "ph": "/spk/",
+       "zh": "短袜",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_summer",
+       "w": "summer",
+       "ph": "/'sama(r)/",
+       "zh": "夏天",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_mine",
+       "w": "mine",
+       "ph": "/main/",
+       "zh": "我的",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_autumn",
+       "w": "autumn",
+       "ph": "/'s:tam/",
+       "zh": "秋天",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_wear",
+       "w": "wear",
+       "ph": "/wea(r)/",
+       "zh": "穿；戴",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_T-shirt",
+       "w": "T-shirt",
+       "ph": "",
+       "zh": "T恤衫",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_shirt",
+       "w": "shirt",
+       "ph": "",
+       "zh": "衬衫",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_falL",
+       "w": "falL",
+       "ph": "/fo:l/",
+       "zh": "落下",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_coat",
+       "w": "coat",
+       "ph": "/kaut/",
+       "zh": "大衣；外套",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_Leaf",
+       "w": "Leaf",
+       "ph": "/lif/",
+       "zh": "叶",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_dress",
+       "w": "dress",
+       "ph": "/dres/",
+       "zh": "连衣裙",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_glove",
+       "w": "glove",
+       "ph": "/glav/",
+       "zh": "手套",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_which",
+       "w": "which",
+       "ph": "/witj/",
+       "zh": "哪一个；哪一些",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_then",
+       "w": "then",
+       "ph": "/ien/",
+       "zh": "然后；那时",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_season",
+       "w": "season",
+       "ph": "/'si:zn/",
+       "zh": "季节",
+       "type": "word"
+      },
+      {
+       "k": "pep4aU6_winter",
+       "w": "winter",
+       "ph": "/'winta(r)/",
+       "zh": "冬天",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "妈妈，这是谁的毛衣？",
+       "en": "Whose sweater is this, Mum?"
+      },
+      {
+       "zh": "是你爸爸的。",
+       "en": "It's your dad's."
+      },
+      {
+       "zh": "我今天可以穿这件新衬衫吗？",
+       "en": "Can I wear this new shirt today?"
+      },
+      {
+       "zh": "可以，不过还要再穿一件外套。",
+       "en": "Yes, but wear a coat too."
+      },
+      {
+       "zh": "外面又冷风又大。",
+       "en": "It's cold and windy outside."
+      },
+      {
+       "zh": "这些是谁的袜子？",
+       "en": "Whose socks are these?"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "四年级下册",
+   "tag": "4b",
+   "units": [
+    {
+     "id": "U1",
+     "title": "Unit 1",
+     "words": [
+      {
+       "k": "pep4bU1_workbook",
+       "w": "workbook",
+       "ph": "",
+       "zh": "练习册；作业本",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_sorry",
+       "w": "sorry",
+       "ph": "",
+       "zh": "对不起",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_ready",
+       "w": "ready",
+       "ph": "",
+       "zh": "准备好",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_rule",
+       "w": "rule",
+       "ph": "/rul/",
+       "zh": "规则；规章",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_wet",
+       "w": "wet",
+       "ph": "/wet/",
+       "zh": "湿的；未干的",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_classroom",
+       "w": "classroom",
+       "ph": "/klasrum/",
+       "zh": "教室",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_blackboard",
+       "w": "blackboard",
+       "ph": "",
+       "zh": "黑板",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_desk",
+       "w": "desk",
+       "ph": "/desk/",
+       "zh": "书桌；办公桌",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_tidy",
+       "w": "tidy",
+       "ph": "",
+       "zh": "整洁的；整齐的；吵闹的；使整洁；整理",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_music",
+       "w": "music",
+       "ph": "",
+       "zh": "音乐",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_bedroom",
+       "w": "bedroom",
+       "ph": "",
+       "zh": "卧室",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_wall",
+       "w": "wall",
+       "ph": "/wo:l/",
+       "zh": "墙；壁",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_door",
+       "w": "door",
+       "ph": "/do:(r)/",
+       "zh": "门",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_Living",
+       "w": "Living",
+       "ph": "",
+       "zh": "room客厅",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_window",
+       "w": "window",
+       "ph": "/'windau/",
+       "zh": "窗",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU1_fan",
+       "w": "fan",
+       "ph": "/faen/",
+       "zh": "风扇",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你不能把玩具带到学校来。",
+       "en": "You can't take toys to school."
+      },
+      {
+       "zh": "我可以带这个苹果吗？",
+       "en": "Can I take this apple?"
+      },
+      {
+       "zh": "可以，但不要在课堂上吃。",
+       "en": "Yes, but don't eat it in class."
+      },
+      {
+       "zh": "上课不要迟到！",
+       "en": "Don't be late for class!"
+      },
+      {
+       "zh": "快点！",
+       "en": "Hurry up!"
+      }
+     ]
+    },
+    {
+     "id": "U2",
+     "title": "Unit 2",
+     "words": [
+      {
+       "k": "pep4bU2_Late",
+       "w": "Late",
+       "ph": "/leit/",
+       "zh": "迟到；迟发生",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_class",
+       "w": "class",
+       "ph": "/klaxs/",
+       "zh": "课；课程",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_watch",
+       "w": "watch",
+       "ph": "/wptf/",
+       "zh": "看",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_TV",
+       "w": "TV",
+       "ph": "/.ti:'vi:/",
+       "zh": "电视；快点；赶快 家庭作业",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_first",
+       "w": "first",
+       "ph": "",
+       "zh": "首先；首次；第一",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_run",
+       "w": "run",
+       "ph": "/ran/",
+       "zh": "跑；奔跑",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_off",
+       "w": "off",
+       "ph": "/pf/",
+       "zh": "关掉",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_house",
+       "w": "house",
+       "ph": "/haus/",
+       "zh": "房子",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_Light",
+       "w": "Light",
+       "ph": "/lait/",
+       "zh": "灯；光",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_safe",
+       "w": "safe",
+       "ph": "/seif/",
+       "zh": "安全的",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_word",
+       "w": "word",
+       "ph": "",
+       "zh": "言语；单词；字",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_wash",
+       "w": "wash",
+       "ph": "/wpj/",
+       "zh": "洗",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_chair",
+       "w": "chair",
+       "ph": "/tfea(r)/",
+       "zh": "椅子",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_loud",
+       "w": "loud",
+       "ph": "/laud/",
+       "zh": "说话太大声的",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_sleep",
+       "w": "sleep",
+       "ph": "/slixp/",
+       "zh": "睡觉",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_kitchen",
+       "w": "kitchen",
+       "ph": "",
+       "zh": "厨房",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_study",
+       "w": "study",
+       "ph": "/'stadi/",
+       "zh": "书房",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_when",
+       "w": "when",
+       "ph": "/wen/",
+       "zh": "当...时",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_bathroom",
+       "w": "bathroom",
+       "ph": "",
+       "zh": "浴室；什么时候；洗手间",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_understand",
+       "w": "understand",
+       "ph": "/,anda'staend/",
+       "zh": "懂",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_work",
+       "w": "work",
+       "ph": "",
+       "zh": "（花费时间和精力）；理解",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_newspaper",
+       "w": "newspaper",
+       "ph": "/'njuxzpeipa(r)/",
+       "zh": "做（某事）；工作",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_think",
+       "w": "think",
+       "ph": "",
+       "zh": "想；思考",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_hard",
+       "w": "hard",
+       "ph": "/had/",
+       "zh": "努力地；费力地",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_handout",
+       "w": "handout",
+       "ph": "/aut/",
+       "zh": "分发",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU2_follow",
+       "w": "follow",
+       "ph": "",
+       "zh": "遵循，听从",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "妈妈，我可以看电视吗？",
+       "en": "Mum, can I watch TV?"
+      },
+      {
+       "zh": "你得先做作业。",
+       "en": "You have to do your homework first."
+      },
+      {
+       "zh": "好的，我现在就去做。",
+       "en": "OK. I will do it now."
+      },
+      {
+       "zh": "马特，小心！地板是湿的。",
+       "en": "Matt, be careful! The floor is wet."
+      },
+      {
+       "zh": "不要在屋里跑。",
+       "en": "Don't run in the house."
+      }
+     ]
+    },
+    {
+     "id": "U3",
+     "title": "Unit 3",
+     "words": [
+      {
+       "k": "pep4bU3_over",
+       "w": "over",
+       "ph": "",
+       "zh": "结束（的)",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_kid",
+       "w": "kid",
+       "ph": "/kid/",
+       "zh": "小孩",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_art",
+       "w": "art",
+       "ph": "/ait/",
+       "zh": "美术；艺术",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_want",
+       "w": "want",
+       "ph": "/wpnt/",
+       "zh": "想要",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_clock",
+       "w": "clock",
+       "ph": "/klpk/",
+       "zh": "时钟",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_just",
+       "w": "just",
+       "ph": "",
+       "zh": "只是；仅仅；正要",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_minute",
+       "w": "minute",
+       "ph": "/'minit/",
+       "zh": "分钟",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_delicious",
+       "w": "delicious",
+       "ph": "/drlifas/",
+       "zh": "美味的；可口的；数词",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_one",
+       "w": "one",
+       "ph": "/wAn/",
+       "zh": "一",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_fifteen",
+       "w": "fifteen",
+       "ph": "/fif'tin/",
+       "zh": "十五",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_sixteen",
+       "w": "sixteen",
+       "ph": "/,siks'ti:n/",
+       "zh": "十六",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_two",
+       "w": "two",
+       "ph": "/tu:/",
+       "zh": "二",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_three",
+       "w": "three",
+       "ph": "",
+       "zh": "三",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_seventeen",
+       "w": "seventeen",
+       "ph": "/,sevn'ti:n/",
+       "zh": "十七",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_four",
+       "w": "four",
+       "ph": "/fo:(r)/",
+       "zh": "四",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_eighteen",
+       "w": "eighteen",
+       "ph": "/er'ti:n/",
+       "zh": "十八",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_five",
+       "w": "five",
+       "ph": "/faiv/",
+       "zh": "五",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_nineteen",
+       "w": "nineteen",
+       "ph": "/nain'ti:n/",
+       "zh": "十九",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_six",
+       "w": "six",
+       "ph": "/siks/",
+       "zh": "六",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_twenty",
+       "w": "twenty",
+       "ph": "/'twenti/",
+       "zh": "二十",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_thirty",
+       "w": "thirty",
+       "ph": "",
+       "zh": "三十",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_seven",
+       "w": "seven",
+       "ph": "/'sevn/",
+       "zh": "七",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_eight",
+       "w": "eight",
+       "ph": "/eit/",
+       "zh": "八",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_forty",
+       "w": "forty",
+       "ph": "/fo:ti/",
+       "zh": "四十",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_fifty",
+       "w": "fifty",
+       "ph": "/fifti/",
+       "zh": "五十",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_nine",
+       "w": "nine",
+       "ph": "/nain/",
+       "zh": "九",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_sixty",
+       "w": "sixty",
+       "ph": "/'siksti/",
+       "zh": "六十",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_seventy",
+       "w": "seventy",
+       "ph": "/'sevnti/",
+       "zh": "七十",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_eighty",
+       "w": "eighty",
+       "ph": "",
+       "zh": "八十",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_twelve",
+       "w": "twelve",
+       "ph": "/twelv/",
+       "zh": "十二",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_ninety",
+       "w": "ninety",
+       "ph": "/'nainti/",
+       "zh": "九十",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_thirteen",
+       "w": "thirteen",
+       "ph": "",
+       "zh": "十三",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_hundred",
+       "w": "hundred",
+       "ph": "",
+       "zh": "百",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_fourteen",
+       "w": "fourteen",
+       "ph": "/fo:'ti:n/",
+       "zh": "十四",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_ten",
+       "w": "ten",
+       "ph": "",
+       "zh": "十",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU3_eleven",
+       "w": "eleven",
+       "ph": "",
+       "zh": "十一",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "放学了。",
+       "en": "School is over."
+      },
+      {
+       "zh": "现在几点了？",
+       "en": "What time is it now?"
+      },
+      {
+       "zh": "六点了。",
+       "en": "It's 6 o'clock."
+      },
+      {
+       "zh": "到吃晚饭的时间了。",
+       "en": "It's time for dinner."
+      },
+      {
+       "zh": "孩子们，该回家了。",
+       "en": "Time to go home, kids."
+      }
+     ]
+    },
+    {
+     "id": "U4",
+     "title": "Unit 4",
+     "words": [
+      {
+       "k": "pep4bU4_cheap",
+       "w": "cheap",
+       "ph": "/tfi:p/",
+       "zh": "便宜的",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_shoe",
+       "w": "shoe",
+       "ph": "/ju:/",
+       "zh": "鞋",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_feel",
+       "w": "feel",
+       "ph": "/fi:l/",
+       "zh": "觉得；感到",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_beautiful",
+       "w": "beautiful",
+       "ph": "",
+       "zh": "美丽的",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_hat",
+       "w": "hat",
+       "ph": "/haet/",
+       "zh": "帽子",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_free",
+       "w": "free",
+       "ph": "/fri:/",
+       "zh": "免费的",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_dinner",
+       "w": "dinner",
+       "ph": "/'dina(r)/",
+       "zh": "（中午或晚上；吃的）正餐",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_large",
+       "w": "large",
+       "ph": "",
+       "zh": "（服装、食物、；日用品等）大型号的",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_size",
+       "w": "size",
+       "ph": "/saiz/",
+       "zh": "尺码；号",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_lunch",
+       "w": "lunch",
+       "ph": "/lAnt/",
+       "zh": "午餐",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_List",
+       "w": "List",
+       "ph": "/list/",
+       "zh": "清单；目录",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_maths",
+       "w": "maths",
+       "ph": "/maeos/",
+       "zh": "数学",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_try on",
+       "w": "try on",
+       "ph": "/tral/",
+       "zh": "试穿",
+       "type": "phrase"
+      },
+      {
+       "k": "pep4bU4_any",
+       "w": "any",
+       "ph": "",
+       "zh": "任何的；任一的；go to school 上学",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_trousers",
+       "w": "trousers",
+       "ph": "/'trauzaz/",
+       "zh": "裤子",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_mouse",
+       "w": "mouse",
+       "ph": "/maus/",
+       "zh": "（复数",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_pair",
+       "w": "pair",
+       "ph": "/pea(r)/",
+       "zh": "（由连在一起的；）老鼠；相似两部分构成的）一条，一副",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_clothes",
+       "w": "clothes",
+       "ph": "/klauz/",
+       "zh": "衣服；服装",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_shorts",
+       "w": "shorts",
+       "ph": "",
+       "zh": "短裤",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_jacket",
+       "w": "jacket",
+       "ph": "",
+       "zh": "夹克衫",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_can",
+       "w": "can",
+       "ph": "/kaen/",
+       "zh": "（盛食品或饮料的）",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_skirt",
+       "w": "skirt",
+       "ph": "",
+       "zh": "裙子",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_dear",
+       "w": "dear",
+       "ph": "/dia(r)/",
+       "zh": "天哪 α 一盒，一箱（东西）",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_expensive",
+       "w": "expensive",
+       "ph": "/ik'spensiv/",
+       "zh": "昂贵的；价格高的",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_take",
+       "w": "take",
+       "ph": "/teik/",
+       "zh": "买下",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_bowl",
+       "w": "bowl",
+       "ph": "/baul/",
+       "zh": "碗",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU4_feed",
+       "w": "feed",
+       "ph": "/fi:d/",
+       "zh": "给（人或动物）食物",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "妈妈，我的裤子太短了。",
+       "en": "Mum, my trousers are too short."
+      },
+      {
+       "zh": "我能买一条新的吗？",
+       "en": "Can I buy a new pair?"
+      },
+      {
+       "zh": "我们去服装店吧。",
+       "en": "Let's go to the clothes shop."
+      },
+      {
+       "zh": "看，妈妈！那条短裤真好看。",
+       "en": "Look, Mum! Those shorts are nice."
+      },
+      {
+       "zh": "你的短裤已经太多啦。",
+       "en": "You already have too many shorts."
+      }
+     ]
+    },
+    {
+     "id": "U5",
+     "title": "Unit 5",
+     "words": [
+      {
+       "k": "pep4bU5_cow",
+       "w": "cow",
+       "ph": "/kau/",
+       "zh": "奶牛",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU5_horse",
+       "w": "horse",
+       "ph": "/hois/",
+       "zh": "马",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU5_sheep",
+       "w": "sheep",
+       "ph": "/jixp/",
+       "zh": "绵羊",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU5_pig",
+       "w": "pig",
+       "ph": "/pig/",
+       "zh": "猪",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU5_chicken",
+       "w": "chicken",
+       "ph": "/'tjikin/",
+       "zh": "鸡；鸡肉",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU5_tomato",
+       "w": "tomato",
+       "ph": "/ta'maitau/",
+       "zh": "西红柿",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU5_bee",
+       "w": "bee",
+       "ph": "/bi:/",
+       "zh": "蜜蜂",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU5_carrot",
+       "w": "carrot",
+       "ph": "/kaerat/",
+       "zh": "胡萝卜",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU5_potato",
+       "w": "potato",
+       "ph": "/pa'teitau/",
+       "zh": "土豆",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU5_greenbean",
+       "w": "greenbean",
+       "ph": "/bin/",
+       "zh": "四季豆",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你们的农场里有什么动物？",
+       "en": "What animals do you have on the farm?"
+      },
+      {
+       "zh": "我养了很多动物。",
+       "en": "I have a lot of animals."
+      },
+      {
+       "zh": "奶牛、马、绵羊、猪和鸡。",
+       "en": "Cows, horses, sheep, pigs and chickens."
+      },
+      {
+       "zh": "你有多少头奶牛？",
+       "en": "How many cows do you have?"
+      },
+      {
+       "zh": "农场动物给我们提供新鲜的牛奶。",
+       "en": "Farm animals give us fresh milk."
+      }
+     ]
+    },
+    {
+     "id": "U6",
+     "title": "Unit 6",
+     "words": [
+      {
+       "k": "pep4bU6_spoon",
+       "w": "spoon",
+       "ph": "/spu:n/",
+       "zh": "勺；匙；调羹",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_set",
+       "w": "set",
+       "ph": "/set/",
+       "zh": "thetable摆放餐具",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_pass",
+       "w": "pass",
+       "ph": "/pa:s/",
+       "zh": "给；递",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_pick",
+       "w": "pick",
+       "ph": "/pik/",
+       "zh": "采；摘",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_milk",
+       "w": "milk",
+       "ph": "/milk/",
+       "zh": "挤奶",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_oneself",
+       "w": "oneself",
+       "ph": "/wAn'self/",
+       "zh": "（某人)",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_knife",
+       "w": "knife",
+       "ph": "/naif/",
+       "zh": "刀 独立地；单独",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_fork",
+       "w": "fork",
+       "ph": "/fo:k/",
+       "zh": "餐叉",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_week",
+       "w": "week",
+       "ph": "/wi:k/",
+       "zh": "周；星期",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_chopstick",
+       "w": "chopstick",
+       "ph": "/tjppstik/",
+       "zh": "(常用",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_salad",
+       "w": "salad",
+       "ph": "/'saelad/",
+       "zh": "蔬菜沙拉",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_ad",
+       "w": "ad",
+       "ph": "/aed/",
+       "zh": "广告",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_waste",
+       "w": "waste",
+       "ph": "/weist/",
+       "zh": "浪费；废品",
+       "type": "word"
+      },
+      {
+       "k": "pep4bU6_food",
+       "w": "food",
+       "ph": "/fu:d/",
+       "zh": "菜肴；食物",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "我们去喂鸡吧。",
+       "en": "Let's feed the chickens."
+      },
+      {
+       "zh": "我们去喂猪吧。",
+       "en": "Let's feed the pigs."
+      },
+      {
+       "zh": "请把蔬菜递给我好吗？",
+       "en": "Can you please pass me the vegetables?"
+      },
+      {
+       "zh": "给你。",
+       "en": "Here you are."
+      },
+      {
+       "zh": "我们也能帮忙。",
+       "en": "We can help too."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 5,
+   "name": "五年级上册",
+   "tag": "5a",
+   "units": [
+    {
+     "id": "U1",
+     "title": "Unit 1",
+     "words": [
+      {
+       "k": "pep5aU1_team",
+       "w": "team",
+       "ph": "/tixm/",
+       "zh": "（游戏或运动的）",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_him",
+       "w": "him",
+       "ph": "/him/",
+       "zh": "他",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_lovely",
+       "w": "lovely",
+       "ph": "/lavli/",
+       "zh": "美丽的；优美的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_young",
+       "w": "young",
+       "ph": "/jan/",
+       "zh": "幼小的；年轻的 担忧的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_angry",
+       "w": "angry",
+       "ph": "/'aengri/",
+       "zh": "愤怒的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_jump",
+       "w": "jump",
+       "ph": "",
+       "zh": "跳；跃 生气的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_rope",
+       "w": "rope",
+       "ph": "/raup/",
+       "zh": "绳；粗绳",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_piano",
+       "w": "piano",
+       "ph": "/pi'aenau/",
+       "zh": "钢琴",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_front",
+       "w": "front",
+       "ph": "/frAnt/",
+       "zh": "前部",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_easy",
+       "w": "easy",
+       "ph": "/izi/",
+       "zh": "容易的；轻易的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_star",
+       "w": "star",
+       "ph": "/sta:/",
+       "zh": "歌唱（或表演）明星 信结尾的签名前）",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_wonderful",
+       "w": "wonderful",
+       "ph": "/'wAndafl/",
+       "zh": "精彩的；绝妙的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_Australia",
+       "w": "Australia",
+       "ph": "/p'streilia/",
+       "zh": "澳大利亚",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU1_enough",
+       "w": "enough",
+       "ph": "/r'naf/",
+       "zh": "足够的；充足的；充分的",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你们班要来一位新同学啦。",
+       "en": "You'll have a new classmate."
+      },
+      {
+       "zh": "他来自澳大利亚。",
+       "en": "He's from Australia."
+      },
+      {
+       "zh": "他叫奥利弗。",
+       "en": "His name is Oliver."
+      },
+      {
+       "zh": "他跑得非常快。",
+       "en": "He can run very fast."
+      },
+      {
+       "zh": "我们的足球队需要更多队员。",
+       "en": "Our football team needs more players."
+      },
+      {
+       "zh": "你愿意帮助他吗？",
+       "en": "Would you like to help him?"
+      }
+     ]
+    },
+    {
+     "id": "U2",
+     "title": "Unit 2",
+     "words": [
+      {
+       "k": "pep5aU2_sad",
+       "w": "sad",
+       "ph": "/saed/",
+       "zh": "悲哀的；难过的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_matter",
+       "w": "matter",
+       "ph": "/'maeta(r)/",
+       "zh": "事情；问题",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_player",
+       "w": "player",
+       "ph": "/'plea(r)/",
+       "zh": "运动员",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_project",
+       "w": "project",
+       "ph": "",
+       "zh": "项目；方案",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_centre",
+       "w": "centre",
+       "ph": "/'senta(r)/",
+       "zh": "中心",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_agree",
+       "w": "agree",
+       "ph": "/a'gri:/",
+       "zh": "同意；赞成",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_finish",
+       "w": "finish",
+       "ph": "",
+       "zh": "完成；做好",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_clever",
+       "w": "clever",
+       "ph": "",
+       "zh": "聪明的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_Monday",
+       "w": "Monday",
+       "ph": "/'mandel/",
+       "zh": "星期一",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_worried",
+       "w": "worried",
+       "ph": "/'wArid/",
+       "zh": "担心的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_both",
+       "w": "both",
+       "ph": "/bauo/",
+       "zh": "两者",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_excited",
+       "w": "excited",
+       "ph": "/ik'saitid/",
+       "zh": "激动的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_science",
+       "w": "science",
+       "ph": "/'salans/",
+       "zh": "科学; 兴奋的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_wrong",
+       "w": "wrong",
+       "ph": "/rpn/",
+       "zh": "错误的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_robot",
+       "w": "robot",
+       "ph": "/'raubpt/",
+       "zh": "机器人",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_afraid",
+       "w": "afraid",
+       "ph": "/a'freid/",
+       "zh": "担心；害怕",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_parent",
+       "w": "parent",
+       "ph": "/'pearant/",
+       "zh": "父亲；母亲",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_chess",
+       "w": "chess",
+       "ph": "/tfes/",
+       "zh": "国际象棋",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_ask",
+       "w": "ask",
+       "ph": "/ask/",
+       "zh": "问；询问",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_move",
+       "w": "move",
+       "ph": "/murv/",
+       "zh": "搬家；移动",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU2_yours",
+       "w": "yours",
+       "ph": "",
+       "zh": "您的；你的（用于书信结尾的签名前）",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你看起来很难过。",
+       "en": "You look sad."
+      },
+      {
+       "zh": "怎么了？",
+       "en": "What's the matter?"
+      },
+      {
+       "zh": "我好担心啊！",
+       "en": "I'm so worried!"
+      },
+      {
+       "zh": "我可以帮忙。",
+       "en": "I can help."
+      },
+      {
+       "zh": "我们可以一起做。",
+       "en": "We can work together."
+      },
+      {
+       "zh": "真是个好主意！",
+       "en": "That's a good idea!"
+      }
+     ]
+    },
+    {
+     "id": "U3",
+     "title": "Unit 3",
+     "words": [
+      {
+       "k": "pep5aU3_Wednesday",
+       "w": "Wednesday",
+       "ph": "/wenzdel/",
+       "zh": "星期三",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_subject",
+       "w": "subject",
+       "ph": "",
+       "zh": "科目；学科",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_Friday",
+       "w": "Friday",
+       "ph": "",
+       "zh": "星期五",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_because",
+       "w": "because",
+       "ph": "/b'kpz/",
+       "zh": "因为",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_then",
+       "w": "then",
+       "ph": "/oen/",
+       "zh": "那么；因此；既然",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_Thursday",
+       "w": "Thursday",
+       "ph": "",
+       "zh": "星期四；如此",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_start",
+       "w": "start",
+       "ph": "/stat/",
+       "zh": "开始",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_rest",
+       "w": "rest",
+       "ph": "/rest/",
+       "zh": "休息；放松",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_usually",
+       "w": "usually",
+       "ph": "",
+       "zh": "通常地；take care of 爱护；照顾；经常地",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_Saturday",
+       "w": "Saturday",
+       "ph": "/'satadel/",
+       "zh": "星期六",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_Sunday",
+       "w": "Sunday",
+       "ph": "/'sAndel/",
+       "zh": "星期日",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_tooth",
+       "w": "tooth",
+       "ph": "",
+       "zh": "（复数",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_lesson",
+       "w": "lesson",
+       "ph": "/lesn/",
+       "zh": "课；一节课",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_evening",
+       "w": "evening",
+       "ph": "/irvnin/",
+       "zh": "晚上；傍晚",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_answer",
+       "w": "answer",
+       "ph": "/'ansa/",
+       "zh": "答复；回答",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_ping-pong",
+       "w": "ping-pong",
+       "ph": "/'pin ppn/",
+       "zh": "乒乓球",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_free",
+       "w": "free",
+       "ph": "/fri:/",
+       "zh": "没有安排活动的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_night",
+       "w": "night",
+       "ph": "/nait/",
+       "zh": "夜；夜晚",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU3_visit",
+       "w": "visit",
+       "ph": "/'vizit/",
+       "zh": "看望；拜访；参观；祖父；祖母；外祖父；外祖母",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "音乐是你最喜欢的科目吗？",
+       "en": "Is music your favourite subject?"
+      },
+      {
+       "zh": "我真的很喜欢唱歌。",
+       "en": "I really like singing."
+      },
+      {
+       "zh": "而且我也喜欢体育课。",
+       "en": "And I like PE too."
+      }
+     ]
+    },
+    {
+     "id": "U4",
+     "title": "Unit 4",
+     "words": [
+      {
+       "k": "pep5aU4_if",
+       "w": "if",
+       "ph": "/if/",
+       "zh": "如果；假若；倘若",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_habit",
+       "w": "habit",
+       "ph": "",
+       "zh": "习惯",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_show",
+       "w": "show",
+       "ph": "",
+       "zh": "（电视或广播）节目",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_phone",
+       "w": "phone",
+       "ph": "/faun/",
+       "zh": "电话；电话机",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_check",
+       "w": "check",
+       "ph": "/tfek/",
+       "zh": "查看；查明",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_weekend",
+       "w": "weekend",
+       "ph": "/wi:k'end/",
+       "zh": "周末",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_less",
+       "w": "less",
+       "ph": "/les/",
+       "zh": "（与不可数名词连用）",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_sometimes",
+       "w": "sometimes",
+       "ph": "/'samtaimz/",
+       "zh": "有时；较少的，更少的；间或",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_brush",
+       "w": "brush",
+       "ph": "/braj/",
+       "zh": "（用刷子）刷净",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_twice",
+       "w": "twice",
+       "ph": "/twais/",
+       "zh": "两次；两遍",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_hour",
+       "w": "hour",
+       "ph": "/'aua(r)/",
+       "zh": "小时",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_stay",
+       "w": "stay",
+       "ph": "/stei/",
+       "zh": "待；保持；继续是",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_flu",
+       "w": "flu",
+       "ph": "/flu/",
+       "zh": "流行性感冒；流感",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_else",
+       "w": "else",
+       "ph": "/els/",
+       "zh": "其他的；别的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU4_teeth",
+       "w": "teeth",
+       "ph": "",
+       "zh": "牙；齿",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "现在是流感季节。",
+       "en": "It's flu season now."
+      },
+      {
+       "zh": "他不得不待在家里。",
+       "en": "He has to stay at home."
+      },
+      {
+       "zh": "我们怎样才能保持健康？",
+       "en": "How can we stay healthy?"
+      },
+      {
+       "zh": "你应该去看医生。",
+       "en": "You should see a doctor."
+      },
+      {
+       "zh": "你不应该经常玩手机。",
+       "en": "You shouldn't play on a phone so often."
+      },
+      {
+       "zh": "我们去散散步吧。",
+       "en": "Let's take a walk."
+      }
+     ]
+    },
+    {
+     "id": "U5",
+     "title": "Unit 5",
+     "words": [
+      {
+       "k": "pep5aU5_hungry",
+       "w": "hungry",
+       "ph": "/hangri/",
+       "zh": "感到饿的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_beef",
+       "w": "beef",
+       "ph": "/biif/",
+       "zh": "牛肉",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_cream",
+       "w": "cream",
+       "ph": "/ais'krixm/",
+       "zh": "（一份）",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_little",
+       "w": "little",
+       "ph": "/litl/",
+       "zh": "少许；一点",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_dumpling",
+       "w": "dumpling",
+       "ph": "/'dampln/",
+       "zh": "饺子",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_tea",
+       "w": "tea",
+       "ph": "/tix/",
+       "zh": "茶叶；茶；茶水",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_exercise",
+       "w": "exercise",
+       "ph": "/eksasaiz/",
+       "zh": "锻炼；训练；操练；汉堡包；汉堡牛肉饼",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_Mrs",
+       "w": "Mrs",
+       "ph": "/mISIz/",
+       "zh": "（用于女子的姓氏",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_trip",
+       "w": "trip",
+       "ph": "/trip/",
+       "zh": "（尤指短程往返的）；或姓名前）太太，夫人 旅行，旅游，出行",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_coconut",
+       "w": "coconut",
+       "ph": "",
+       "zh": "椰子",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_interesting",
+       "w": "interesting",
+       "ph": "/'intrastin/",
+       "zh": "有趣的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_heavy",
+       "w": "heavy",
+       "ph": "",
+       "zh": "程度大的；严重的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_seed",
+       "w": "seed",
+       "ph": "/si:d/",
+       "zh": "种子；籽",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_pull",
+       "w": "pull",
+       "ph": "/pul/",
+       "zh": "拔出；抽出",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_stem",
+       "w": "stem",
+       "ph": "/stem/",
+       "zh": "（花草的）茎；雨伞；（花或叶的）梗，柄",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_root",
+       "w": "root",
+       "ph": "/rut/",
+       "zh": "根；根茎",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_worry",
+       "w": "worry",
+       "ph": "/'wAri/",
+       "zh": "担心；担忧",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_lotus",
+       "w": "lotus",
+       "ph": "/lautas/",
+       "zh": "莲属植物",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU5_Lake",
+       "w": "Lake",
+       "ph": "/leik/",
+       "zh": "湖；湖泊",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你想要一些鸡汤吗？",
+       "en": "Would you like some chicken soup?"
+      },
+      {
+       "zh": "蔬菜对你有好处。",
+       "en": "Vegetables are good for you."
+      },
+      {
+       "zh": "请给我一些冰淇淋好吗？",
+       "en": "Can I have some ice cream, please?"
+      },
+      {
+       "zh": "你想吃什么？",
+       "en": "What would you like to eat?"
+      },
+      {
+       "zh": "你想喝什么？",
+       "en": "What would you like to drink?"
+      }
+     ]
+    },
+    {
+     "id": "U6",
+     "title": "Unit 6",
+     "words": [
+      {
+       "k": "pep5aU6_hotel",
+       "w": "hotel",
+       "ph": "/hau'tel/",
+       "zh": "旅馆；旅社",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_close",
+       "w": "close",
+       "ph": "/klauz/",
+       "zh": "关；关闭；闭上",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_umbrella",
+       "w": "umbrella",
+       "ph": "/Am'brela/",
+       "zh": "伞",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_raincoat",
+       "w": "raincoat",
+       "ph": "/'reinkaut/",
+       "zh": "雨衣",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_fine",
+       "w": "fine",
+       "ph": "/fain/",
+       "zh": "晴朗的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_world",
+       "w": "world",
+       "ph": "",
+       "zh": "世界；地球；天下",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_fog",
+       "w": "fog",
+       "ph": "/fog/",
+       "zh": "雾",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_flood",
+       "w": "flood",
+       "ph": "/flad/",
+       "zh": "洪水；水灾",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_round",
+       "w": "round",
+       "ph": "/raund/",
+       "zh": "圆形的；环形的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_fire",
+       "w": "fire",
+       "ph": "",
+       "zh": "火；火灾",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_know",
+       "w": "know",
+       "ph": "/nau/",
+       "zh": "知道；了解",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_different",
+       "w": "different",
+       "ph": "/'difrant/",
+       "zh": "不同的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_before",
+       "w": "before",
+       "ph": "/bi'fo:(r)/",
+       "zh": "在....之前",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_hiking",
+       "w": "hiking",
+       "ph": "",
+       "zh": "徒步旅行",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_way",
+       "w": "way",
+       "ph": "/wel/",
+       "zh": "方法；手段；途径",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_bring",
+       "w": "bring",
+       "ph": "/brin/",
+       "zh": "带....到某处；方式；带来；取来",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_river",
+       "w": "river",
+       "ph": "/'riva(r)/",
+       "zh": "河；江",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_nature",
+       "w": "nature",
+       "ph": "/'neitfa(r)/",
+       "zh": "自然界；大自然",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_waterfall",
+       "w": "waterfall",
+       "ph": "/'woitafo:l/",
+       "zh": "瀑布",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_forest",
+       "w": "forest",
+       "ph": "/fprist/",
+       "zh": "森林；林区",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_famous",
+       "w": "famous",
+       "ph": "",
+       "zh": "著名的；出名的",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_mountain",
+       "w": "mountain",
+       "ph": "/'mauntan/",
+       "zh": "高山；山岳",
+       "type": "word"
+      },
+      {
+       "k": "pep5aU6_wind",
+       "w": "wind",
+       "ph": "/wind/",
+       "zh": "风；气流",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "那个湖真美啊！",
+       "en": "That lake is really lovely!"
+      },
+      {
+       "zh": "自然公园里有许多条河流。",
+       "en": "There are many rivers in the nature park."
+      },
+      {
+       "zh": "自然公园里有名山吗？",
+       "en": "Are there any famous mountains in the nature park?"
+      },
+      {
+       "zh": "我们明天就去游览一座。",
+       "en": "We'll visit one tomorrow."
+      },
+      {
+       "zh": "那里还有许多花。",
+       "en": "There are many flowers too."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "name": "五年级下册",
+   "tag": "5b",
+   "units": [
+    {
+     "id": "U1",
+     "title": "Unit 1",
+     "words": [
+      {
+       "k": "pep5bU1_must",
+       "w": "must",
+       "ph": "/mAst/",
+       "zh": "必须",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_sir",
+       "w": "sir",
+       "ph": "",
+       "zh": "先生",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_inside",
+       "w": "inside",
+       "ph": "/.in'said/",
+       "zh": "在...里",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_teach",
+       "w": "teach",
+       "ph": "/ti:tf/",
+       "zh": "教（课程）",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_scare",
+       "w": "scare",
+       "ph": "/skea(r)/",
+       "zh": "惊吓；使害怕",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_password",
+       "w": "password",
+       "ph": "",
+       "zh": "密码",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_Line",
+       "w": "Line",
+       "ph": "/lain/",
+       "zh": "队伍；行列；线条",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_recycle",
+       "w": "recycle",
+       "ph": "/ri:'saikl/",
+       "zh": "回收利用",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_wait",
+       "w": "wait",
+       "ph": "/weit/",
+       "zh": "等待；等候",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_guard",
+       "w": "guard",
+       "ph": "/ga:d/",
+       "zh": "门卫；看守",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_taxi",
+       "w": "taxi",
+       "ph": "/'taeksi/",
+       "zh": "出租汽车",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_stand",
+       "w": "stand",
+       "ph": "/staend/",
+       "zh": "站立；立",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_shout",
+       "w": "shout",
+       "ph": "",
+       "zh": "大声说；叫",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_smoke",
+       "w": "smoke",
+       "ph": "/smauk/",
+       "zh": "吸（烟）",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_direct",
+       "w": "direct",
+       "ph": "/da'rekt/",
+       "zh": "给（某人）",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_flash",
+       "w": "flash",
+       "ph": "/flaef/",
+       "zh": "闪光灯",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_open",
+       "w": "open",
+       "ph": "/aupan/",
+       "zh": "开放；打开",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_borrow",
+       "w": "borrow",
+       "ph": "/bprau/",
+       "zh": "借；借用",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_write",
+       "w": "write",
+       "ph": "/rat/",
+       "zh": "书写；写字",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU1_scientist",
+       "w": "scientist",
+       "ph": "/saiantist/",
+       "zh": "科学家；志愿者",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "不要到外面去。",
+       "en": "Don't go outside."
+      },
+      {
+       "zh": "我们可以摸这些动物吗？",
+       "en": "Can we touch the animals?"
+      },
+      {
+       "zh": "不要触摸动物。",
+       "en": "Don't touch the animals."
+      },
+      {
+       "zh": "乘车时必须把手放在车内。",
+       "en": "You must keep your hands inside the bus."
+      },
+      {
+       "zh": "在图书馆里我们应该保持安静。",
+       "en": "We should be quiet in the library."
+      },
+      {
+       "zh": "我们必须保持书本干净。",
+       "en": "We must keep the books clean."
+      }
+     ]
+    },
+    {
+     "id": "U2",
+     "title": "Unit 2",
+     "words": [
+      {
+       "k": "pep5bU2_city",
+       "w": "city",
+       "ph": "/'siti/",
+       "zh": "都市；城市",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_left",
+       "w": "left",
+       "ph": "/left/",
+       "zh": "向左；左边",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_Litter",
+       "w": "Litter",
+       "ph": "/lita(r)/",
+       "zh": "垃圾；废弃物",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_traffic",
+       "w": "traffic",
+       "ph": "/traefik/",
+       "zh": "交通",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_artist",
+       "w": "artist",
+       "ph": "/'a:tist/",
+       "zh": "艺术家；画家",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_return",
+       "w": "return",
+       "ph": "",
+       "zh": "归还；回去",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_Ms",
+       "w": "Ms",
+       "ph": "/mIz/",
+       "zh": "（用于女子的姓氏或；返回；姓名前，不指明婚否）女士",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_Live",
+       "w": "Live",
+       "ph": "/liv/",
+       "zh": "住；居住",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_along",
+       "w": "along",
+       "ph": "/a'lpn/",
+       "zh": "沿着；顺着",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_train",
+       "w": "train",
+       "ph": "/trein/",
+       "zh": "火车；列车",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_street",
+       "w": "street",
+       "ph": "/strit/",
+       "zh": "大街；街道",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_lost",
+       "w": "lost",
+       "ph": "/lpst/",
+       "zh": "迷路的；迷失的",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_station",
+       "w": "station",
+       "ph": "/steifn/",
+       "zh": "局；所；站",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_sign",
+       "w": "sign",
+       "ph": "/sain/",
+       "zh": "指示牌；标志",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_next",
+       "w": "next",
+       "ph": "/nekst/",
+       "zh": "紧邻；紧接着",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_note",
+       "w": "note",
+       "ph": "/naut/",
+       "zh": "笔记；便条",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_far",
+       "w": "far",
+       "ph": "/fa:(r)/",
+       "zh": "远的；较远的",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_foreign",
+       "w": "foreign",
+       "ph": "",
+       "zh": "外国的",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_cinema",
+       "w": "cinema",
+       "ph": "/'sinama/",
+       "zh": "电影院",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_visitor",
+       "w": "visitor",
+       "ph": "/'vizita(r)/",
+       "zh": "游客",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU2_between",
+       "w": "between",
+       "ph": "/br'twin/",
+       "zh": "在....中间；参观者；介于之间",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "您能帮帮我吗？",
+       "en": "Can you help me please?"
+      },
+      {
+       "zh": "这附近有书店吗？",
+       "en": "Is there a bookshop near here?"
+      },
+      {
+       "zh": "沿着这条街走。",
+       "en": "Walk along this street."
+      },
+      {
+       "zh": "到警察局向右转。",
+       "en": "Turn right at the police station."
+      },
+      {
+       "zh": "它离这里远吗？",
+       "en": "Is it far from here?"
+      }
+     ]
+    },
+    {
+     "id": "U3",
+     "title": "Unit 3",
+     "words": [
+      {
+       "k": "pep5bU3_ice",
+       "w": "ice",
+       "ph": "/ais/",
+       "zh": "冰；冰块；冰场",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_January",
+       "w": "January",
+       "ph": "",
+       "zh": "一月",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_Labour",
+       "w": "Labour",
+       "ph": "/'lerba(r)/",
+       "zh": "Day劳动节",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_February",
+       "w": "February",
+       "ph": "/februari/",
+       "zh": "二月",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_Dragon Boat Festival",
+       "w": "Dragon Boat Festival",
+       "ph": "/'draegan/",
+       "zh": "端午节",
+       "type": "phrase"
+      },
+      {
+       "k": "pep5bU3_skate",
+       "w": "skate",
+       "ph": "/skeit/",
+       "zh": "滑冰；溜冰；端午节",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_holiday",
+       "w": "holiday",
+       "ph": "",
+       "zh": "假期",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_Founding Day",
+       "w": "Founding Day",
+       "ph": "/faundm/",
+       "zh": "建党节",
+       "type": "phrase"
+      },
+      {
+       "k": "pep5bU3_March",
+       "w": "March",
+       "ph": "/ma:tf/",
+       "zh": "三月；Aprileipral/四月",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_May",
+       "w": "May",
+       "ph": "/mei/",
+       "zh": "五月",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_National Day",
+       "w": "National Day",
+       "ph": "/'naefnal/",
+       "zh": "国庆节",
+       "type": "phrase"
+      },
+      {
+       "k": "pep5bU3_June",
+       "w": "June",
+       "ph": "",
+       "zh": "六月",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_party",
+       "w": "party",
+       "ph": "/pa:ti/",
+       "zh": "联欢会；聚会 国庆节",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_celebrate",
+       "w": "celebrate",
+       "ph": "/'selrbreit/",
+       "zh": "庆祝；庆贺",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_hometown",
+       "w": "hometown",
+       "ph": "",
+       "zh": "家乡；故乡；十二月",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_Christmas",
+       "w": "Christmas",
+       "ph": "/krismas/",
+       "zh": "圣诞节",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_turkey",
+       "w": "turkey",
+       "ph": "",
+       "zh": "火鸡",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_common",
+       "w": "common",
+       "ph": "",
+       "zh": "共同的；共有的",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_July",
+       "w": "July",
+       "ph": "",
+       "zh": "七月",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_August",
+       "w": "August",
+       "ph": "/sigast/",
+       "zh": "八月",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_October",
+       "w": "October",
+       "ph": "/pk'tauba(r)/",
+       "zh": "十月",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_special",
+       "w": "special",
+       "ph": "/'spejl/",
+       "zh": "特别的；特殊的；十一月",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_wild",
+       "w": "wild",
+       "ph": "/waild/",
+       "zh": "野生的；自然",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_country",
+       "w": "country",
+       "ph": "",
+       "zh": "国；国家",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_sit",
+       "w": "sit",
+       "ph": "/sit/",
+       "zh": "坐 生长的",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_beside",
+       "w": "beside",
+       "ph": "/br'said/",
+       "zh": "在旁边",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_west",
+       "w": "west",
+       "ph": "/west/",
+       "zh": "西；西方",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_cup",
+       "w": "cup",
+       "ph": "/kAp/",
+       "zh": "一杯（的量）；杯子",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_could",
+       "w": "could",
+       "ph": "/kud/",
+       "zh": "（表示可能性）；可以，可能",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_sunshine",
+       "w": "sunshine",
+       "ph": "/'sanfain/",
+       "zh": "阳光",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_catch",
+       "w": "catch",
+       "ph": "/kaet/",
+       "zh": "/捕捉；接住",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_island",
+       "w": "island",
+       "ph": "/ailand/",
+       "zh": "岛；岛屿",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_travel",
+       "w": "travel",
+       "ph": "/'traevl/",
+       "zh": "旅行；长途行走",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU3_hurt",
+       "w": "hurt",
+       "ph": "",
+       "zh": "对....有不良影响；从一处到另一处 （使）疼痛，受伤",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "天气很好。",
+       "en": "The weather is nice."
+      },
+      {
+       "zh": "我经常和爸爸在公园里放风筝。",
+       "en": "I often fly a kite with my father in the park."
+      },
+      {
+       "zh": "我喜欢在海里游泳。",
+       "en": "I enjoy swimming in the sea."
+      },
+      {
+       "zh": "加拿大经常下雪。",
+       "en": "It snows a lot in Canada."
+      },
+      {
+       "zh": "在一月和二月，我经常在湖上滑冰。",
+       "en": "In January and February, I often skate on the lake."
+      },
+      {
+       "zh": "真有趣！",
+       "en": "That's interesting!"
+      }
+     ]
+    },
+    {
+     "id": "U4",
+     "title": "Unit 4",
+     "words": [
+      {
+       "k": "pep5bU4_its",
+       "w": "its",
+       "ph": "/its/",
+       "zh": "它的",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_beach",
+       "w": "beach",
+       "ph": "/bi:t/",
+       "zh": "海滩；沙滩",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_desert",
+       "w": "desert",
+       "ph": "/dezat/",
+       "zh": "沙漠；荒漠",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_grassland",
+       "w": "grassland",
+       "ph": "/'gra:slaend/",
+       "zh": "草原；草地",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_kangaroo",
+       "w": "kangaroo",
+       "ph": "/,kaenga'ru:/",
+       "zh": "袋鼠",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_koala",
+       "w": "koala",
+       "ph": "/kau'aila/",
+       "zh": "考拉",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_wish",
+       "w": "wish",
+       "ph": "/wi/",
+       "zh": "希望（做某事）",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_high",
+       "w": "high",
+       "ph": "/hal/",
+       "zh": "高的",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_middle",
+       "w": "middle",
+       "ph": "",
+       "zh": "中间；中央 自然环境",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_painting",
+       "w": "painting",
+       "ph": "/'peintin/",
+       "zh": "油画；绘画",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_ride",
+       "w": "ride",
+       "ph": "/raid/",
+       "zh": "骑；驾驶",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_finally",
+       "w": "finally",
+       "ph": "/fainali/",
+       "zh": "（用于列举）",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_camel",
+       "w": "camel",
+       "ph": "",
+       "zh": "骆驼 最后；终于",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_even",
+       "w": "even",
+       "ph": "/i:vn/",
+       "zh": "（强调出乎意料）",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_Confucius",
+       "w": "Confucius",
+       "ph": "/kan'fju:fas/",
+       "zh": "孔子",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_Beijingopera",
+       "w": "Beijingopera",
+       "ph": "/ppra/",
+       "zh": "京剧",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_Mount",
+       "w": "Mount",
+       "ph": "/maunt/",
+       "zh": "Taishan泰山",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_internet",
+       "w": "internet",
+       "ph": "/intanet/",
+       "zh": "互联网",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_India",
+       "w": "India",
+       "ph": "/'ndia/",
+       "zh": "印度",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU4_Italy",
+       "w": "Italy",
+       "ph": "/'tali/",
+       "zh": "意大利",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "四川以大熊猫闻名。",
+       "en": "Sichuan is famous for its pandas."
+      },
+      {
+       "zh": "云南有美丽的森林。",
+       "en": "Yunnan has beautiful forests."
+      },
+      {
+       "zh": "滇池非常有名。",
+       "en": "Dianchi Lake is very famous."
+      },
+      {
+       "zh": "今年我特别想去意大利。",
+       "en": "I really want to go to Italy this year."
+      },
+      {
+       "zh": "那里丰富多彩，还有许多有趣的节日。",
+       "en": "It's so colourful, and there are many interesting festivals."
+      }
+     ]
+    },
+    {
+     "id": "U5",
+     "title": "Unit 5",
+     "words": [
+      {
+       "k": "pep5bU5_tip",
+       "w": "tip",
+       "ph": "/tip/",
+       "zh": "实用的提示；指点",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU5_pyramid",
+       "w": "pyramid",
+       "ph": "",
+       "zh": "（古埃及的）",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU5_health",
+       "w": "health",
+       "ph": "/helo/",
+       "zh": "健康",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU5_carry",
+       "w": "carry",
+       "ph": "/kaeri/",
+       "zh": "运送；承载",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU5_suggest",
+       "w": "suggest",
+       "ph": "",
+       "zh": "建议；提议",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU5_everyday",
+       "w": "everyday",
+       "ph": "/'evridel/",
+       "zh": "每天的；日常的",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU5_early",
+       "w": "early",
+       "ph": "",
+       "zh": "早到的；提前的",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU5_bike",
+       "w": "bike",
+       "ph": "/baik/",
+       "zh": "自行车；脚踏车",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU5_plane",
+       "w": "plane",
+       "ph": "/plen/",
+       "zh": "飞机",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU5_ship",
+       "w": "ship",
+       "ph": "",
+       "zh": "（大）船；舰",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你今天来得很早。",
+       "en": "You're early today."
+      },
+      {
+       "zh": "我通常骑自行车去。",
+       "en": "I usually go by bike."
+      },
+      {
+       "zh": "我坐公共汽车去。",
+       "en": "I go by bus."
+      },
+      {
+       "zh": "我步行去。",
+       "en": "I go on foot."
+      }
+     ]
+    },
+    {
+     "id": "U6",
+     "title": "Unit 6",
+     "words": [
+      {
+       "k": "pep5bU6_seafood",
+       "w": "seafood",
+       "ph": "/'sifud/",
+       "zh": "海鲜",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_Britain",
+       "w": "Britain",
+       "ph": "",
+       "zh": "不列颠（包括",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_maybe",
+       "w": "maybe",
+       "ph": "/merbi/",
+       "zh": "（不确定）大概；英格兰、苏格兰及威尔士）；或许，可能",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_Cairo",
+       "w": "Cairo",
+       "ph": "/kaiarau/",
+       "zh": "开罗（埃及",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_join",
+       "w": "join",
+       "ph": "/do/",
+       "zh": "参与；加入",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_hill",
+       "w": "hill",
+       "ph": "/hil/",
+       "zh": "山丘；小山",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_Hawaii",
+       "w": "Hawaii",
+       "ph": "/ha'wali:/",
+       "zh": "夏威夷",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_explore",
+       "w": "explore",
+       "ph": "/ik'splo:(r)/",
+       "zh": "探索",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_culture",
+       "w": "culture",
+       "ph": "/kaltfa(r)/",
+       "zh": "文化；文明",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_hotpot",
+       "w": "hotpot",
+       "ph": "/ppt/",
+       "zh": "火锅",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_tour",
+       "w": "tour",
+       "ph": "/tua(r)/",
+       "zh": "旅行；旅游；地铁",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_local",
+       "w": "local",
+       "ph": "/laukl/",
+       "zh": "当地的；本地的",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_history",
+       "w": "history",
+       "ph": "",
+       "zh": "历史",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_foot",
+       "w": "foot",
+       "ph": "/fut/",
+       "zh": "（复数",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_plan",
+       "w": "plan",
+       "ph": "/plaen/",
+       "zh": "计划；打算",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_app",
+       "w": "app",
+       "ph": "/aep/",
+       "zh": "应用软件",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_information",
+       "w": "information",
+       "ph": "/,infa'meifn/",
+       "zh": "信息",
+       "type": "word"
+      },
+      {
+       "k": "pep5bU6_blog",
+       "w": "blog",
+       "ph": "/blpg/",
+       "zh": "博客",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "迈克什么时候去黄山？",
+       "en": "When is Mike going to Mount Huangshan?"
+      },
+      {
+       "zh": "在六月。",
+       "en": "In June."
+      },
+      {
+       "zh": "在网上我什么都能看到。",
+       "en": "I can see everything on the internet."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 7,
+   "name": "六年级上册",
+   "tag": "6a",
+   "units": [
+    {
+     "id": "U1",
+     "title": "Unit 1",
+     "words": [
+      {
+       "k": "pep6aU1_airport",
+       "w": "airport",
+       "ph": "/eapo:t/",
+       "zh": "机场",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_was",
+       "w": "was",
+       "ph": "/waz/",
+       "zh": "（ 的第一和第三人称；单数过去式）；新西兰",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_climb",
+       "w": "climb",
+       "ph": "/klaim/",
+       "zh": "攀登；爬；千米；公里",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_Paris",
+       "w": "Paris",
+       "ph": "/'paeris/",
+       "zh": "巴黎",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_Eiffel",
+       "w": "Eiffel",
+       "ph": "/aifal/",
+       "zh": "Tower埃菲尔铁塔",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_send",
+       "w": "send",
+       "ph": "/send/",
+       "zh": "邮寄；发送",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_thousand",
+       "w": "thousand",
+       "ph": "",
+       "zh": "一千",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_clay",
+       "w": "clay",
+       "ph": "/klei/",
+       "zh": "黏土；陶土",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_see",
+       "w": "see",
+       "ph": "/si:/",
+       "zh": "（过去式；the Red Army 红军；看见",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_village",
+       "w": "village",
+       "ph": "",
+       "zh": "村庄；村镇",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_eat",
+       "w": "eat",
+       "ph": "/i:t/",
+       "zh": "（过去式",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_ate",
+       "w": "ate",
+       "ph": "/et/",
+       "zh": "）吃",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_paste",
+       "w": "paste",
+       "ph": "/peist/",
+       "zh": "粘贴",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_dry",
+       "w": "dry",
+       "ph": "/dral/",
+       "zh": "千的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_view",
+       "w": "view",
+       "ph": "/vju:/",
+       "zh": "景色",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_bamboo",
+       "w": "bamboo",
+       "ph": "/.baem'bu:/",
+       "zh": "竹；竹子",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_pumpkin",
+       "w": "pumpkin",
+       "ph": "/'pampkin/",
+       "zh": "南瓜",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_run",
+       "w": "run",
+       "ph": "/ran/",
+       "zh": "（过去式",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_go",
+       "w": "go",
+       "ph": "",
+       "zh": "去；走（过去式 went）",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU1_Terracotta Warriors",
+       "w": "Terracotta Warriors",
+       "ph": "",
+       "zh": "兵马俑",
+       "type": "phrase"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你周末过得怎么样？",
+       "en": "How was your weekend?"
+      },
+      {
+       "zh": "我去爬了长城。",
+       "en": "I climbed the Great Wall."
+      },
+      {
+       "zh": "长城太壮观了。",
+       "en": "The Great Wall is amazing."
+      },
+      {
+       "zh": "你呢？",
+       "en": "And you?"
+      }
+     ]
+    },
+    {
+     "id": "U2",
+     "title": "Unit 2",
+     "words": [
+      {
+       "k": "pep6aU2_dress",
+       "w": "dress",
+       "ph": "/dres/",
+       "zh": "穿衣服",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_take",
+       "w": "take",
+       "ph": "/teik/",
+       "zh": "（过去式",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_as",
+       "w": "as",
+       "ph": "/aez/",
+       "zh": "作为",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_race",
+       "w": "race",
+       "ph": "/reis/",
+       "zh": "赛跑；速度竞赛",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_cheer",
+       "w": "cheer",
+       "ph": "/tia(r)/",
+       "zh": "欢呼；加油",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_fair",
+       "w": "fair",
+       "ph": "/fea(r)/",
+       "zh": "书市",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_writer",
+       "w": "writer",
+       "ph": "",
+       "zh": "作家；作者",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_yesterday",
+       "w": "yesterday",
+       "ph": "",
+       "zh": "昨天 难过的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_notice",
+       "w": "notice",
+       "ph": "/nautis/",
+       "zh": "通知",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_glass",
+       "w": "glass",
+       "ph": "/gla:s/",
+       "zh": "一杯（的量）",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_Later",
+       "w": "Later",
+       "ph": "",
+       "zh": "随后；后来",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_judge",
+       "w": "judge",
+       "ph": "",
+       "zh": "裁判",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_exciting",
+       "w": "exciting",
+       "ph": "/ik'saitin/",
+       "zh": "令人激动的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_restaurant",
+       "w": "restaurant",
+       "ph": "",
+       "zh": "餐馆；餐厅",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_ran",
+       "w": "ran",
+       "ph": "",
+       "zh": "跑；奔跑（run 的过去式）",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_read",
+       "w": "read",
+       "ph": "",
+       "zh": "阅读（过去式仍为 read）",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_took",
+       "w": "took",
+       "ph": "",
+       "zh": "（take 的过去式）做（某个动作；和名词连用代替某个动词）",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU2_count down",
+       "w": "count down",
+       "ph": "",
+       "zh": "倒计时",
+       "type": "phrase"
+      },
+      {
+       "k": "pep6aU2_gala",
+       "w": "gala",
+       "ph": "",
+       "zh": "演出；庆典",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "我和家人度过了非常愉快的一天。",
+       "en": "My family and I had a really nice day."
+      },
+      {
+       "zh": "我姑姑一家来看我们了。",
+       "en": "My aunt's family visited us."
+      },
+      {
+       "zh": "我们一起品尝了月饼和水果。",
+       "en": "We enjoyed some mooncakes and fruit."
+      },
+      {
+       "zh": "爷爷给我们讲了关于这个节日的故事。",
+       "en": "Grandpa told us some stories about the festival."
+      },
+      {
+       "zh": "明年我能和你们一起过吗？",
+       "en": "Can I join you next year?"
+      },
+      {
+       "zh": "你也可以来和我们一起过春节。",
+       "en": "You can also join us for the Spring Festival."
+      }
+     ]
+    },
+    {
+     "id": "U3",
+     "title": "Unit 3",
+     "words": [
+      {
+       "k": "pep6aU3_cough",
+       "w": "cough",
+       "ph": "/kvf/",
+       "zh": "咳嗽",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_discuss",
+       "w": "discuss",
+       "ph": "/di'skas/",
+       "zh": "讨论；商量",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_make",
+       "w": "make",
+       "ph": "/meik/",
+       "zh": "（过去式",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_cry",
+       "w": "cry",
+       "ph": "/kral/",
+       "zh": "哭；哭泣",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_meid",
+       "w": "meid",
+       "ph": "",
+       "zh": "a'naoa(r)/ 另",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_sing",
+       "w": "sing",
+       "ph": "/sin/",
+       "zh": "（过去式",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_sang",
+       "w": "sang",
+       "ph": "/san/",
+       "zh": "） 不同的（人或事物）",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_call",
+       "w": "call",
+       "ph": "/ko:l/",
+       "zh": "（给..）打电话",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_wear",
+       "w": "wear",
+       "ph": "/wea(r)/",
+       "zh": "(过去式",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_email",
+       "w": "email",
+       "ph": "",
+       "zh": "电子邮件",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_unhappy",
+       "w": "unhappy",
+       "ph": "/An'haepi/",
+       "zh": "不快乐的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_wake",
+       "w": "wake",
+       "ph": "/weik/",
+       "zh": "（过去式 玻璃",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_waok",
+       "w": "waok",
+       "ph": "",
+       "zh": "mel/也许；可能",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_add",
+       "w": "add",
+       "ph": "/aed/",
+       "zh": "补充说；增加",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_video",
+       "w": "video",
+       "ph": "/'vidiau/",
+       "zh": "视频；录像",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_begin",
+       "w": "begin",
+       "ph": "/br'gin/",
+       "zh": "（过去式",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_better",
+       "w": "better",
+       "ph": "",
+       "zh": "舒畅些的；）开始 （病势）好转的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_win",
+       "w": "win",
+       "ph": "/win/",
+       "zh": "（过去式；获胜",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_winner",
+       "w": "winner",
+       "ph": "/'wina(r)/",
+       "zh": "获胜的人",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_cold",
+       "w": "cold",
+       "ph": "/kauld/",
+       "zh": "感冒",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_ill",
+       "w": "ill",
+       "ph": "/il/",
+       "zh": "不舒服；有病 显微镜",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_head",
+       "w": "head",
+       "ph": "/hed/",
+       "zh": "头；头部",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_runny nose",
+       "w": "runny nose",
+       "ph": "/'rani/",
+       "zh": "流鼻涕 save up 揽钱",
+       "type": "phrase"
+      },
+      {
+       "k": "pep6aU3_soon",
+       "w": "soon",
+       "ph": "/su:n/",
+       "zh": "很快；马上",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_fever",
+       "w": "fever",
+       "ph": "/fi:va(r)/",
+       "zh": "发烧；发热",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU3_stay up",
+       "w": "stay up",
+       "ph": "",
+       "zh": "熬夜",
+       "type": "phrase"
+      },
+      {
+       "k": "pep6aU3_diet",
+       "w": "diet",
+       "ph": "",
+       "zh": "日常饮食",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "我得了重感冒。",
+       "en": "I have a bad cold."
+      },
+      {
+       "zh": "你感觉怎么样？",
+       "en": "How do you feel?"
+      },
+      {
+       "zh": "我头疼，还流鼻涕。",
+       "en": "My head hurts and I have a runny nose."
+      },
+      {
+       "zh": "也许你应该去看看医生。",
+       "en": "Maybe you should see a doctor."
+      },
+      {
+       "zh": "我明天要去科技馆。",
+       "en": "I'm going to the science museum tomorrow."
+      },
+      {
+       "zh": "你也来吗？",
+       "en": "Are you coming?"
+      }
+     ]
+    },
+    {
+     "id": "U4",
+     "title": "Unit 4",
+     "words": [
+      {
+       "k": "pep6aU4_maney",
+       "w": "maney",
+       "ph": "/'mani/",
+       "zh": "钱；（或队）；成功者",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_pocket",
+       "w": "pocket",
+       "ph": "/'ppkit/",
+       "zh": "money零花钱",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_ever",
+       "w": "ever",
+       "ph": "/'eva(r)/",
+       "zh": "（进行比较时",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_schoolbag",
+       "w": "schoolbag",
+       "ph": "/'sku:lbaeg/",
+       "zh": "书包；用于加强语气）以往任何时候",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_goods",
+       "w": "goods",
+       "ph": "/gudz/",
+       "zh": "商品",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_drink",
+       "w": "drink",
+       "ph": "/drink/",
+       "zh": "饮料",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_service",
+       "w": "service",
+       "ph": "",
+       "zh": "服务",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_haircut",
+       "w": "haircut",
+       "ph": "/heakat/",
+       "zh": "理发；发型",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_Lucky",
+       "w": "Lucky",
+       "ph": "",
+       "zh": "幸运的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_sale",
+       "w": "sale",
+       "ph": "/seil/",
+       "zh": "特价销售；出售",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_ticket",
+       "w": "ticket",
+       "ph": "/'tikit/",
+       "zh": "票",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_manage",
+       "w": "manage",
+       "ph": "/'maenicts/",
+       "zh": "管理",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_Snlicuit",
+       "w": "Snlicuit",
+       "ph": "/difikalt/",
+       "zh": "因难的 中国航天员",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_Soll",
+       "w": "Soll",
+       "ph": "/sel/",
+       "zh": "出售；售卖",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_jor",
+       "w": "jor",
+       "ph": "",
+       "zh": "罐子",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_Daif",
+       "w": "Daif",
+       "ph": "/ha:f/",
+       "zh": "一半",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU4_example",
+       "w": "example",
+       "ph": "/ig'zaimpl/",
+       "zh": "伺如",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你打算怎么花这笔钱？",
+       "en": "How are you going to spend it?"
+      },
+      {
+       "zh": "也许你可以买几本关于动物的书。",
+       "en": "Maybe you can buy some animal books."
+      },
+      {
+       "zh": "它们很有趣。",
+       "en": "They're interesting."
+      },
+      {
+       "zh": "我还应该买冰淇淋吗？",
+       "en": "Should I also buy some ice cream?"
+      },
+      {
+       "zh": "马特有多少零花钱？",
+       "en": "How much pocket money does Matt have?"
+      }
+     ]
+    },
+    {
+     "id": "U5",
+     "title": "Unit 5",
+     "words": [
+      {
+       "k": "pep6aU5_cloth",
+       "w": "cloth",
+       "ph": "/klbo/",
+       "zh": "（一块）布；尔物",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_toothpaste",
+       "w": "toothpaste",
+       "ph": "",
+       "zh": "牙膏",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_question",
+       "w": "question",
+       "ph": "",
+       "zh": "问题",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_sunset",
+       "w": "sunset",
+       "ph": "/'sanset/",
+       "zh": "日落",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_time",
+       "w": "time",
+       "ph": "/taim/",
+       "zh": "次；回",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_Mars",
+       "w": "Mars",
+       "ph": "/ma:z/",
+       "zh": "火星",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_planet",
+       "w": "planet",
+       "ph": "/'plenit/",
+       "zh": "行星",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_earth",
+       "w": "earth",
+       "ph": "",
+       "zh": "( ) 地球",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_sky",
+       "w": "sky",
+       "ph": "/skal/",
+       "zh": "天；天空",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_daytime",
+       "w": "daytime",
+       "ph": "/'deitaim/",
+       "zh": "白天",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_cloud",
+       "w": "cloud",
+       "ph": "/klaud/",
+       "zh": "云",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_star",
+       "w": "star",
+       "ph": "/sta:(r)/",
+       "zh": "恒星；星",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_space",
+       "w": "space",
+       "ph": "/speis/",
+       "zh": "太空；空间",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_ocean",
+       "w": "ocean",
+       "ph": "/aofn/",
+       "zh": "大海；海洋",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_satellite",
+       "w": "satellite",
+       "ph": "/'saetalait/",
+       "zh": "人造卫星",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_soil",
+       "w": "soil",
+       "ph": "/soll/",
+       "zh": "土壤",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_few",
+       "w": "few",
+       "ph": "/fju:/",
+       "zh": "（比较级",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_alien",
+       "w": "alien",
+       "ph": "/'eilian/",
+       "zh": "外星生物",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_sunrise",
+       "w": "sunrise",
+       "ph": "/'sanraiz/",
+       "zh": "日出",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_change",
+       "w": "change",
+       "ph": "",
+       "zh": "（使）不同",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_rover",
+       "w": "rover",
+       "ph": "/rauva(r)/",
+       "zh": "探测器 改变",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_into",
+       "w": "into",
+       "ph": "/inte/",
+       "zh": "朝；进入",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_telescope",
+       "w": "telescope",
+       "ph": "/'teliskaup/",
+       "zh": "望远镜",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_spaceship",
+       "w": "spaceship",
+       "ph": "/'speisjip/",
+       "zh": "宇宙飞船",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_difference",
+       "w": "difference",
+       "ph": "/'difrans/",
+       "zh": "差别",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU5_moon",
+       "w": "moon",
+       "ph": "",
+       "zh": "月球；月亮",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "你在天空中能看到什么？",
+       "en": "What can you see in the sky?"
+      },
+      {
+       "zh": "我们能看到太阳和云朵。",
+       "en": "We can see the Sun and the clouds."
+      },
+      {
+       "zh": "我们还能看到小鸟和飞机。",
+       "en": "We can also see birds and planes."
+      },
+      {
+       "zh": "但是从外太空我们能看到什么呢？",
+       "en": "But what can we see from outer space?"
+      },
+      {
+       "zh": "我们来看一些空间站拍摄的照片吧。",
+       "en": "Let's look at some photos from a space station."
+      }
+     ]
+    },
+    {
+     "id": "U6",
+     "title": "Unit 6",
+     "words": [
+      {
+       "k": "pep6aU6_power",
+       "w": "power",
+       "ph": "/'paua(r)/",
+       "zh": "能；能量",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_electriclty",
+       "w": "electriclty",
+       "ph": "/i,lek'trisati/",
+       "zh": "电",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_solar",
+       "w": "solar",
+       "ph": "/'saula(r)/",
+       "zh": "太阳的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_type",
+       "w": "type",
+       "ph": "/tap/",
+       "zh": "类型；种类",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_energy",
+       "w": "energy",
+       "ph": "/'enadsi/",
+       "zh": "能源",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_source",
+       "w": "source",
+       "ph": "/so:s/",
+       "zh": "来源",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_Light",
+       "w": "Light",
+       "ph": "/lait/",
+       "zh": "照亮",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_outer space",
+       "w": "outer space",
+       "ph": "/'auta(r)/",
+       "zh": "外层空间",
+       "type": "phrase"
+      },
+      {
+       "k": "pep6aU6_heat",
+       "w": "heat",
+       "ph": "/hit/",
+       "zh": "加热；（使）变暖；外太空；热量；space station 空间站",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_cool",
+       "w": "cool",
+       "ph": "/ku:L/",
+       "zh": "（使）变凉，冷却",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_run",
+       "w": "run",
+       "ph": "/ran/",
+       "zh": "使运行",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_marble",
+       "w": "marble",
+       "ph": "/ma:bl/",
+       "zh": "（玻璃）弹子",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_resource",
+       "w": "resource",
+       "ph": "/ri'so:s/",
+       "zh": "资源",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_quick",
+       "w": "quick",
+       "ph": "/kwik/",
+       "zh": "迅速的；快的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_shower",
+       "w": "shower",
+       "ph": "",
+       "zh": "淋浴",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_astronaut",
+       "w": "astronaut",
+       "ph": "/aestrano:t/",
+       "zh": "宇航员；n航天员；拔掉·的电源插头",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_month",
+       "w": "month",
+       "ph": "/mano/",
+       "zh": "月；月份 不同(之处)",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_reduce",
+       "w": "reduce",
+       "ph": "/ri'dju:s/",
+       "zh": "减少",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_market",
+       "w": "market",
+       "ph": "/'ma:kt/",
+       "zh": "集市；市场",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_bottle",
+       "w": "bottle",
+       "ph": "",
+       "zh": "瓶子",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_top",
+       "w": "top",
+       "ph": "/tpp/",
+       "zh": "（位置、级别或程度）",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_drive",
+       "w": "drive",
+       "ph": "/draiv/",
+       "zh": "驾驳；开车 最高的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_useful",
+       "w": "useful",
+       "ph": "",
+       "zh": "有用的；有益的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_reuse",
+       "w": "reuse",
+       "ph": "/.ri:ju:z/",
+       "zh": "再次使用",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_dirty",
+       "w": "dirty",
+       "ph": "/'da:ti/",
+       "zh": "脏的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_own",
+       "w": "own",
+       "ph": "/eun/",
+       "zh": "自己的",
+       "type": "word"
+      },
+      {
+       "k": "pep6aU6_side",
+       "w": "side",
+       "ph": "/said/",
+       "zh": "一面；一边",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "zh": "我们每天都要用水。",
+       "en": "We use water every day."
+      },
+      {
+       "zh": "我们去多了解一些水力吧。",
+       "en": "Let's find out more about water power."
+      },
+      {
+       "zh": "我们也能从大海里获得能量。",
+       "en": "We can get power from the sea too."
+      },
+      {
+       "zh": "我们怎样用水来产生能量呢？",
+       "en": "How do we make power from water?"
+      },
+      {
+       "zh": "我们去图书馆吧。",
+       "en": "Let's go to the library."
+      },
+      {
+       "zh": "我们可以一起研究。",
+       "en": "We can work on it together."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
