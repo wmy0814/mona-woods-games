@@ -1,0 +1,7926 @@
+{
+ "book": "nce1",
+ "stages": [
+  {
+   "id": 1,
+   "name": "阶段一 · 入门 L1-50",
+   "units": [
+    {
+     "id": "L1",
+     "title": "L1-2",
+     "words": [
+      {
+       "k": "L1_excuse",
+       "w": "excuse",
+       "ph": "/ɪksˈkjuːz/",
+       "pos": "v.",
+       "zh": "原谅",
+       "type": "word"
+      },
+      {
+       "k": "L1_me",
+       "w": "me",
+       "ph": "/miː/",
+       "pos": "pron.",
+       "zh": "我（宾格）",
+       "type": "word"
+      },
+      {
+       "k": "L1_yes",
+       "w": "yes",
+       "ph": "/jes/",
+       "pos": "adv.",
+       "zh": "是的",
+       "type": "word"
+      },
+      {
+       "k": "L1_is",
+       "w": "is",
+       "ph": "/ɪz/",
+       "pos": "v.",
+       "zh": "be 动词现在时第三人称单数",
+       "type": "word"
+      },
+      {
+       "k": "L1_this",
+       "w": "this",
+       "ph": "/ðɪs/",
+       "pos": "pron.",
+       "zh": "这",
+       "type": "word"
+      },
+      {
+       "k": "L1_your",
+       "w": "your",
+       "ph": "/jɔː/",
+       "pos": "adj.",
+       "zh": "你的，你们的",
+       "type": "word"
+      },
+      {
+       "k": "L1_handbag",
+       "w": "handbag",
+       "ph": "/ˈhændbæɡ/",
+       "pos": "n.",
+       "zh": "女用）手提包",
+       "type": "word"
+      },
+      {
+       "k": "L1_pardon",
+       "w": "pardon",
+       "ph": "/ˈpɑːdn/",
+       "pos": "int.",
+       "zh": "原谅，请再说一遍",
+       "type": "word"
+      },
+      {
+       "k": "L1_it",
+       "w": "it",
+       "ph": "/ɪt/",
+       "pos": "pron.",
+       "zh": "它 (可以代替物体,时间,天气)",
+       "type": "word"
+      },
+      {
+       "k": "L1_thank you",
+       "w": "thank you",
+       "ph": "/ˈθæŋk-juː/",
+       "pos": "",
+       "zh": "感谢你（们）",
+       "type": "phrase"
+      },
+      {
+       "k": "L1_very much",
+       "w": "very much",
+       "ph": "/ˈveri-mʌtʃ/",
+       "pos": "",
+       "zh": "非常地",
+       "type": "phrase"
+      },
+      {
+       "k": "L1_pen",
+       "w": "pen",
+       "ph": "/pen/",
+       "pos": "n.",
+       "zh": "钢笔",
+       "type": "word"
+      },
+      {
+       "k": "L1_pencil",
+       "w": "pencil",
+       "ph": "/ˈpensl/",
+       "pos": "n.",
+       "zh": "铅笔",
+       "type": "word"
+      },
+      {
+       "k": "L1_book",
+       "w": "book",
+       "ph": "/bʊk/",
+       "pos": "n.",
+       "zh": "书",
+       "type": "word"
+      },
+      {
+       "k": "L1_watch",
+       "w": "watch",
+       "ph": "/wɒtʃ/",
+       "pos": "n.",
+       "zh": "手表",
+       "type": "word"
+      },
+      {
+       "k": "L1_coat",
+       "w": "coat",
+       "ph": "/kəʊt/",
+       "pos": "n.",
+       "zh": "上衣，外衣",
+       "type": "word"
+      },
+      {
+       "k": "L1_dress",
+       "w": "dress",
+       "ph": "/dres/",
+       "pos": "n.",
+       "zh": "连衣裙",
+       "type": "word"
+      },
+      {
+       "k": "L1_skirt",
+       "w": "skirt",
+       "ph": "/skɜːt/",
+       "pos": "n.",
+       "zh": "裙子 (半身裙)",
+       "type": "word"
+      },
+      {
+       "k": "L1_shirt",
+       "w": "shirt",
+       "ph": "/ʃɜːt/",
+       "pos": "n.",
+       "zh": "衬衣 (男式) T-",
+       "type": "word"
+      },
+      {
+       "k": "L1_car",
+       "w": "car",
+       "ph": "/kɑː/",
+       "pos": "n.",
+       "zh": "小汽车",
+       "type": "word"
+      },
+      {
+       "k": "L1_house",
+       "w": "house",
+       "ph": "/haʊs/",
+       "pos": "n.",
+       "zh": "房子 (指大房子)",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L3",
+     "title": "L3-4",
+     "words": [
+      {
+       "k": "L3_umbrella",
+       "w": "umbrella",
+       "ph": "/ʌmˈbrelə/",
+       "pos": "n.",
+       "zh": "伞",
+       "type": "word"
+      },
+      {
+       "k": "L3_please",
+       "w": "please",
+       "ph": "/pliːz/",
+       "pos": "int.",
+       "zh": "请",
+       "type": "word"
+      },
+      {
+       "k": "L3_here",
+       "w": "here",
+       "ph": "/hɪə/",
+       "pos": "adv.",
+       "zh": "这里",
+       "type": "word"
+      },
+      {
+       "k": "L3_my",
+       "w": "my",
+       "ph": "/maɪ/",
+       "pos": "adj.",
+       "zh": "我的",
+       "type": "word"
+      },
+      {
+       "k": "L3_ticket",
+       "w": "ticket",
+       "ph": "/ˈtɪkɪt/",
+       "pos": "n.",
+       "zh": "票",
+       "type": "word"
+      },
+      {
+       "k": "L3_number",
+       "w": "number",
+       "ph": "/ˈnʌmbə/",
+       "pos": "n.",
+       "zh": "号码",
+       "type": "word"
+      },
+      {
+       "k": "L3_five",
+       "w": "five",
+       "ph": "/faɪv/",
+       "pos": "num.",
+       "zh": "五",
+       "type": "word"
+      },
+      {
+       "k": "L3_sorry",
+       "w": "sorry",
+       "ph": "/ˈsɒri/",
+       "pos": "adj.",
+       "zh": "对不起的",
+       "type": "word"
+      },
+      {
+       "k": "L3_sir",
+       "w": "sir",
+       "ph": "/sɜː/",
+       "pos": "n.",
+       "zh": "先生",
+       "type": "word"
+      },
+      {
+       "k": "L3_cloakroom",
+       "w": "cloakroom",
+       "ph": "/ˈkləʊkruːm/",
+       "pos": "n.",
+       "zh": "衣帽存放处",
+       "type": "word"
+      },
+      {
+       "k": "L3_suit",
+       "w": "suit",
+       "ph": "/suːt/",
+       "pos": "n.",
+       "zh": "一套衣服",
+       "type": "word"
+      },
+      {
+       "k": "L3_school",
+       "w": "school",
+       "ph": "/skuːl/",
+       "pos": "n.",
+       "zh": "学校",
+       "type": "word"
+      },
+      {
+       "k": "L3_teacher",
+       "w": "teacher",
+       "ph": "/ˈtiːtʃə/",
+       "pos": "n.",
+       "zh": "老师",
+       "type": "word"
+      },
+      {
+       "k": "L3_son",
+       "w": "son",
+       "ph": "/sʌn/",
+       "pos": "n.",
+       "zh": "儿子",
+       "type": "word"
+      },
+      {
+       "k": "L3_daughter",
+       "w": "daughter",
+       "ph": "/ˈdɔːtə/",
+       "pos": "n.",
+       "zh": "女儿",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L5",
+     "title": "L5-6",
+     "words": [
+      {
+       "k": "L5_Mr.",
+       "w": "Mr.",
+       "ph": "/ˈmɪstə/",
+       "pos": "",
+       "zh": "先生",
+       "type": "word"
+      },
+      {
+       "k": "L5_good",
+       "w": "good",
+       "ph": "/ɡʊd/",
+       "pos": "adj.",
+       "zh": "好",
+       "type": "word"
+      },
+      {
+       "k": "L5_morning",
+       "w": "morning",
+       "ph": "/ˈmɔːnɪŋ/",
+       "pos": "n.",
+       "zh": "早晨",
+       "type": "word"
+      },
+      {
+       "k": "L5_Miss",
+       "w": "Miss",
+       "ph": "/mɪs/",
+       "pos": "",
+       "zh": "小姐",
+       "type": "word"
+      },
+      {
+       "k": "L5_new",
+       "w": "new",
+       "ph": "/njuː/",
+       "pos": "adj.",
+       "zh": "新的",
+       "type": "word"
+      },
+      {
+       "k": "L5_student",
+       "w": "student",
+       "ph": "/ˈstjuːdənt/",
+       "pos": "n.",
+       "zh": "学生",
+       "type": "word"
+      },
+      {
+       "k": "L5_French",
+       "w": "French",
+       "ph": "/frentʃ/",
+       "pos": "adj.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L5_German",
+       "w": "German",
+       "ph": "/ˈdʒɜːmən/",
+       "pos": "adj.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L5_nice",
+       "w": "nice",
+       "ph": "/naɪs/",
+       "pos": "adj.",
+       "zh": "美好的",
+       "type": "word"
+      },
+      {
+       "k": "L5_meet",
+       "w": "meet",
+       "ph": "/miːt/",
+       "pos": "v.",
+       "zh": "遇见",
+       "type": "word"
+      },
+      {
+       "k": "L5_Japanese",
+       "w": "Japanese",
+       "ph": "/ˌdʒæpˈniːz/",
+       "pos": "adj.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L5_Korean",
+       "w": "Korean",
+       "ph": "/kəˈriən/",
+       "pos": "adj.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L5_Chinese",
+       "w": "Chinese",
+       "ph": "/ˌtʃaɪˈniːz/",
+       "pos": "adj.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L5_too",
+       "w": "too",
+       "ph": "/tuː/",
+       "pos": "adv.",
+       "zh": "也 自然拼读",
+       "type": "word"
+      },
+      {
+       "k": "L5_make",
+       "w": "make",
+       "ph": "/meɪk/",
+       "pos": "n.",
+       "zh": "产品的）牌号",
+       "type": "word"
+      },
+      {
+       "k": "L5_Swedish",
+       "w": "Swedish",
+       "ph": "/ˈswiːdɪʃ/",
+       "pos": "adj.",
+       "zh": "瑞典的",
+       "type": "word"
+      },
+      {
+       "k": "L5_English",
+       "w": "English",
+       "ph": "/ˈɪŋɡlɪʃ/",
+       "pos": "adj.",
+       "zh": "英国的",
+       "type": "word"
+      },
+      {
+       "k": "L5_American",
+       "w": "American",
+       "ph": "/əˈmerɪkən/",
+       "pos": "adj.",
+       "zh": "美国的",
+       "type": "word"
+      },
+      {
+       "k": "L5_Italian",
+       "w": "Italian",
+       "ph": "/ɪˈtæliən/",
+       "pos": "adj.",
+       "zh": "意大利的",
+       "type": "word"
+      },
+      {
+       "k": "L5_Volvo",
+       "w": "Volvo",
+       "ph": "/ˈvɒlvəʊ/",
+       "pos": "n.",
+       "zh": "沃尔沃",
+       "type": "word"
+      },
+      {
+       "k": "L5_Peugeot",
+       "w": "Peugeot",
+       "ph": "/ˈpɜːʒəʊ/",
+       "pos": "n.",
+       "zh": "标致",
+       "type": "word"
+      },
+      {
+       "k": "L5_Mercedes",
+       "w": "Mercedes",
+       "ph": "/məˈseɪdiːz/",
+       "pos": "n.",
+       "zh": "梅赛德斯",
+       "type": "word"
+      },
+      {
+       "k": "L5_Toyota",
+       "w": "Toyota",
+       "ph": "/ˈtəʊjəʊtə/",
+       "pos": "n.",
+       "zh": "丰田",
+       "type": "word"
+      },
+      {
+       "k": "L5_Daewoo",
+       "w": "Daewoo",
+       "ph": "/ˈdɑːwuː/",
+       "pos": "n.",
+       "zh": "大宇",
+       "type": "word"
+      },
+      {
+       "k": "L5_Mini",
+       "w": "Mini",
+       "ph": "/ˈmɪni/",
+       "pos": "n.",
+       "zh": "迷你",
+       "type": "word"
+      },
+      {
+       "k": "L5_Ford",
+       "w": "Ford",
+       "ph": "/fɔːd/",
+       "pos": "n.",
+       "zh": "福特",
+       "type": "word"
+      },
+      {
+       "k": "L5_Fiat",
+       "w": "Fiat",
+       "ph": "/ˈfiːæt/",
+       "pos": "n.",
+       "zh": "菲亚特",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L7",
+     "title": "L7-8",
+     "words": [
+      {
+       "k": "L7_I",
+       "w": "I",
+       "ph": "/aɪ/",
+       "pos": "pron.",
+       "zh": "我 永远大写",
+       "type": "word"
+      },
+      {
+       "k": "L7_am",
+       "w": "am",
+       "ph": "/æm/",
+       "pos": "v.",
+       "zh": "be 动词现在时第一人称单数",
+       "type": "word"
+      },
+      {
+       "k": "L7_are",
+       "w": "are",
+       "ph": "/ɑː/",
+       "pos": "v.",
+       "zh": "be 动词现在时复数",
+       "type": "word"
+      },
+      {
+       "k": "L7_name",
+       "w": "name",
+       "ph": "/neɪm/",
+       "pos": "n.",
+       "zh": "名字",
+       "type": "word"
+      },
+      {
+       "k": "L7_what",
+       "w": "what",
+       "ph": "/wɒt/",
+       "pos": "adj.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L7_nationality",
+       "w": "nationality",
+       "ph": "/ˌnæʃəˈnælɪti/",
+       "pos": "n.",
+       "zh": "国籍",
+       "type": "word"
+      },
+      {
+       "k": "L7_job",
+       "w": "job",
+       "ph": "/dʒɒb/",
+       "pos": "n.",
+       "zh": "工作",
+       "type": "word"
+      },
+      {
+       "k": "L7_keyboard",
+       "w": "keyboard",
+       "ph": "/ˈkiːbɔːd/",
+       "pos": "n.",
+       "zh": "电脑键盘",
+       "type": "word"
+      },
+      {
+       "k": "L7_operator",
+       "w": "operator",
+       "ph": "/ˈɒpəreɪtə/",
+       "pos": "n.",
+       "zh": "操作人员",
+       "type": "word"
+      },
+      {
+       "k": "L7_engineer",
+       "w": "engineer",
+       "ph": "/ˌendʒɪˈnɪə/",
+       "pos": "n.",
+       "zh": "工程师",
+       "type": "word"
+      },
+      {
+       "k": "L7_policeman",
+       "w": "policeman",
+       "ph": "/pəˈliːsmən/",
+       "pos": "n.",
+       "zh": "警察",
+       "type": "word"
+      },
+      {
+       "k": "L7_policewoman",
+       "w": "policewoman",
+       "ph": "/pəˈliːsˌwʊmən/",
+       "pos": "n.",
+       "zh": "女警察",
+       "type": "word"
+      },
+      {
+       "k": "L7_taxi driver",
+       "w": "taxi driver",
+       "ph": "/ˈtæksi-ˈdraɪvə/",
+       "pos": "",
+       "zh": "出租汽车司机",
+       "type": "phrase"
+      },
+      {
+       "k": "L7_air hostess",
+       "w": "air hostess",
+       "ph": "/ˈeə-ˈhəʊstəs/",
+       "pos": "",
+       "zh": "空中小姐",
+       "type": "phrase"
+      },
+      {
+       "k": "L7_postman",
+       "w": "postman",
+       "ph": "/ˈpəʊstmən/",
+       "pos": "n.",
+       "zh": "邮递员",
+       "type": "word"
+      },
+      {
+       "k": "L7_nurse",
+       "w": "nurse",
+       "ph": "/nɜːs/",
+       "pos": "n.",
+       "zh": "护士",
+       "type": "word"
+      },
+      {
+       "k": "L7_mechanic",
+       "w": "mechanic",
+       "ph": "/mɪˈkænɪk/",
+       "pos": "n.",
+       "zh": "机械师",
+       "type": "word"
+      },
+      {
+       "k": "L7_hairdresser",
+       "w": "hairdresser",
+       "ph": "/ˈheəˌdresə/",
+       "pos": "n.",
+       "zh": "理发师",
+       "type": "word"
+      },
+      {
+       "k": "L7_housewife",
+       "w": "housewife",
+       "ph": "/ˈhaʊswaɪf/",
+       "pos": "n.",
+       "zh": "家庭妇女",
+       "type": "word"
+      },
+      {
+       "k": "L7_milkman",
+       "w": "milkman",
+       "ph": "/ˈmɪlkmən/",
+       "pos": "n.",
+       "zh": "送牛奶的人",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L9",
+     "title": "L9-10",
+     "words": [
+      {
+       "k": "L9_hello",
+       "w": "hello",
+       "ph": "/həˈləʊ/",
+       "pos": "int.",
+       "zh": "喂（表示问候）",
+       "type": "word"
+      },
+      {
+       "k": "L9_hi",
+       "w": "hi",
+       "ph": "/haɪ/",
+       "pos": "int.",
+       "zh": "喂，嗨",
+       "type": "word"
+      },
+      {
+       "k": "L9_how",
+       "w": "how",
+       "ph": "/haʊ/",
+       "pos": "adv.",
+       "zh": "怎样",
+       "type": "word"
+      },
+      {
+       "k": "L9_today",
+       "w": "today",
+       "ph": "/təˈdeɪ/",
+       "pos": "adv.",
+       "zh": "今天",
+       "type": "word"
+      },
+      {
+       "k": "L9_well",
+       "w": "well",
+       "ph": "/wel/",
+       "pos": "adj.",
+       "zh": "身体好",
+       "type": "word"
+      },
+      {
+       "k": "L9_fine",
+       "w": "fine",
+       "ph": "/faɪn/",
+       "pos": "adj.",
+       "zh": "美好的",
+       "type": "word"
+      },
+      {
+       "k": "L9_thanks",
+       "w": "thanks",
+       "ph": "/θæŋks/",
+       "pos": "int.",
+       "zh": "谢谢",
+       "type": "word"
+      },
+      {
+       "k": "L9_goodbye",
+       "w": "goodbye",
+       "ph": "/ˌɡʊdˈbaɪ/",
+       "pos": "int.",
+       "zh": "再见",
+       "type": "word"
+      },
+      {
+       "k": "L9_see",
+       "w": "see",
+       "ph": "/siː/",
+       "pos": "v.",
+       "zh": "见 (表示看见的结果)",
+       "type": "word"
+      },
+      {
+       "k": "L9_fat",
+       "w": "fat",
+       "ph": "/fæt/",
+       "pos": "adj.",
+       "zh": "胖的",
+       "type": "word"
+      },
+      {
+       "k": "L9_woman",
+       "w": "woman",
+       "ph": "/ˈwʊmən/",
+       "pos": "n.",
+       "zh": "女人",
+       "type": "word"
+      },
+      {
+       "k": "L9_thin",
+       "w": "thin",
+       "ph": "/θɪn/",
+       "pos": "adj.",
+       "zh": "瘦的",
+       "type": "word"
+      },
+      {
+       "k": "L9_tall",
+       "w": "tall",
+       "ph": "/tɔːl/",
+       "pos": "adj.",
+       "zh": "高的",
+       "type": "word"
+      },
+      {
+       "k": "L9_short",
+       "w": "short",
+       "ph": "/ʃɔːt/",
+       "pos": "adj.",
+       "zh": "矮的",
+       "type": "word"
+      },
+      {
+       "k": "L9_dirty",
+       "w": "dirty",
+       "ph": "/ˈdɜːti/",
+       "pos": "adj.",
+       "zh": "脏的",
+       "type": "word"
+      },
+      {
+       "k": "L9_clean",
+       "w": "clean",
+       "ph": "/kliːn/",
+       "pos": "adj.",
+       "zh": "干净的",
+       "type": "word"
+      },
+      {
+       "k": "L9_hot",
+       "w": "hot",
+       "ph": "/hɒt/",
+       "pos": "adj.",
+       "zh": "热的",
+       "type": "word"
+      },
+      {
+       "k": "L9_cold",
+       "w": "cold",
+       "ph": "/kəʊld/",
+       "pos": "adj.",
+       "zh": "冷的",
+       "type": "word"
+      },
+      {
+       "k": "L9_old",
+       "w": "old",
+       "ph": "/əʊld/",
+       "pos": "adj.",
+       "zh": "老的",
+       "type": "word"
+      },
+      {
+       "k": "L9_young",
+       "w": "young",
+       "ph": "/jʌŋ/",
+       "pos": "adj.",
+       "zh": "年轻的",
+       "type": "word"
+      },
+      {
+       "k": "L9_busy",
+       "w": "busy",
+       "ph": "/ˈbɪzi/",
+       "pos": "adj.",
+       "zh": "忙的",
+       "type": "word"
+      },
+      {
+       "k": "L9_lazy",
+       "w": "lazy",
+       "ph": "/ˈleɪzi/",
+       "pos": "adj.",
+       "zh": "懒的",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L11",
+     "title": "L11-12",
+     "words": [
+      {
+       "k": "L11_whose",
+       "w": "whose",
+       "ph": "/huːz/",
+       "pos": "pron.",
+       "zh": "谁的",
+       "type": "word"
+      },
+      {
+       "k": "L11_blue",
+       "w": "blue",
+       "ph": "/bluː/",
+       "pos": "adj.",
+       "zh": "蓝色的",
+       "type": "word"
+      },
+      {
+       "k": "L11_perhaps",
+       "w": "perhaps",
+       "ph": "/pəˈhæps/",
+       "pos": "adv.",
+       "zh": "大概",
+       "type": "word"
+      },
+      {
+       "k": "L11_white",
+       "w": "white",
+       "ph": "/waɪt/",
+       "pos": "adj.",
+       "zh": "白色的",
+       "type": "word"
+      },
+      {
+       "k": "L11_catch",
+       "w": "catch",
+       "ph": "/kætʃ/",
+       "pos": "v.",
+       "zh": "抓住",
+       "type": "word"
+      },
+      {
+       "k": "L11_father",
+       "w": "father",
+       "ph": "/ˈfɑːðə/",
+       "pos": "n.",
+       "zh": "父亲",
+       "type": "word"
+      },
+      {
+       "k": "L11_mother",
+       "w": "mother",
+       "ph": "/ˈmʌðə/",
+       "pos": "n.",
+       "zh": "母亲",
+       "type": "word"
+      },
+      {
+       "k": "L11_blouse",
+       "w": "blouse",
+       "ph": "/blaʊz/",
+       "pos": "n.",
+       "zh": "女衬衫",
+       "type": "word"
+      },
+      {
+       "k": "L11_sister",
+       "w": "sister",
+       "ph": "/ˈsɪstə/",
+       "pos": "n.",
+       "zh": "姐，妹",
+       "type": "word"
+      },
+      {
+       "k": "L11_tie",
+       "w": "tie",
+       "ph": "/taɪ/",
+       "pos": "n.",
+       "zh": "领带",
+       "type": "word"
+      },
+      {
+       "k": "L11_brother",
+       "w": "brother",
+       "ph": "/ˈbrʌðə/",
+       "pos": "n.",
+       "zh": "兄，弟",
+       "type": "word"
+      },
+      {
+       "k": "L11_his",
+       "w": "his",
+       "ph": "/hɪz/",
+       "pos": "adj.",
+       "zh": "他的",
+       "type": "word"
+      },
+      {
+       "k": "L11_her",
+       "w": "her",
+       "ph": "/hɜː/",
+       "pos": "adj.",
+       "zh": "她的",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L13",
+     "title": "L13-14",
+     "words": [
+      {
+       "k": "L13_colour",
+       "w": "colour",
+       "ph": "/ˈkʌlə/",
+       "pos": "n.",
+       "zh": "颜色",
+       "type": "word"
+      },
+      {
+       "k": "L13_green",
+       "w": "green",
+       "ph": "/ɡriːn/",
+       "pos": "adj.",
+       "zh": "绿色",
+       "type": "word"
+      },
+      {
+       "k": "L13_come",
+       "w": "come",
+       "ph": "/kʌm/",
+       "pos": "v.",
+       "zh": "来",
+       "type": "word"
+      },
+      {
+       "k": "L13_upstairs",
+       "w": "upstairs",
+       "ph": "/ˌʌpˈsteəz/",
+       "pos": "adv.",
+       "zh": "楼上",
+       "type": "word"
+      },
+      {
+       "k": "L13_smart",
+       "w": "smart",
+       "ph": "/smɑːt/",
+       "pos": "adj.",
+       "zh": "时髦的，巧妙的",
+       "type": "word"
+      },
+      {
+       "k": "L13_hat",
+       "w": "hat",
+       "ph": "/hæt/",
+       "pos": "n.",
+       "zh": "帽子",
+       "type": "word"
+      },
+      {
+       "k": "L13_same",
+       "w": "same",
+       "ph": "/seɪm/",
+       "pos": "adj.",
+       "zh": "相同的",
+       "type": "word"
+      },
+      {
+       "k": "L13_lovely",
+       "w": "lovely",
+       "ph": "/ˈlʌvli/",
+       "pos": "adj.",
+       "zh": "可爱的，秀丽的",
+       "type": "word"
+      },
+      {
+       "k": "L13_case",
+       "w": "case",
+       "ph": "/keɪs/",
+       "pos": "n.",
+       "zh": "箱子",
+       "type": "word"
+      },
+      {
+       "k": "L13_carpet",
+       "w": "carpet",
+       "ph": "/ˈkɑːpɪt/",
+       "pos": "n.",
+       "zh": "地毯",
+       "type": "word"
+      },
+      {
+       "k": "L13_dog",
+       "w": "dog",
+       "ph": "/dɒɡ/",
+       "pos": "n.",
+       "zh": "狗",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "ANNA: It's green",
+       "zh": "安 娜：是绿色的。"
+      },
+      {
+       "en": "It's very smart. eg. come here,",
+       "zh": "安 娜：到楼上来看看吧。"
+      },
+      {
+       "en": "ANNA: My hat's new, too. go home",
+       "zh": "路易丝：谢谢。"
+      },
+      {
+       "en": "LOUISE: What colour is it",
+       "zh": "安 娜：瞧，就是这件。"
+      },
+      {
+       "en": "too, either, also, as well",
+       "zh": "路易丝：这件连衣裙真好，真漂亮。"
+      },
+      {
+       "en": "ANNA: It's the same colour",
+       "zh": "安 娜：我的帽子也是新的。"
+      },
+      {
+       "en": "It's green, too",
+       "zh": "路易丝：是什么颜色的？"
+      },
+      {
+       "en": "the same as",
+       "zh": "安 娜：一样的颜色，也是绿的。"
+      }
+     ]
+    },
+    {
+     "id": "L15",
+     "title": "L15-16",
+     "words": [
+      {
+       "k": "L15_customs",
+       "w": "customs",
+       "ph": "/ˈkʌstəmz/",
+       "pos": "n.",
+       "zh": "海关",
+       "type": "word"
+      },
+      {
+       "k": "L15_officer",
+       "w": "officer",
+       "ph": "/ˈɒfɪsə/",
+       "pos": "n.",
+       "zh": "官员",
+       "type": "word"
+      },
+      {
+       "k": "L15_girl",
+       "w": "girl",
+       "ph": "/ɡɜːl/",
+       "pos": "n.",
+       "zh": "女孩，姑娘",
+       "type": "word"
+      },
+      {
+       "k": "L15_Danish",
+       "w": "Danish",
+       "ph": "/ˈdeɪnɪʃ/",
+       "pos": "adj.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L15_friend",
+       "w": "friend",
+       "ph": "/frend/",
+       "pos": "n.",
+       "zh": "朋友",
+       "type": "word"
+      },
+      {
+       "k": "L15_Norwegian",
+       "w": "Norwegian",
+       "ph": "/nɔːˈwiːdʒən/",
+       "pos": "adj.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L15_passport",
+       "w": "passport",
+       "ph": "/ˈpɑːspɔːt/",
+       "pos": "n.",
+       "zh": "护照",
+       "type": "word"
+      },
+      {
+       "k": "L15_brown",
+       "w": "brown",
+       "ph": "/braʊn/",
+       "pos": "adj.",
+       "zh": "棕色的",
+       "type": "word"
+      },
+      {
+       "k": "L15_tourist",
+       "w": "tourist",
+       "ph": "/ˈtʊərɪst/",
+       "pos": "n.",
+       "zh": "旅游者",
+       "type": "word"
+      },
+      {
+       "k": "L15_Russian",
+       "w": "Russian",
+       "ph": "/ˈrʌʃən/",
+       "pos": "adj.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L15_Dutch",
+       "w": "Dutch",
+       "ph": "/dʌtʃ/",
+       "pos": "adj.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L15_these",
+       "w": "these",
+       "ph": "/ðiːz/",
+       "pos": "pron.",
+       "zh": "这些",
+       "type": "word"
+      },
+      {
+       "k": "L15_red",
+       "w": "red",
+       "ph": "/red/",
+       "pos": "adj.",
+       "zh": "红色的",
+       "type": "word"
+      },
+      {
+       "k": "L15_grey",
+       "w": "grey",
+       "ph": "/ɡreɪ/",
+       "pos": "adj.",
+       "zh": "灰色的",
+       "type": "word"
+      },
+      {
+       "k": "L15_yellow",
+       "w": "yellow",
+       "ph": "/ˈjeləʊ/",
+       "pos": "adj.",
+       "zh": "黄色的",
+       "type": "word"
+      },
+      {
+       "k": "L15_black",
+       "w": "black",
+       "ph": "/blæk/",
+       "pos": "adj.",
+       "zh": "黑色的",
+       "type": "word"
+      },
+      {
+       "k": "L15_orange",
+       "w": "orange",
+       "ph": "/ˈɒrɪndʒ/",
+       "pos": "adj.",
+       "zh": "橘黄色的",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L17",
+     "title": "L17-18",
+     "words": [
+      {
+       "k": "L17_employee",
+       "w": "employee",
+       "ph": "/ˌemplɔɪˈiː/",
+       "pos": "n.",
+       "zh": "雇员",
+       "type": "word"
+      },
+      {
+       "k": "L17_hard-working",
+       "w": "hard-working",
+       "ph": "/ˌhɑːdˈwɜːkɪŋ/",
+       "pos": "adj.",
+       "zh": "勤奋的",
+       "type": "word"
+      },
+      {
+       "k": "L17_sales reps",
+       "w": "sales reps",
+       "ph": "/ˈseɪlz-ˈreps/",
+       "pos": "",
+       "zh": "推销员",
+       "type": "phrase"
+      },
+      {
+       "k": "L17_man",
+       "w": "man",
+       "ph": "/mæn/",
+       "pos": "n.",
+       "zh": "男人 复数:",
+       "type": "word"
+      },
+      {
+       "k": "L17_office",
+       "w": "office",
+       "ph": "/ˈɒfɪs/",
+       "pos": "n.",
+       "zh": "办公室",
+       "type": "word"
+      },
+      {
+       "k": "L17_assistant",
+       "w": "assistant",
+       "ph": "/əˈsɪstənt/",
+       "pos": "n.",
+       "zh": "助手",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L19",
+     "title": "L19-20",
+     "words": [
+      {
+       "k": "L19_matter",
+       "w": "matter",
+       "ph": "/ˈmætə/",
+       "pos": "n.",
+       "zh": "事情",
+       "type": "word"
+      },
+      {
+       "k": "L19_children",
+       "w": "children",
+       "ph": "/ˈtʃɪldrən/",
+       "pos": "n.",
+       "zh": "孩子们",
+       "type": "word"
+      },
+      {
+       "k": "L19_tired",
+       "w": "tired",
+       "ph": "/ˈtaɪəd/",
+       "pos": "adj.",
+       "zh": "累，疲乏",
+       "type": "word"
+      },
+      {
+       "k": "L19_boy",
+       "w": "boy",
+       "ph": "/bɔɪ/",
+       "pos": "n.",
+       "zh": "男孩",
+       "type": "word"
+      },
+      {
+       "k": "L19_thirsty",
+       "w": "thirsty",
+       "ph": "/ˈθɜːsti/",
+       "pos": "adj.",
+       "zh": "渴",
+       "type": "word"
+      },
+      {
+       "k": "L19_Mum",
+       "w": "Mum",
+       "ph": "/mʌm/",
+       "pos": "n.",
+       "zh": "妈妈（儿语）",
+       "type": "word"
+      },
+      {
+       "k": "L19_sit down",
+       "w": "sit down",
+       "ph": "/ˈsɪt-daʊn/",
+       "pos": "",
+       "zh": "坐下 反义词:",
+       "type": "phrase"
+      },
+      {
+       "k": "L19_right",
+       "w": "right",
+       "ph": "/raɪt/",
+       "pos": "adj.",
+       "zh": "好，可以",
+       "type": "word"
+      },
+      {
+       "k": "L19_ice cream",
+       "w": "ice cream",
+       "ph": "/ˈaɪs-ˈkriːm/",
+       "pos": "",
+       "zh": "冰淇淋",
+       "type": "phrase"
+      },
+      {
+       "k": "L19_big",
+       "w": "big",
+       "ph": "/bɪɡ/",
+       "pos": "adj.",
+       "zh": "大的",
+       "type": "word"
+      },
+      {
+       "k": "L19_small",
+       "w": "small",
+       "ph": "/smɔːl/",
+       "pos": "adj.",
+       "zh": "小的",
+       "type": "word"
+      },
+      {
+       "k": "L19_open",
+       "w": "open",
+       "ph": "/ˈəʊpən/",
+       "pos": "adj.",
+       "zh": "开着的",
+       "type": "word"
+      },
+      {
+       "k": "L19_shut",
+       "w": "shut",
+       "ph": "/ʃʌt/",
+       "pos": "adj.",
+       "zh": "关着的",
+       "type": "word"
+      },
+      {
+       "k": "L19_light",
+       "w": "light",
+       "ph": "/laɪt/",
+       "pos": "adj.",
+       "zh": "轻的",
+       "type": "word"
+      },
+      {
+       "k": "L19_heavy",
+       "w": "heavy",
+       "ph": "/ˈhevi/",
+       "pos": "adj.",
+       "zh": "重的",
+       "type": "word"
+      },
+      {
+       "k": "L19_long",
+       "w": "long",
+       "ph": "/lɒŋ/",
+       "pos": "adj.",
+       "zh": "长的",
+       "type": "word"
+      },
+      {
+       "k": "L19_shoe",
+       "w": "shoe",
+       "ph": "/ʃuː/",
+       "pos": "n.",
+       "zh": "鞋子",
+       "type": "word"
+      },
+      {
+       "k": "L19_grandfather",
+       "w": "grandfather",
+       "ph": "/ˈɡrændˌfɑːðə/",
+       "pos": "n.",
+       "zh": "祖父，外祖父",
+       "type": "word"
+      },
+      {
+       "k": "L19_grandmother",
+       "w": "grandmother",
+       "ph": "/ˈɡrændˌmʌðə/",
+       "pos": "n.",
+       "zh": "祖母，外祖母",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "Why do the children thank their mother",
+       "zh": "母 亲：怎么啦，孩子们？"
+      },
+      {
+       "en": "BOY: ...and thirsty, Mum",
+       "zh": "母 亲：坐在这儿吧。"
+      },
+      {
+       "en": "MOTHER: Sit down here",
+       "zh": "母 亲：你们现在好些了吗？"
+      },
+      {
+       "en": "MOTHER: Are you all right now",
+       "zh": "男 孩：不，还没有。"
+      },
+      {
+       "en": "BOY: No, we aren't",
+       "zh": "母 亲：瞧！有个卖冰淇淋的。"
+      },
+      {
+       "en": "=How are you now",
+       "zh": "母 亲：请拿两份冰淇淋。"
+      },
+      {
+       "en": "MOTHER: Two ice creams please",
+       "zh": "母 亲：拿着，孩子们。"
+      },
+      {
+       "en": "MOTHER: Here you are, children",
+       "zh": "孩子们：谢谢，妈妈。"
+      },
+      {
+       "en": "CHILDREN: Thanks, Mum",
+       "zh": "女 孩：这些冰淇淋真好吃。"
+      },
+      {
+       "en": "GIRL: These ice creams are nice",
+       "zh": "母 亲：你们现在好了吗？"
+      },
+      {
+       "en": "MOTHER: Are you all right now",
+       "zh": "孩子们：是的，现在好了，谢谢您！"
+      }
+     ]
+    },
+    {
+     "id": "L21",
+     "title": "L21-22",
+     "words": [
+      {
+       "k": "L21_give",
+       "w": "give",
+       "ph": "/ɡɪv/",
+       "pos": "v.",
+       "zh": "给",
+       "type": "word"
+      },
+      {
+       "k": "L21_one",
+       "w": "one",
+       "ph": "/wʌn/",
+       "pos": "pron.",
+       "zh": "一个",
+       "type": "word"
+      },
+      {
+       "k": "L21_which",
+       "w": "which",
+       "ph": "/wɪtʃ/",
+       "pos": "",
+       "zh": "question word 哪一个",
+       "type": "word"
+      },
+      {
+       "k": "L21_empty",
+       "w": "empty",
+       "ph": "/ˈempti/",
+       "pos": "adj.",
+       "zh": "空的",
+       "type": "word"
+      },
+      {
+       "k": "L21_full",
+       "w": "full",
+       "ph": "/fʊl/",
+       "pos": "adj.",
+       "zh": "满的",
+       "type": "word"
+      },
+      {
+       "k": "L21_large",
+       "w": "large",
+       "ph": "/lɑːdʒ/",
+       "pos": "adj.",
+       "zh": "大的",
+       "type": "word"
+      },
+      {
+       "k": "L21_little",
+       "w": "little",
+       "ph": "/ˈlɪtl/",
+       "pos": "adj.",
+       "zh": "小的",
+       "type": "word"
+      },
+      {
+       "k": "L21_sharp",
+       "w": "sharp",
+       "ph": "/ʃɑːp/",
+       "pos": "adj.",
+       "zh": "尖的，锋利的",
+       "type": "word"
+      },
+      {
+       "k": "L21_small",
+       "w": "small",
+       "ph": "/smɔːl/",
+       "pos": "adj.",
+       "zh": "小的",
+       "type": "word"
+      },
+      {
+       "k": "L21_big",
+       "w": "big",
+       "ph": "/bɪɡ/",
+       "pos": "adj.",
+       "zh": "大的",
+       "type": "word"
+      },
+      {
+       "k": "L21_blunt",
+       "w": "blunt",
+       "ph": "/blʌnt/",
+       "pos": "adj.",
+       "zh": "钝的",
+       "type": "word"
+      },
+      {
+       "k": "L21_box",
+       "w": "box",
+       "ph": "/bɒks/",
+       "pos": "n.",
+       "zh": "盒子，箱子",
+       "type": "word"
+      },
+      {
+       "k": "L21_glass",
+       "w": "glass",
+       "ph": "/ɡlɑːs/",
+       "pos": "n.",
+       "zh": "杯子",
+       "type": "word"
+      },
+      {
+       "k": "L21_cup",
+       "w": "cup",
+       "ph": "/kʌp/",
+       "pos": "n.",
+       "zh": "茶杯",
+       "type": "word"
+      },
+      {
+       "k": "L21_bottle",
+       "w": "bottle",
+       "ph": "/ˈbɒtl/",
+       "pos": "n.",
+       "zh": "瓶子",
+       "type": "word"
+      },
+      {
+       "k": "L21_tin",
+       "w": "tin",
+       "ph": "/tɪn/",
+       "pos": "n.",
+       "zh": "罐头",
+       "type": "word"
+      },
+      {
+       "k": "L21_knife",
+       "w": "knife",
+       "ph": "/naɪf/",
+       "pos": "n.",
+       "zh": "刀子",
+       "type": "word"
+      },
+      {
+       "k": "L21_fork",
+       "w": "fork",
+       "ph": "/fɔːk/",
+       "pos": "n.",
+       "zh": "叉子",
+       "type": "word"
+      },
+      {
+       "k": "L21_spoon",
+       "w": "spoon",
+       "ph": "/spuːn/",
+       "pos": "n.",
+       "zh": "勺子",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L23",
+     "title": "L23-24",
+     "words": [
+      {
+       "k": "L23_on",
+       "w": "on",
+       "ph": "/ɒn/",
+       "pos": "prep.",
+       "zh": "在……之上",
+       "type": "word"
+      },
+      {
+       "k": "L23_shelf",
+       "w": "shelf",
+       "ph": "/ʃelf/",
+       "pos": "n.",
+       "zh": "架子，搁板",
+       "type": "word"
+      },
+      {
+       "k": "L23_desk",
+       "w": "desk",
+       "ph": "/desk/",
+       "pos": "n.",
+       "zh": "课桌",
+       "type": "word"
+      },
+      {
+       "k": "L23_table",
+       "w": "table",
+       "ph": "/'teɪbl/",
+       "pos": "n.",
+       "zh": "桌子",
+       "type": "word"
+      },
+      {
+       "k": "L23_plate",
+       "w": "plate",
+       "ph": "/pleɪt/",
+       "pos": "n.",
+       "zh": "盘子",
+       "type": "word"
+      },
+      {
+       "k": "L23_cupboard",
+       "w": "cupboard",
+       "ph": "/'kʌbəd/",
+       "pos": "n.",
+       "zh": "食橱",
+       "type": "word"
+      },
+      {
+       "k": "L23_cigarette",
+       "w": "cigarette",
+       "ph": "/ˌsɪɡə'ret/",
+       "pos": "n.",
+       "zh": "香烟",
+       "type": "word"
+      },
+      {
+       "k": "L23_television",
+       "w": "television",
+       "ph": "/'telɪˌvɪʒən/",
+       "pos": "n.",
+       "zh": "电视机",
+       "type": "word"
+      },
+      {
+       "k": "L23_floor",
+       "w": "floor",
+       "ph": "/flɔː/",
+       "pos": "n.",
+       "zh": "地板",
+       "type": "word"
+      },
+      {
+       "k": "L23_dressing table",
+       "w": "dressing table",
+       "ph": "/'dresɪŋ-'teɪbl/",
+       "pos": "",
+       "zh": "梳妆台",
+       "type": "phrase"
+      },
+      {
+       "k": "L23_magazine",
+       "w": "magazine",
+       "ph": "/ˌmæɡə'ziːn/",
+       "pos": "n.",
+       "zh": "杂志",
+       "type": "word"
+      },
+      {
+       "k": "L23_bed",
+       "w": "bed",
+       "ph": "/bed/",
+       "pos": "n.",
+       "zh": "床",
+       "type": "word"
+      },
+      {
+       "k": "L23_newspaper",
+       "w": "newspaper",
+       "ph": "/'njuːzˌpeɪpə/",
+       "pos": "n.",
+       "zh": "报纸",
+       "type": "word"
+      },
+      {
+       "k": "L23_stereo",
+       "w": "stereo",
+       "ph": "/'steriəʊ/",
+       "pos": "n.",
+       "zh": "立体声音响",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L25",
+     "title": "L25-26",
+     "words": [
+      {
+       "k": "L25_Mrs.",
+       "w": "Mrs.",
+       "ph": "/'mɪsɪz/",
+       "pos": "",
+       "zh": "夫人",
+       "type": "word"
+      },
+      {
+       "k": "L25_kitchen",
+       "w": "kitchen",
+       "ph": "/'kɪtʃɪn/",
+       "pos": "n.",
+       "zh": "厨房",
+       "type": "word"
+      },
+      {
+       "k": "L25_refrigerator",
+       "w": "refrigerator",
+       "ph": "/rɪ'frɪdʒəreɪtə/",
+       "pos": "n.",
+       "zh": "电冰箱",
+       "type": "word"
+      },
+      {
+       "k": "L25_right",
+       "w": "right",
+       "ph": "/raɪt/",
+       "pos": "n.",
+       "zh": "右边",
+       "type": "word"
+      },
+      {
+       "k": "L25_electric",
+       "w": "electric",
+       "ph": "/ɪ'lektrɪk/",
+       "pos": "adj.",
+       "zh": "带电的，可通电的",
+       "type": "word"
+      },
+      {
+       "k": "L25_left",
+       "w": "left",
+       "ph": "/left/",
+       "pos": "n.",
+       "zh": "左边",
+       "type": "word"
+      },
+      {
+       "k": "L25_cooker",
+       "w": "cooker",
+       "ph": "/'kʊkə/",
+       "pos": "n.",
+       "zh": "炉子，炊具",
+       "type": "word"
+      },
+      {
+       "k": "L25_middle",
+       "w": "middle",
+       "ph": "/'mɪdl/",
+       "pos": "n.",
+       "zh": "中间",
+       "type": "word"
+      },
+      {
+       "k": "L25_of",
+       "w": "of",
+       "ph": "/əv/",
+       "pos": "prep.",
+       "zh": "（属于）……的",
+       "type": "word"
+      },
+      {
+       "k": "L25_room",
+       "w": "room",
+       "ph": "/ruːm/",
+       "pos": "n.",
+       "zh": "房间",
+       "type": "word"
+      },
+      {
+       "k": "L25_cup",
+       "w": "cup",
+       "ph": "/kʌp/",
+       "pos": "n.",
+       "zh": "杯子",
+       "type": "word"
+      },
+      {
+       "k": "L25_where",
+       "w": "where",
+       "ph": "/weə/",
+       "pos": "adv.",
+       "zh": "在哪里",
+       "type": "word"
+      },
+      {
+       "k": "L25_in",
+       "w": "in",
+       "ph": "/ɪn/",
+       "pos": "prep.",
+       "zh": "在……里",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L27",
+     "title": "L27-28",
+     "words": [
+      {
+       "k": "L27_living room",
+       "w": "living room",
+       "ph": "/'lɪvɪŋ-rʊm/",
+       "pos": "",
+       "zh": "客厅",
+       "type": "phrase"
+      },
+      {
+       "k": "L27_near",
+       "w": "near",
+       "ph": "/nɪə/",
+       "pos": "prep.",
+       "zh": "靠近",
+       "type": "word"
+      },
+      {
+       "k": "L27_window",
+       "w": "window",
+       "ph": "/'wɪndəʊ/",
+       "pos": "n.",
+       "zh": "窗户",
+       "type": "word"
+      },
+      {
+       "k": "L27_armchair",
+       "w": "armchair",
+       "ph": "/'ɑːmtʃeə/",
+       "pos": "n.",
+       "zh": "扶手椅",
+       "type": "word"
+      },
+      {
+       "k": "L27_door",
+       "w": "door",
+       "ph": "/dɔː/",
+       "pos": "n.",
+       "zh": "门",
+       "type": "word"
+      },
+      {
+       "k": "L27_picture",
+       "w": "picture",
+       "ph": "/'pɪktʃə/",
+       "pos": "n.",
+       "zh": "图画",
+       "type": "word"
+      },
+      {
+       "k": "L27_wall",
+       "w": "wall",
+       "ph": "/wɔːl/",
+       "pos": "n.",
+       "zh": "墙",
+       "type": "word"
+      },
+      {
+       "k": "L27_trousers",
+       "w": "trousers",
+       "ph": "/'traʊzəz/",
+       "pos": "n.",
+       "zh": "（复数）长裤",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L29",
+     "title": "L29-30",
+     "words": [
+      {
+       "k": "L29_shut",
+       "w": "shut",
+       "ph": "/ʃʌt/",
+       "pos": "v.",
+       "zh": "关门",
+       "type": "word"
+      },
+      {
+       "k": "L29_bedroom",
+       "w": "bedroom",
+       "ph": "/'bedrʊm/",
+       "pos": "n.",
+       "zh": "卧室",
+       "type": "word"
+      },
+      {
+       "k": "L29_untidy",
+       "w": "untidy",
+       "ph": "/ʌn'taɪdi/",
+       "pos": "adj.",
+       "zh": "乱，不整齐",
+       "type": "word"
+      },
+      {
+       "k": "L29_must",
+       "w": "must",
+       "ph": "/mʌst/",
+       "pos": "modal v.",
+       "zh": "modal verb 必须，应该",
+       "type": "word"
+      },
+      {
+       "k": "L29_open",
+       "w": "open",
+       "ph": "/'əʊpən/",
+       "pos": "v.",
+       "zh": "打开",
+       "type": "word"
+      },
+      {
+       "k": "L29_air",
+       "w": "air",
+       "ph": "/eə/",
+       "pos": "v.",
+       "zh": "使……通风，换换空气",
+       "type": "word"
+      },
+      {
+       "k": "L29_put",
+       "w": "put",
+       "ph": "/pʊt/",
+       "pos": "v.",
+       "zh": "放置",
+       "type": "word"
+      },
+      {
+       "k": "L29_clothes",
+       "w": "clothes",
+       "ph": "/kləʊðz/",
+       "pos": "n.",
+       "zh": "衣服",
+       "type": "word"
+      },
+      {
+       "k": "L29_wardrobe",
+       "w": "wardrobe",
+       "ph": "/'wɔːdrəʊb/",
+       "pos": "n.",
+       "zh": "大衣柜",
+       "type": "word"
+      },
+      {
+       "k": "L29_dust",
+       "w": "dust",
+       "ph": "/dʌst/",
+       "pos": "v.",
+       "zh": "掸掉灰尘",
+       "type": "word"
+      },
+      {
+       "k": "L29_sweep",
+       "w": "sweep",
+       "ph": "/swiːp/",
+       "pos": "v.",
+       "zh": "扫",
+       "type": "word"
+      },
+      {
+       "k": "L29_empty",
+       "w": "empty",
+       "ph": "/'empti/",
+       "pos": "v.",
+       "zh": "倒空，使……变空",
+       "type": "word"
+      },
+      {
+       "k": "L29_read",
+       "w": "read",
+       "ph": "/riːd/",
+       "pos": "v.",
+       "zh": "读",
+       "type": "word"
+      },
+      {
+       "k": "L29_sharpen",
+       "w": "sharpen",
+       "ph": "/'ʃɑːpən/",
+       "pos": "v.",
+       "zh": "削尖，使锋利",
+       "type": "word"
+      },
+      {
+       "k": "L29_put on",
+       "w": "put on",
+       "ph": "/'pʊt-ɒn/",
+       "pos": "",
+       "zh": "穿上",
+       "type": "phrase"
+      },
+      {
+       "k": "L29_take off",
+       "w": "take off",
+       "ph": "/'teɪk-ɒf/",
+       "pos": "",
+       "zh": "脱掉",
+       "type": "phrase"
+      },
+      {
+       "k": "L29_turn on",
+       "w": "turn on",
+       "ph": "/'tɜːn-ɒn/",
+       "pos": "",
+       "zh": "开（电灯）",
+       "type": "phrase"
+      },
+      {
+       "k": "L29_turn off",
+       "w": "turn off",
+       "ph": "/'tɜːn-ɒf/",
+       "pos": "",
+       "zh": "关（电灯）",
+       "type": "phrase"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L31",
+     "title": "L31-32",
+     "words": [
+      {
+       "k": "L31_garden",
+       "w": "garden",
+       "ph": "/'gɑːdn/",
+       "pos": "n.",
+       "zh": "花园",
+       "type": "word"
+      },
+      {
+       "k": "L31_under",
+       "w": "under",
+       "ph": "/'ʌndə/",
+       "pos": "prep.",
+       "zh": "在……之下",
+       "type": "word"
+      },
+      {
+       "k": "L31_tree",
+       "w": "tree",
+       "ph": "/triː/",
+       "pos": "n.",
+       "zh": "树",
+       "type": "word"
+      },
+      {
+       "k": "L31_climb",
+       "w": "climb",
+       "ph": "/klaɪm/",
+       "pos": "v.",
+       "zh": "爬，攀登",
+       "type": "word"
+      },
+      {
+       "k": "L31_who",
+       "w": "who",
+       "ph": "/huː/",
+       "pos": "pron.",
+       "zh": "谁",
+       "type": "word"
+      },
+      {
+       "k": "L31_run",
+       "w": "run",
+       "ph": "/rʌn/",
+       "pos": "v.",
+       "zh": "跑",
+       "type": "word"
+      },
+      {
+       "k": "L31_grass",
+       "w": "grass",
+       "ph": "/grɑːs/",
+       "pos": "n.",
+       "zh": "草，草地",
+       "type": "word"
+      },
+      {
+       "k": "L31_after",
+       "w": "after",
+       "ph": "/'ɑːftə/",
+       "pos": "prep.",
+       "zh": "在……之后",
+       "type": "word"
+      },
+      {
+       "k": "L31_across",
+       "w": "across",
+       "ph": "/ə'krɒs/",
+       "pos": "prep.",
+       "zh": "横过，穿过",
+       "type": "word"
+      },
+      {
+       "k": "L31_cat",
+       "w": "cat",
+       "ph": "/kæt/",
+       "pos": "n.",
+       "zh": "猫",
+       "type": "word"
+      },
+      {
+       "k": "L31_type",
+       "w": "type",
+       "ph": "/taɪp/",
+       "pos": "v.",
+       "zh": "打字",
+       "type": "word"
+      },
+      {
+       "k": "L31_letter",
+       "w": "letter",
+       "ph": "/'letə/",
+       "pos": "n.",
+       "zh": "信",
+       "type": "word"
+      },
+      {
+       "k": "L31_basket",
+       "w": "basket",
+       "ph": "/'bɑːskɪt/",
+       "pos": "n.",
+       "zh": "篮子",
+       "type": "word"
+      },
+      {
+       "k": "L31_eat",
+       "w": "eat",
+       "ph": "/iːt/",
+       "pos": "v.",
+       "zh": "吃",
+       "type": "word"
+      },
+      {
+       "k": "L31_bone",
+       "w": "bone",
+       "ph": "/bəʊn/",
+       "pos": "n.",
+       "zh": "骨头",
+       "type": "word"
+      },
+      {
+       "k": "L31_clean",
+       "w": "clean",
+       "ph": "/kliːn/",
+       "pos": "v.",
+       "zh": "清洗",
+       "type": "word"
+      },
+      {
+       "k": "L31_cook",
+       "w": "cook",
+       "ph": "/kʊk/",
+       "pos": "v.",
+       "zh": "做（饭菜）",
+       "type": "word"
+      },
+      {
+       "k": "L31_milk",
+       "w": "milk",
+       "ph": "/mɪlk/",
+       "pos": "n.",
+       "zh": "牛奶",
+       "type": "word"
+      },
+      {
+       "k": "L31_meal",
+       "w": "meal",
+       "ph": "/miːl/",
+       "pos": "n.",
+       "zh": "饭，一顿饭",
+       "type": "word"
+      },
+      {
+       "k": "L31_drink",
+       "w": "drink",
+       "ph": "/drɪŋk/",
+       "pos": "v.",
+       "zh": "喝",
+       "type": "word"
+      },
+      {
+       "k": "L31_tap",
+       "w": "tap",
+       "ph": "/tæp/",
+       "pos": "n.",
+       "zh": "水）龙头",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L33",
+     "title": "L33-34",
+     "words": [
+      {
+       "k": "L33_day",
+       "w": "day",
+       "ph": "/deɪ/",
+       "pos": "n.",
+       "zh": "日子",
+       "type": "word"
+      },
+      {
+       "k": "L33_cloud",
+       "w": "cloud",
+       "ph": "/klaʊd/",
+       "pos": "n.",
+       "zh": "云",
+       "type": "word"
+      },
+      {
+       "k": "L33_sky",
+       "w": "sky",
+       "ph": "/skaɪ/",
+       "pos": "n.",
+       "zh": "天空",
+       "type": "word"
+      },
+      {
+       "k": "L33_sun",
+       "w": "sun",
+       "ph": "/sʌn/",
+       "pos": "n.",
+       "zh": "太阳",
+       "type": "word"
+      },
+      {
+       "k": "L33_shine",
+       "w": "shine",
+       "ph": "/ʃaɪn/",
+       "pos": "v.",
+       "zh": "照耀",
+       "type": "word"
+      },
+      {
+       "k": "L33_with",
+       "w": "with",
+       "ph": "/wɪð/",
+       "pos": "prep.",
+       "zh": "和……在一起",
+       "type": "word"
+      },
+      {
+       "k": "L33_family",
+       "w": "family",
+       "ph": "/'fæməli/",
+       "pos": "n.",
+       "zh": "家庭（成员）",
+       "type": "word"
+      },
+      {
+       "k": "L33_walk",
+       "w": "walk",
+       "ph": "/wɔːk/",
+       "pos": "v.",
+       "zh": "走路，步行",
+       "type": "word"
+      },
+      {
+       "k": "L33_over",
+       "w": "over",
+       "ph": "/'əʊvə/",
+       "pos": "prep.",
+       "zh": "跨越，在……之上",
+       "type": "word"
+      },
+      {
+       "k": "L33_bridge",
+       "w": "bridge",
+       "ph": "/brɪdʒ/",
+       "pos": "n.",
+       "zh": "桥",
+       "type": "word"
+      },
+      {
+       "k": "L33_boat",
+       "w": "boat",
+       "ph": "/bəʊt/",
+       "pos": "n.",
+       "zh": "船",
+       "type": "word"
+      },
+      {
+       "k": "L33_river",
+       "w": "river",
+       "ph": "/'rɪvə/",
+       "pos": "n.",
+       "zh": "河",
+       "type": "word"
+      },
+      {
+       "k": "L33_ship",
+       "w": "ship",
+       "ph": "/ʃɪp/",
+       "pos": "n.",
+       "zh": "轮船",
+       "type": "word"
+      },
+      {
+       "k": "L33_aeroplane",
+       "w": "aeroplane",
+       "ph": "/'eərəpleɪn/",
+       "pos": "n.",
+       "zh": "飞机",
+       "type": "word"
+      },
+      {
+       "k": "L33_fly",
+       "w": "fly",
+       "ph": "/flaɪ/",
+       "pos": "v.",
+       "zh": "飞",
+       "type": "word"
+      },
+      {
+       "k": "L33_sleep",
+       "w": "sleep",
+       "ph": "/sliːp/",
+       "pos": "v.",
+       "zh": "睡觉",
+       "type": "word"
+      },
+      {
+       "k": "L33_shave",
+       "w": "shave",
+       "ph": "/ʃeɪv/",
+       "pos": "v.",
+       "zh": "刮脸",
+       "type": "word"
+      },
+      {
+       "k": "L33_cry",
+       "w": "cry",
+       "ph": "/kraɪ/",
+       "pos": "v.",
+       "zh": "哭，喊",
+       "type": "word"
+      },
+      {
+       "k": "L33_wash",
+       "w": "wash",
+       "ph": "/wɒʃ/",
+       "pos": "v.",
+       "zh": "洗",
+       "type": "word"
+      },
+      {
+       "k": "L33_wait",
+       "w": "wait",
+       "ph": "/weɪt/",
+       "pos": "v.",
+       "zh": "等",
+       "type": "word"
+      },
+      {
+       "k": "L33_jump",
+       "w": "jump",
+       "ph": "/dʒʌmp/",
+       "pos": "v.",
+       "zh": "跳",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L35",
+     "title": "L35-36",
+     "words": [
+      {
+       "k": "L35_photograph",
+       "w": "photograph",
+       "ph": "/'fəʊtəgrɑːf/",
+       "pos": "n.",
+       "zh": "照片",
+       "type": "word"
+      },
+      {
+       "k": "L35_village",
+       "w": "village",
+       "ph": "/'vɪlɪdʒ/",
+       "pos": "n.",
+       "zh": "村庄",
+       "type": "word"
+      },
+      {
+       "k": "L35_valley",
+       "w": "valley",
+       "ph": "/'væli/",
+       "pos": "n.",
+       "zh": "山谷",
+       "type": "word"
+      },
+      {
+       "k": "L35_between",
+       "w": "between",
+       "ph": "/bɪ'twiːn/",
+       "pos": "prep.",
+       "zh": "在……之间",
+       "type": "word"
+      },
+      {
+       "k": "L35_hill",
+       "w": "hill",
+       "ph": "/hɪl/",
+       "pos": "n.",
+       "zh": "小山",
+       "type": "word"
+      },
+      {
+       "k": "L35_another",
+       "w": "another",
+       "ph": "/ə'nʌðə/",
+       "pos": "",
+       "zh": "另一个",
+       "type": "word"
+      },
+      {
+       "k": "L35_wife",
+       "w": "wife",
+       "ph": "/waɪf/",
+       "pos": "n.",
+       "zh": "妻子",
+       "type": "word"
+      },
+      {
+       "k": "L35_along",
+       "w": "along",
+       "ph": "/ə'lɒŋ/",
+       "pos": "prep.",
+       "zh": "沿着",
+       "type": "word"
+      },
+      {
+       "k": "L35_bank",
+       "w": "bank",
+       "ph": "/bæŋk/",
+       "pos": "n.",
+       "zh": "河岸",
+       "type": "word"
+      },
+      {
+       "k": "L35_water",
+       "w": "water",
+       "ph": "/'wɔːtə/",
+       "pos": "n.",
+       "zh": "水",
+       "type": "word"
+      },
+      {
+       "k": "L35_swim",
+       "w": "swim",
+       "ph": "/swɪm/",
+       "pos": "v.",
+       "zh": "游泳",
+       "type": "word"
+      },
+      {
+       "k": "L35_building",
+       "w": "building",
+       "ph": "/'bɪldɪŋ/",
+       "pos": "n.",
+       "zh": "大楼，建筑物",
+       "type": "word"
+      },
+      {
+       "k": "L35_park",
+       "w": "park",
+       "ph": "/pɑːk/",
+       "pos": "n.",
+       "zh": "公园",
+       "type": "word"
+      },
+      {
+       "k": "L35_into",
+       "w": "into",
+       "ph": "/'ɪntə/",
+       "pos": "prep.",
+       "zh": "进入",
+       "type": "word"
+      },
+      {
+       "k": "L35_beside",
+       "w": "beside",
+       "ph": "/bɪ'saɪd/",
+       "pos": "prep.",
+       "zh": "在……旁",
+       "type": "word"
+      },
+      {
+       "k": "L35_off",
+       "w": "off",
+       "ph": "/ɒf/",
+       "pos": "prep.",
+       "zh": "离开",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L37",
+     "title": "L37-38",
+     "words": [
+      {
+       "k": "L37_work",
+       "w": "work",
+       "ph": "/wɜːk/",
+       "pos": "v.",
+       "zh": "工作",
+       "type": "word"
+      },
+      {
+       "k": "L37_hard",
+       "w": "hard",
+       "ph": "/hɑːd/",
+       "pos": "adv.",
+       "zh": "努力地",
+       "type": "word"
+      },
+      {
+       "k": "L37_make",
+       "w": "make",
+       "ph": "/meɪk/",
+       "pos": "v.",
+       "zh": "做",
+       "type": "word"
+      },
+      {
+       "k": "L37_bookcase",
+       "w": "bookcase",
+       "ph": "/'bʊk-keɪs/",
+       "pos": "n.",
+       "zh": "书橱，书架",
+       "type": "word"
+      },
+      {
+       "k": "L37_hammer",
+       "w": "hammer",
+       "ph": "/'hæmə/",
+       "pos": "n.",
+       "zh": "锤子",
+       "type": "word"
+      },
+      {
+       "k": "L37_paint",
+       "w": "paint",
+       "ph": "/peɪnt/",
+       "pos": "v.",
+       "zh": "上漆，涂",
+       "type": "word"
+      },
+      {
+       "k": "L37_pink",
+       "w": "pink",
+       "ph": "/pɪŋk/",
+       "pos": "n.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L37_favourite",
+       "w": "favourite",
+       "ph": "/'feɪvərɪt/",
+       "pos": "adj.",
+       "zh": "最喜欢的",
+       "type": "word"
+      },
+      {
+       "k": "L37_homework",
+       "w": "homework",
+       "ph": "/'həʊmwɜːk/",
+       "pos": "n.",
+       "zh": "作业",
+       "type": "word"
+      },
+      {
+       "k": "L37_listen",
+       "w": "listen",
+       "ph": "/'lɪsən/",
+       "pos": "v.",
+       "zh": "听",
+       "type": "word"
+      },
+      {
+       "k": "L37_dish",
+       "w": "dish",
+       "ph": "/dɪʃ/",
+       "pos": "n.",
+       "zh": "盘子，碟子",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L39",
+     "title": "L39-40",
+     "words": [
+      {
+       "k": "L39_front",
+       "w": "front",
+       "ph": "/frʌnt/",
+       "pos": "n.",
+       "zh": "前面",
+       "type": "word"
+      },
+      {
+       "k": "L39_careful",
+       "w": "careful",
+       "ph": "/'keəfəl/",
+       "pos": "adj.",
+       "zh": "小心的，仔细的",
+       "type": "word"
+      },
+      {
+       "k": "L39_vase",
+       "w": "vase",
+       "ph": "/vɑːz/",
+       "pos": "n.",
+       "zh": "花瓶",
+       "type": "word"
+      },
+      {
+       "k": "L39_drop",
+       "w": "drop",
+       "ph": "/drɒp/",
+       "pos": "v.",
+       "zh": "掉下",
+       "type": "word"
+      },
+      {
+       "k": "L39_flower",
+       "w": "flower",
+       "ph": "/'flaʊə/",
+       "pos": "n.",
+       "zh": "花",
+       "type": "word"
+      },
+      {
+       "k": "L39_show",
+       "w": "show",
+       "ph": "/ʃəʊ/",
+       "pos": "v.",
+       "zh": "给……看",
+       "type": "word"
+      },
+      {
+       "k": "L39_send",
+       "w": "send",
+       "ph": "/send/",
+       "pos": "v.",
+       "zh": "送给",
+       "type": "word"
+      },
+      {
+       "k": "L39_take",
+       "w": "take",
+       "ph": "/teɪk/",
+       "pos": "v.",
+       "zh": "带给",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L41",
+     "title": "L41-42",
+     "words": [
+      {
+       "k": "L41_cheese",
+       "w": "cheese",
+       "ph": "/tʃiːz/",
+       "pos": "n.",
+       "zh": "乳酪，干酪",
+       "type": "word"
+      },
+      {
+       "k": "L41_bread",
+       "w": "bread",
+       "ph": "/bred/",
+       "pos": "n.",
+       "zh": "面包",
+       "type": "word"
+      },
+      {
+       "k": "L41_soap",
+       "w": "soap",
+       "ph": "/səʊp/",
+       "pos": "n.",
+       "zh": "肥皂",
+       "type": "word"
+      },
+      {
+       "k": "L41_chocolate",
+       "w": "chocolate",
+       "ph": "/'tʃɒklɪt/",
+       "pos": "n.",
+       "zh": "巧克力",
+       "type": "word"
+      },
+      {
+       "k": "L41_sugar",
+       "w": "sugar",
+       "ph": "/'ʃʊgə/",
+       "pos": "n.",
+       "zh": "糖",
+       "type": "word"
+      },
+      {
+       "k": "L41_coffee",
+       "w": "coffee",
+       "ph": "/'kɒfi/",
+       "pos": "n.",
+       "zh": "咖啡",
+       "type": "word"
+      },
+      {
+       "k": "L41_tea",
+       "w": "tea",
+       "ph": "/tiː/",
+       "pos": "n.",
+       "zh": "茶",
+       "type": "word"
+      },
+      {
+       "k": "L41_tobacco",
+       "w": "tobacco",
+       "ph": "/tə'bækəʊ/",
+       "pos": "n.",
+       "zh": "烟草，烟丝",
+       "type": "word"
+      },
+      {
+       "k": "L41_bird",
+       "w": "bird",
+       "ph": "/bɜːd/",
+       "pos": "n.",
+       "zh": "鸟",
+       "type": "word"
+      },
+      {
+       "k": "L41_any",
+       "w": "any",
+       "ph": "/'eni/",
+       "pos": "",
+       "zh": "一些",
+       "type": "word"
+      },
+      {
+       "k": "L41_some",
+       "w": "some",
+       "ph": "/sʌm/",
+       "pos": "",
+       "zh": "一些",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L43",
+     "title": "L43-44",
+     "words": [
+      {
+       "k": "L43_of course",
+       "w": "of course",
+       "ph": "/ɒv-'kɔːs/",
+       "pos": "",
+       "zh": "当然",
+       "type": "phrase"
+      },
+      {
+       "k": "L43_kettle",
+       "w": "kettle",
+       "ph": "/'ketl/",
+       "pos": "n.",
+       "zh": "水壶",
+       "type": "word"
+      },
+      {
+       "k": "L43_behind",
+       "w": "behind",
+       "ph": "/bɪ'haɪnd/",
+       "pos": "prep.",
+       "zh": "在……后面",
+       "type": "word"
+      },
+      {
+       "k": "L43_teapot",
+       "w": "teapot",
+       "ph": "/'tiːpɒt/",
+       "pos": "n.",
+       "zh": "茶壶",
+       "type": "word"
+      },
+      {
+       "k": "L43_now",
+       "w": "now",
+       "ph": "/naʊ/",
+       "pos": "adv.",
+       "zh": "现在，此刻",
+       "type": "word"
+      },
+      {
+       "k": "L43_find",
+       "w": "find",
+       "ph": "/faɪnd/",
+       "pos": "v.",
+       "zh": "找到",
+       "type": "word"
+      },
+      {
+       "k": "L43_boil",
+       "w": "boil",
+       "ph": "/bɔɪl/",
+       "pos": "v.",
+       "zh": "沸腾，开",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L45",
+     "title": "L45-46",
+     "words": [
+      {
+       "k": "L45_can",
+       "w": "can",
+       "ph": "/kæn/",
+       "pos": "modal v.",
+       "zh": "modal verb 能够",
+       "type": "word"
+      },
+      {
+       "k": "L45_boss",
+       "w": "boss",
+       "ph": "/bɒs/",
+       "pos": "n.",
+       "zh": "老板，上司",
+       "type": "word"
+      },
+      {
+       "k": "L45_minute",
+       "w": "minute",
+       "ph": "/'mɪnɪt/",
+       "pos": "n.",
+       "zh": "分（钟）",
+       "type": "word"
+      },
+      {
+       "k": "L45_ask",
+       "w": "ask",
+       "ph": "/ɑːsk/",
+       "pos": "v.",
+       "zh": "请求，要求",
+       "type": "word"
+      },
+      {
+       "k": "L45_handwriting",
+       "w": "handwriting",
+       "ph": "/'hændˌraɪtɪŋ/",
+       "pos": "n.",
+       "zh": "书写",
+       "type": "word"
+      },
+      {
+       "k": "L45_terrible",
+       "w": "terrible",
+       "ph": "/'terɪbəl/",
+       "pos": "adj.",
+       "zh": "糟糕的，可怕的",
+       "type": "word"
+      },
+      {
+       "k": "L45_lift",
+       "w": "lift",
+       "ph": "/lɪft/",
+       "pos": "v.",
+       "zh": "拿起，搬起，举起",
+       "type": "word"
+      },
+      {
+       "k": "L45_cake",
+       "w": "cake",
+       "ph": "/keɪk/",
+       "pos": "n.",
+       "zh": "饼，蛋糕",
+       "type": "word"
+      },
+      {
+       "k": "L45_biscuit",
+       "w": "biscuit",
+       "ph": "/'bɪskɪt/",
+       "pos": "n.",
+       "zh": "饼干",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L47",
+     "title": "L47-48",
+     "words": [
+      {
+       "k": "L47_like",
+       "w": "like",
+       "ph": "/laɪk/",
+       "pos": "v.",
+       "zh": "喜欢，想要",
+       "type": "word"
+      },
+      {
+       "k": "L47_want",
+       "w": "want",
+       "ph": "/wɒnt/",
+       "pos": "v.",
+       "zh": "想",
+       "type": "word"
+      },
+      {
+       "k": "L47_fresh",
+       "w": "fresh",
+       "ph": "/freʃ/",
+       "pos": "adj.",
+       "zh": "新鲜的",
+       "type": "word"
+      },
+      {
+       "k": "L47_egg",
+       "w": "egg",
+       "ph": "/eg/",
+       "pos": "n.",
+       "zh": "鸡蛋",
+       "type": "word"
+      },
+      {
+       "k": "L47_butter",
+       "w": "butter",
+       "ph": "/'bʌtə/",
+       "pos": "n.",
+       "zh": "黄油",
+       "type": "word"
+      },
+      {
+       "k": "L47_pure",
+       "w": "pure",
+       "ph": "/pjʊə/",
+       "pos": "adj.",
+       "zh": "纯净的",
+       "type": "word"
+      },
+      {
+       "k": "L47_honey",
+       "w": "honey",
+       "ph": "/'hʌni/",
+       "pos": "n.",
+       "zh": "蜂蜜",
+       "type": "word"
+      },
+      {
+       "k": "L47_ripe",
+       "w": "ripe",
+       "ph": "/raɪp/",
+       "pos": "adj.",
+       "zh": "成熟的",
+       "type": "word"
+      },
+      {
+       "k": "L47_banana",
+       "w": "banana",
+       "ph": "/bə'nɑːnə/",
+       "pos": "n.",
+       "zh": "香蕉",
+       "type": "word"
+      },
+      {
+       "k": "L47_jam",
+       "w": "jam",
+       "ph": "/dʒæm/",
+       "pos": "n.",
+       "zh": "果酱",
+       "type": "word"
+      },
+      {
+       "k": "L47_sweet",
+       "w": "sweet",
+       "ph": "/swiːt/",
+       "pos": "adj.",
+       "zh": "甜的",
+       "type": "word"
+      },
+      {
+       "k": "L47_orange",
+       "w": "orange",
+       "ph": "/'ɒrɪndʒ/",
+       "pos": "n.",
+       "zh": "橙",
+       "type": "word"
+      },
+      {
+       "k": "L47_Scotch whisky",
+       "w": "Scotch whisky",
+       "ph": "/'skɒtʃ-'wɪski/",
+       "pos": "",
+       "zh": "苏格兰威士忌",
+       "type": "phrase"
+      },
+      {
+       "k": "L47_choice",
+       "w": "choice",
+       "ph": "/tʃɔɪs/",
+       "pos": "adj.",
+       "zh": "上等的，精选的",
+       "type": "word"
+      },
+      {
+       "k": "L47_apple",
+       "w": "apple",
+       "ph": "/'æpl/",
+       "pos": "n.",
+       "zh": "苹果",
+       "type": "word"
+      },
+      {
+       "k": "L47_wine",
+       "w": "wine",
+       "ph": "/waɪn/",
+       "pos": "n.",
+       "zh": "酒，果酒",
+       "type": "word"
+      },
+      {
+       "k": "L47_beer",
+       "w": "beer",
+       "ph": "/bɪə/",
+       "pos": "n.",
+       "zh": "啤酒",
+       "type": "word"
+      },
+      {
+       "k": "L47_blackboard",
+       "w": "blackboard",
+       "ph": "/'blækbɔːd/",
+       "pos": "n.",
+       "zh": "黑板",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L49",
+     "title": "L49-50",
+     "words": [
+      {
+       "k": "L49_butcher",
+       "w": "butcher",
+       "ph": "/'bʊtʃə/",
+       "pos": "n.",
+       "zh": "卖肉的",
+       "type": "word"
+      },
+      {
+       "k": "L49_meat",
+       "w": "meat",
+       "ph": "/miːt/",
+       "pos": "n.",
+       "zh": "食用）肉",
+       "type": "word"
+      },
+      {
+       "k": "L49_beef",
+       "w": "beef",
+       "ph": "/biːf/",
+       "pos": "n.",
+       "zh": "牛肉",
+       "type": "word"
+      },
+      {
+       "k": "L49_lamb",
+       "w": "lamb",
+       "ph": "/læm/",
+       "pos": "n.",
+       "zh": "羔羊肉",
+       "type": "word"
+      },
+      {
+       "k": "L49_husband",
+       "w": "husband",
+       "ph": "/'hʌzbənd/",
+       "pos": "n.",
+       "zh": "丈夫",
+       "type": "word"
+      },
+      {
+       "k": "L49_steak",
+       "w": "steak",
+       "ph": "/steɪk/",
+       "pos": "n.",
+       "zh": "牛排",
+       "type": "word"
+      },
+      {
+       "k": "L49_mince",
+       "w": "mince",
+       "ph": "/mɪns/",
+       "pos": "n.",
+       "zh": "肉馅，绞肉",
+       "type": "word"
+      },
+      {
+       "k": "L49_chicken",
+       "w": "chicken",
+       "ph": "/'tʃɪkən/",
+       "pos": "n.",
+       "zh": "鸡",
+       "type": "word"
+      },
+      {
+       "k": "L49_tell",
+       "w": "tell",
+       "ph": "/tel/",
+       "pos": "v.",
+       "zh": "告诉",
+       "type": "word"
+      },
+      {
+       "k": "L49_truth",
+       "w": "truth",
+       "ph": "/truːθ/",
+       "pos": "n.",
+       "zh": "实情",
+       "type": "word"
+      },
+      {
+       "k": "L49_either",
+       "w": "either",
+       "ph": "/'aɪðə/",
+       "pos": "adv.",
+       "zh": "也（用于否定句）",
+       "type": "word"
+      },
+      {
+       "k": "L49_tomato",
+       "w": "tomato",
+       "ph": "/tə'mɑːtəʊ/",
+       "pos": "n.",
+       "zh": "西红柿",
+       "type": "word"
+      },
+      {
+       "k": "L49_potato",
+       "w": "potato",
+       "ph": "/pə'teɪtəʊ/",
+       "pos": "n.",
+       "zh": "土豆",
+       "type": "word"
+      },
+      {
+       "k": "L49_cabbage",
+       "w": "cabbage",
+       "ph": "/'kæbɪdʒ/",
+       "pos": "n.",
+       "zh": "卷心菜",
+       "type": "word"
+      },
+      {
+       "k": "L49_lettuce",
+       "w": "lettuce",
+       "ph": "/'letɪs/",
+       "pos": "n.",
+       "zh": "莴苣",
+       "type": "word"
+      },
+      {
+       "k": "L49_pea",
+       "w": "pea",
+       "ph": "/piː/",
+       "pos": "n.",
+       "zh": "豌豆",
+       "type": "word"
+      },
+      {
+       "k": "L49_bean",
+       "w": "bean",
+       "ph": "/biːn/",
+       "pos": "n.",
+       "zh": "豆角",
+       "type": "word"
+      },
+      {
+       "k": "L49_pear",
+       "w": "pear",
+       "ph": "/peə/",
+       "pos": "n.",
+       "zh": "梨",
+       "type": "word"
+      },
+      {
+       "k": "L49_grape",
+       "w": "grape",
+       "ph": "/greɪp/",
+       "pos": "n.",
+       "zh": "葡萄",
+       "type": "word"
+      },
+      {
+       "k": "L49_peach",
+       "w": "peach",
+       "ph": "/piːtʃ/",
+       "pos": "n.",
+       "zh": "桃",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "name": "阶段二 · 进阶 L51-82",
+   "units": [
+    {
+     "id": "L51",
+     "title": "L51-52",
+     "words": [
+      {
+       "k": "L51_Greece",
+       "w": "Greece",
+       "ph": "/griːs/",
+       "pos": "n.",
+       "zh": "希腊",
+       "type": "word"
+      },
+      {
+       "k": "L51_climate",
+       "w": "climate",
+       "ph": "/'klaɪmɪt/",
+       "pos": "n.",
+       "zh": "气候",
+       "type": "word"
+      },
+      {
+       "k": "L51_country",
+       "w": "country",
+       "ph": "/'kʌntri/",
+       "pos": "n.",
+       "zh": "国家",
+       "type": "word"
+      },
+      {
+       "k": "L51_pleasant",
+       "w": "pleasant",
+       "ph": "/'plezənt/",
+       "pos": "adj.",
+       "zh": "宜人的",
+       "type": "word"
+      },
+      {
+       "k": "L51_weather",
+       "w": "weather",
+       "ph": "/'weðə/",
+       "pos": "n.",
+       "zh": "天气",
+       "type": "word"
+      },
+      {
+       "k": "L51_spring",
+       "w": "spring",
+       "ph": "/sprɪŋ/",
+       "pos": "n.",
+       "zh": "春季",
+       "type": "word"
+      },
+      {
+       "k": "L51_windy",
+       "w": "windy",
+       "ph": "/'wɪndi/",
+       "pos": "adj.",
+       "zh": "有风的",
+       "type": "word"
+      },
+      {
+       "k": "L51_warm",
+       "w": "warm",
+       "ph": "/wɔːm/",
+       "pos": "adj.",
+       "zh": "温暖的",
+       "type": "word"
+      },
+      {
+       "k": "L51_rain",
+       "w": "rain",
+       "ph": "/reɪn/",
+       "pos": "v.",
+       "zh": "下雨",
+       "type": "word"
+      },
+      {
+       "k": "L51_sometimes",
+       "w": "sometimes",
+       "ph": "/'sʌmtaɪmz/",
+       "pos": "adv.",
+       "zh": "有时",
+       "type": "word"
+      },
+      {
+       "k": "L51_summer",
+       "w": "summer",
+       "ph": "/'sʌmə/",
+       "pos": "n.",
+       "zh": "夏天",
+       "type": "word"
+      },
+      {
+       "k": "L51_autumn",
+       "w": "autumn",
+       "ph": "/'ɔːtəm/",
+       "pos": "n.",
+       "zh": "秋天",
+       "type": "word"
+      },
+      {
+       "k": "L51_winter",
+       "w": "winter",
+       "ph": "/'wɪntə/",
+       "pos": "n.",
+       "zh": "冬天",
+       "type": "word"
+      },
+      {
+       "k": "L51_snow",
+       "w": "snow",
+       "ph": "/snəʊ/",
+       "pos": "v.",
+       "zh": "下雪",
+       "type": "word"
+      },
+      {
+       "k": "L51_January",
+       "w": "January",
+       "ph": "/'dʒænjuəri/",
+       "pos": "n.",
+       "zh": "1月",
+       "type": "word"
+      },
+      {
+       "k": "L51_February",
+       "w": "February",
+       "ph": "/'februəri/",
+       "pos": "n.",
+       "zh": "2月",
+       "type": "word"
+      },
+      {
+       "k": "L51_March",
+       "w": "March",
+       "ph": "/mɑːtʃ/",
+       "pos": "n.",
+       "zh": "3月",
+       "type": "word"
+      },
+      {
+       "k": "L51_April",
+       "w": "April",
+       "ph": "/'eɪprəl/",
+       "pos": "n.",
+       "zh": "4月",
+       "type": "word"
+      },
+      {
+       "k": "L51_May",
+       "w": "May",
+       "ph": "/meɪ/",
+       "pos": "n.",
+       "zh": "5月",
+       "type": "word"
+      },
+      {
+       "k": "L51_June",
+       "w": "June",
+       "ph": "/dʒuːn/",
+       "pos": "n.",
+       "zh": "6月",
+       "type": "word"
+      },
+      {
+       "k": "L51_July",
+       "w": "July",
+       "ph": "/dʒu'laɪ/",
+       "pos": "n.",
+       "zh": "7月",
+       "type": "word"
+      },
+      {
+       "k": "L51_August",
+       "w": "August",
+       "ph": "/'ɔːgəst/",
+       "pos": "n.",
+       "zh": "8月",
+       "type": "word"
+      },
+      {
+       "k": "L51_September",
+       "w": "September",
+       "ph": "/sep'tembə/",
+       "pos": "n.",
+       "zh": "9月",
+       "type": "word"
+      },
+      {
+       "k": "L51_October",
+       "w": "October",
+       "ph": "/ɒk'təʊbə/",
+       "pos": "n.",
+       "zh": "10月",
+       "type": "word"
+      },
+      {
+       "k": "L51_November",
+       "w": "November",
+       "ph": "/nəʊ'vembə/",
+       "pos": "n.",
+       "zh": "11月",
+       "type": "word"
+      },
+      {
+       "k": "L51_December",
+       "w": "December",
+       "ph": "/dɪ'sembə/",
+       "pos": "n.",
+       "zh": "12月",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L53",
+     "title": "L53-54",
+     "words": [
+      {
+       "k": "L53_mild",
+       "w": "mild",
+       "ph": "/maɪld/",
+       "pos": "adj.",
+       "zh": "温和的，温暖的",
+       "type": "word"
+      },
+      {
+       "k": "L53_always",
+       "w": "always",
+       "ph": "/'ɔːlweɪz/",
+       "pos": "adv.",
+       "zh": "总是",
+       "type": "word"
+      },
+      {
+       "k": "L53_north",
+       "w": "north",
+       "ph": "/nɔːθ/",
+       "pos": "n.",
+       "zh": "北方",
+       "type": "word"
+      },
+      {
+       "k": "L53_east",
+       "w": "east",
+       "ph": "/iːst/",
+       "pos": "n.",
+       "zh": "东方",
+       "type": "word"
+      },
+      {
+       "k": "L53_wet",
+       "w": "wet",
+       "ph": "/wet/",
+       "pos": "adj.",
+       "zh": "潮湿的",
+       "type": "word"
+      },
+      {
+       "k": "L53_west",
+       "w": "west",
+       "ph": "/west/",
+       "pos": "n.",
+       "zh": "西方",
+       "type": "word"
+      },
+      {
+       "k": "L53_south",
+       "w": "south",
+       "ph": "/saʊθ/",
+       "pos": "n.",
+       "zh": "南方",
+       "type": "word"
+      },
+      {
+       "k": "L53_season",
+       "w": "season",
+       "ph": "/'siːzən/",
+       "pos": "n.",
+       "zh": "季节",
+       "type": "word"
+      },
+      {
+       "k": "L53_best",
+       "w": "best",
+       "ph": "/best/",
+       "pos": "adv.",
+       "zh": "最",
+       "type": "word"
+      },
+      {
+       "k": "L53_night",
+       "w": "night",
+       "ph": "/naɪt/",
+       "pos": "n.",
+       "zh": "夜晚",
+       "type": "word"
+      },
+      {
+       "k": "L53_rise",
+       "w": "rise",
+       "ph": "/raɪz/",
+       "pos": "v.",
+       "zh": "升起",
+       "type": "word"
+      },
+      {
+       "k": "L53_early",
+       "w": "early",
+       "ph": "/'ɜːli/",
+       "pos": "adv.",
+       "zh": "早",
+       "type": "word"
+      },
+      {
+       "k": "L53_set",
+       "w": "set",
+       "ph": "/set/",
+       "pos": "v.",
+       "zh": "（太阳）落下去",
+       "type": "word"
+      },
+      {
+       "k": "L53_late",
+       "w": "late",
+       "ph": "/leɪt/",
+       "pos": "adv.",
+       "zh": "晚，迟",
+       "type": "word"
+      },
+      {
+       "k": "L53_interesting",
+       "w": "interesting",
+       "ph": "/'ɪntrəstɪŋ/",
+       "pos": "adj.",
+       "zh": "有趣的，有意思的",
+       "type": "word"
+      },
+      {
+       "k": "L53_subject",
+       "w": "subject",
+       "ph": "/'sʌbdʒɪkt/",
+       "pos": "n.",
+       "zh": "话题",
+       "type": "word"
+      },
+      {
+       "k": "L53_conversation",
+       "w": "conversation",
+       "ph": "/ˌkɒnvə'seɪʃən/",
+       "pos": "n.",
+       "zh": "谈话",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L55",
+     "title": "L55-56",
+     "words": [
+      {
+       "k": "L55_live",
+       "w": "live",
+       "ph": "/lɪv/",
+       "pos": "v.",
+       "zh": "住，生活",
+       "type": "word"
+      },
+      {
+       "k": "L55_stay",
+       "w": "stay",
+       "ph": "/steɪ/",
+       "pos": "v.",
+       "zh": "呆在，停留",
+       "type": "word"
+      },
+      {
+       "k": "L55_home",
+       "w": "home",
+       "ph": "/həʊm/",
+       "pos": "n.",
+       "zh": "家",
+       "type": "word"
+      },
+      {
+       "k": "L55_housework",
+       "w": "housework",
+       "ph": "/'haʊswɜːk/",
+       "pos": "n.",
+       "zh": "家务",
+       "type": "word"
+      },
+      {
+       "k": "L55_lunch",
+       "w": "lunch",
+       "ph": "/lʌntʃ/",
+       "pos": "n.",
+       "zh": "午饭",
+       "type": "word"
+      },
+      {
+       "k": "L55_afternoon",
+       "w": "afternoon",
+       "ph": "/ˌɑːftə'nuːn/",
+       "pos": "n.",
+       "zh": "下午",
+       "type": "word"
+      },
+      {
+       "k": "L55_usually",
+       "w": "usually",
+       "ph": "/'juːʒuəli/",
+       "pos": "adv.",
+       "zh": "通常",
+       "type": "word"
+      },
+      {
+       "k": "L55_together",
+       "w": "together",
+       "ph": "/tə'geðə/",
+       "pos": "adv.",
+       "zh": "一起",
+       "type": "word"
+      },
+      {
+       "k": "L55_evening",
+       "w": "evening",
+       "ph": "/'iːvnɪŋ/",
+       "pos": "n.",
+       "zh": "晚上",
+       "type": "word"
+      },
+      {
+       "k": "L55_arrive",
+       "w": "arrive",
+       "ph": "/ə'raɪv/",
+       "pos": "v.",
+       "zh": "到达",
+       "type": "word"
+      },
+      {
+       "k": "L55_night",
+       "w": "night",
+       "ph": "/naɪt/",
+       "pos": "n.",
+       "zh": "夜间",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L57",
+     "title": "L57-58",
+     "words": [
+      {
+       "k": "L57_o'clock",
+       "w": "o'clock",
+       "ph": "/ə'klɒk/",
+       "pos": "adv.",
+       "zh": "点钟",
+       "type": "word"
+      },
+      {
+       "k": "L57_shop",
+       "w": "shop",
+       "ph": "/ʃɒp/",
+       "pos": "n.",
+       "zh": "商店",
+       "type": "word"
+      },
+      {
+       "k": "L57_moment",
+       "w": "moment",
+       "ph": "/'məʊmənt/",
+       "pos": "n.",
+       "zh": "片刻，瞬间",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L59",
+     "title": "L59-60",
+     "words": [
+      {
+       "k": "L59_envelope",
+       "w": "envelope",
+       "ph": "/'envələʊp/",
+       "pos": "n.",
+       "zh": "信封",
+       "type": "word"
+      },
+      {
+       "k": "L59_writing paper",
+       "w": "writing paper",
+       "ph": "/'raɪtɪŋ-'peɪpə/",
+       "pos": "",
+       "zh": "信纸",
+       "type": "phrase"
+      },
+      {
+       "k": "L59_shop assistant",
+       "w": "shop assistant",
+       "ph": "/'ʃɒp-ə'sɪstənt/",
+       "pos": "",
+       "zh": "售货员",
+       "type": "phrase"
+      },
+      {
+       "k": "L59_size",
+       "w": "size",
+       "ph": "/saɪz/",
+       "pos": "n.",
+       "zh": "尺寸，尺码，大小",
+       "type": "word"
+      },
+      {
+       "k": "L59_pad",
+       "w": "pad",
+       "ph": "/pæd/",
+       "pos": "n.",
+       "zh": "信笺簿",
+       "type": "word"
+      },
+      {
+       "k": "L59_glue",
+       "w": "glue",
+       "ph": "/gluː/",
+       "pos": "n.",
+       "zh": "胶水",
+       "type": "word"
+      },
+      {
+       "k": "L59_chalk",
+       "w": "chalk",
+       "ph": "/tʃɔːk/",
+       "pos": "n.",
+       "zh": "粉笔",
+       "type": "word"
+      },
+      {
+       "k": "L59_change",
+       "w": "change",
+       "ph": "/tʃeɪndʒ/",
+       "pos": "n.",
+       "zh": "零钱，找给的钱",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L61",
+     "title": "L61-62",
+     "words": [
+      {
+       "k": "L61_feel",
+       "w": "feel",
+       "ph": "/fi:l/",
+       "pos": "v.",
+       "zh": "感觉",
+       "type": "word"
+      },
+      {
+       "k": "L61_look",
+       "w": "look",
+       "ph": "/lʊk/",
+       "pos": "v.",
+       "zh": "看（起来）",
+       "type": "word"
+      },
+      {
+       "k": "L61_must",
+       "w": "must",
+       "ph": "/mʌst/",
+       "pos": "modal v.",
+       "zh": "必须",
+       "type": "word"
+      },
+      {
+       "k": "L61_call",
+       "w": "call",
+       "ph": "/kɔ:l/",
+       "pos": "v.",
+       "zh": "叫，请",
+       "type": "word"
+      },
+      {
+       "k": "L61_doctor",
+       "w": "doctor",
+       "ph": "/'dɒktə/",
+       "pos": "n.",
+       "zh": "医生",
+       "type": "word"
+      },
+      {
+       "k": "L61_telephone",
+       "w": "telephone",
+       "ph": "/'telɪfəʊn/",
+       "pos": "n.",
+       "zh": "电话",
+       "type": "word"
+      },
+      {
+       "k": "L61_remember",
+       "w": "remember",
+       "ph": "/rɪ'membə/",
+       "pos": "v.",
+       "zh": "记得，记住",
+       "type": "word"
+      },
+      {
+       "k": "L61_mouth",
+       "w": "mouth",
+       "ph": "/maʊθ/",
+       "pos": "n.",
+       "zh": "嘴",
+       "type": "word"
+      },
+      {
+       "k": "L61_tongue",
+       "w": "tongue",
+       "ph": "/tʌŋ/",
+       "pos": "n.",
+       "zh": "舌头",
+       "type": "word"
+      },
+      {
+       "k": "L61_bad",
+       "w": "bad",
+       "ph": "/bæd/",
+       "pos": "adj.",
+       "zh": "坏的，严重的",
+       "type": "word"
+      },
+      {
+       "k": "L61_cold",
+       "w": "cold",
+       "ph": "/kəʊld/",
+       "pos": "n.",
+       "zh": "感冒",
+       "type": "word"
+      },
+      {
+       "k": "L61_news",
+       "w": "news",
+       "ph": "/nju:z/",
+       "pos": "n.",
+       "zh": "消息",
+       "type": "word"
+      },
+      {
+       "k": "L61_headache",
+       "w": "headache",
+       "ph": "/'hedeɪk/",
+       "pos": "n.",
+       "zh": "头痛",
+       "type": "word"
+      },
+      {
+       "k": "L61_aspirin",
+       "w": "aspirin",
+       "ph": "/'æsprɪn/",
+       "pos": "n.",
+       "zh": "阿斯匹林",
+       "type": "word"
+      },
+      {
+       "k": "L61_earache",
+       "w": "earache",
+       "ph": "/'ɪəreɪk/",
+       "pos": "n.",
+       "zh": "耳痛",
+       "type": "word"
+      },
+      {
+       "k": "L61_toothache",
+       "w": "toothache",
+       "ph": "/'tu:θeɪk/",
+       "pos": "n.",
+       "zh": "牙痛",
+       "type": "word"
+      },
+      {
+       "k": "L61_dentist",
+       "w": "dentist",
+       "ph": "/'dentɪst/",
+       "pos": "n.",
+       "zh": "牙医",
+       "type": "word"
+      },
+      {
+       "k": "L61_stomach ache",
+       "w": "stomach ache",
+       "ph": "/'stʌmək-eɪk/",
+       "pos": "",
+       "zh": "胃痛",
+       "type": "phrase"
+      },
+      {
+       "k": "L61_medicine",
+       "w": "medicine",
+       "ph": "/'medɪsn/",
+       "pos": "n.",
+       "zh": "药",
+       "type": "word"
+      },
+      {
+       "k": "L61_temperature",
+       "w": "temperature",
+       "ph": "/'temprətʃə/",
+       "pos": "n.",
+       "zh": "温度",
+       "type": "word"
+      },
+      {
+       "k": "L61_flu",
+       "w": "flu",
+       "ph": "/flu:/",
+       "pos": "n.",
+       "zh": "流行性感冒",
+       "type": "word"
+      },
+      {
+       "k": "L61_measles",
+       "w": "measles",
+       "ph": "/'mi:zəlz/",
+       "pos": "n.",
+       "zh": "麻疹",
+       "type": "word"
+      },
+      {
+       "k": "L61_mumps",
+       "w": "mumps",
+       "ph": "/mʌmps/",
+       "pos": "n.",
+       "zh": "腮腺炎",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L63",
+     "title": "L63-64",
+     "words": [
+      {
+       "k": "L63_better",
+       "w": "better",
+       "ph": "/'betə/",
+       "pos": "adj.",
+       "zh": "形容词",
+       "type": "word"
+      },
+      {
+       "k": "L63_certainly",
+       "w": "certainly",
+       "ph": "/'sɜ:tnli/",
+       "pos": "adv.",
+       "zh": "当然",
+       "type": "word"
+      },
+      {
+       "k": "L63_yet",
+       "w": "yet",
+       "ph": "/jet/",
+       "pos": "adv.",
+       "zh": "还，仍",
+       "type": "word"
+      },
+      {
+       "k": "L63_rich",
+       "w": "rich",
+       "ph": "/rɪtʃ/",
+       "pos": "adj.",
+       "zh": "油腻的",
+       "type": "word"
+      },
+      {
+       "k": "L63_food",
+       "w": "food",
+       "ph": "/fu:d/",
+       "pos": "n.",
+       "zh": "食物",
+       "type": "word"
+      },
+      {
+       "k": "L63_remain",
+       "w": "remain",
+       "ph": "/rɪ'meɪn/",
+       "pos": "v.",
+       "zh": "保持，继续",
+       "type": "word"
+      },
+      {
+       "k": "L63_play",
+       "w": "play",
+       "ph": "/pleɪ/",
+       "pos": "v.",
+       "zh": "玩",
+       "type": "word"
+      },
+      {
+       "k": "L63_match",
+       "w": "match",
+       "ph": "/mætʃ/",
+       "pos": "n.",
+       "zh": "火柴",
+       "type": "word"
+      },
+      {
+       "k": "L63_talk",
+       "w": "talk",
+       "ph": "/tɔ:k/",
+       "pos": "v.",
+       "zh": "谈话",
+       "type": "word"
+      },
+      {
+       "k": "L63_library",
+       "w": "library",
+       "ph": "/'laɪbrəri/",
+       "pos": "n.",
+       "zh": "图书馆",
+       "type": "word"
+      },
+      {
+       "k": "L63_drive",
+       "w": "drive",
+       "ph": "/draɪv/",
+       "pos": "v.",
+       "zh": "开车",
+       "type": "word"
+      },
+      {
+       "k": "L63_so",
+       "w": "so",
+       "ph": "/səʊ/",
+       "pos": "adv.",
+       "zh": "如此地",
+       "type": "word"
+      },
+      {
+       "k": "L63_quickly",
+       "w": "quickly",
+       "ph": "/'kwɪkli/",
+       "pos": "adv.",
+       "zh": "快地",
+       "type": "word"
+      },
+      {
+       "k": "L63_break",
+       "w": "break",
+       "ph": "/breɪk/",
+       "pos": "v.",
+       "zh": "打破",
+       "type": "word"
+      },
+      {
+       "k": "L63_noise",
+       "w": "noise",
+       "ph": "/nɔɪz/",
+       "pos": "n.",
+       "zh": "喧闹声",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L65",
+     "title": "L65-66",
+     "words": [
+      {
+       "k": "L65_Dad",
+       "w": "Dad",
+       "ph": "/dæd/",
+       "pos": "n.",
+       "zh": "爸（儿语）",
+       "type": "word"
+      },
+      {
+       "k": "L65_key",
+       "w": "key",
+       "ph": "/ki:/",
+       "pos": "n.",
+       "zh": "钥匙",
+       "type": "word"
+      },
+      {
+       "k": "L65_baby",
+       "w": "baby",
+       "ph": "/'beɪbi/",
+       "pos": "n.",
+       "zh": "婴儿",
+       "type": "word"
+      },
+      {
+       "k": "L65_hear",
+       "w": "hear",
+       "ph": "/hɪə/",
+       "pos": "v.",
+       "zh": "听见",
+       "type": "word"
+      },
+      {
+       "k": "L65_enjoy",
+       "w": "enjoy",
+       "ph": "/ɪn'dʒɔɪ/",
+       "pos": "v.",
+       "zh": "玩得快活",
+       "type": "word"
+      },
+      {
+       "k": "L65_yourself",
+       "w": "yourself",
+       "ph": "/jɔ:'self/",
+       "pos": "pron.",
+       "zh": "你自己",
+       "type": "word"
+      },
+      {
+       "k": "L65_ourselves",
+       "w": "ourselves",
+       "ph": "/ˌaʊə'selvz/",
+       "pos": "pron.",
+       "zh": "我们自己",
+       "type": "word"
+      },
+      {
+       "k": "L65_mum",
+       "w": "mum",
+       "ph": "/mʌm/",
+       "pos": "n.",
+       "zh": "妈妈",
+       "type": "word"
+      },
+      {
+       "k": "L65_myself",
+       "w": "myself",
+       "ph": "/maɪ'self/",
+       "pos": "pron.",
+       "zh": "我自己",
+       "type": "word"
+      },
+      {
+       "k": "L65_themselves",
+       "w": "themselves",
+       "ph": "/ðəm'selvz/",
+       "pos": "pron.",
+       "zh": "他们自己",
+       "type": "word"
+      },
+      {
+       "k": "L65_himself",
+       "w": "himself",
+       "ph": "/hɪm'self /",
+       "pos": "pron.",
+       "zh": "他自己",
+       "type": "word"
+      },
+      {
+       "k": "L65_herself",
+       "w": "herself",
+       "ph": "/hɜ:'self/",
+       "pos": "pron.",
+       "zh": "她自己",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L67",
+     "title": "L67-68",
+     "words": [
+      {
+       "k": "L67_greengrocer",
+       "w": "greengrocer",
+       "ph": "/'gri:nˌgrəʊsə/",
+       "pos": "n.",
+       "zh": "蔬菜水果零售商",
+       "type": "word"
+      },
+      {
+       "k": "L67_absent",
+       "w": "absent",
+       "ph": "/'æbsnt/",
+       "pos": "adj.",
+       "zh": "缺席的",
+       "type": "word"
+      },
+      {
+       "k": "L67_Monday",
+       "w": "Monday",
+       "ph": "/'mʌndi/",
+       "pos": "n.",
+       "zh": "星期一",
+       "type": "word"
+      },
+      {
+       "k": "L67_Tuesday",
+       "w": "Tuesday",
+       "ph": "/'tju:zdi/",
+       "pos": "n.",
+       "zh": "星期二",
+       "type": "word"
+      },
+      {
+       "k": "L67_Wednesday",
+       "w": "Wednesday",
+       "ph": "/'wenzdi/",
+       "pos": "n.",
+       "zh": "星期三",
+       "type": "word"
+      },
+      {
+       "k": "L67_Thursday",
+       "w": "Thursday",
+       "ph": "/'θɜ:zdi/",
+       "pos": "n.",
+       "zh": "星期四",
+       "type": "word"
+      },
+      {
+       "k": "L67_keep",
+       "w": "keep",
+       "ph": "/ki:p/",
+       "pos": "v.",
+       "zh": "（身体健康）处于（状况）",
+       "type": "word"
+      },
+      {
+       "k": "L67_spend",
+       "w": "spend",
+       "ph": "/spend/",
+       "pos": "v.",
+       "zh": "度过",
+       "type": "word"
+      },
+      {
+       "k": "L67_weekend",
+       "w": "weekend",
+       "ph": "/'wi:kend/",
+       "pos": "n.",
+       "zh": "周末",
+       "type": "word"
+      },
+      {
+       "k": "L67_church",
+       "w": "church",
+       "ph": "/tʃɜ:tʃ/",
+       "pos": "n.",
+       "zh": "教堂",
+       "type": "word"
+      },
+      {
+       "k": "L67_dairy",
+       "w": "dairy",
+       "ph": "/'deəri/",
+       "pos": "n.",
+       "zh": "乳品店",
+       "type": "word"
+      },
+      {
+       "k": "L67_baker",
+       "w": "baker",
+       "ph": "/'beɪkə/",
+       "pos": "n.",
+       "zh": "面包师傅",
+       "type": "word"
+      },
+      {
+       "k": "L67_grocer",
+       "w": "grocer",
+       "ph": "/'grəʊsə/",
+       "pos": "n.",
+       "zh": "食品杂货商",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L69",
+     "title": "L69-70",
+     "words": [
+      {
+       "k": "L69_year",
+       "w": "year",
+       "ph": "/jɪə/",
+       "pos": "n.",
+       "zh": "年",
+       "type": "word"
+      },
+      {
+       "k": "L69_race",
+       "w": "race",
+       "ph": "/reɪs/",
+       "pos": "n.",
+       "zh": "比赛",
+       "type": "word"
+      },
+      {
+       "k": "L69_town",
+       "w": "town",
+       "ph": "/taʊn/",
+       "pos": "n.",
+       "zh": "城镇",
+       "type": "word"
+      },
+      {
+       "k": "L69_crowd",
+       "w": "crowd",
+       "ph": "/kraʊd/",
+       "pos": "n.",
+       "zh": "人群",
+       "type": "word"
+      },
+      {
+       "k": "L69_stand",
+       "w": "stand",
+       "ph": "/stænd/",
+       "pos": "v.",
+       "zh": "站立",
+       "type": "word"
+      },
+      {
+       "k": "L69_exciting",
+       "w": "exciting",
+       "ph": "/ɪk'saɪtɪŋ/",
+       "pos": "adj.",
+       "zh": "使人激动的",
+       "type": "word"
+      },
+      {
+       "k": "L69_just",
+       "w": "just",
+       "ph": "/dʒʌst/",
+       "pos": "adv.",
+       "zh": "正好，恰好",
+       "type": "word"
+      },
+      {
+       "k": "L69_finish",
+       "w": "finish",
+       "ph": "/'fɪnɪʃ/",
+       "pos": "n.",
+       "zh": "结尾，结束",
+       "type": "word"
+      },
+      {
+       "k": "L69_stationer",
+       "w": "stationer",
+       "ph": "/'steɪʃənə/",
+       "pos": "n.",
+       "zh": "文具商",
+       "type": "word"
+      },
+      {
+       "k": "L69_Denmark",
+       "w": "Denmark",
+       "ph": "/'denmɑ:k/",
+       "pos": "n.",
+       "zh": "丹麦",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L71",
+     "title": "L71-72",
+     "words": [
+      {
+       "k": "L71_awful",
+       "w": "awful",
+       "ph": "/'ɔ:fəl/",
+       "pos": "adj.",
+       "zh": "让人讨厌的，坏的",
+       "type": "word"
+      },
+      {
+       "k": "L71_telephone",
+       "w": "telephone",
+       "ph": "/'telɪfəʊn/",
+       "pos": "v.",
+       "zh": "&",
+       "type": "word"
+      },
+      {
+       "k": "L71_time",
+       "w": "time",
+       "ph": "/taɪm/",
+       "pos": "n.",
+       "zh": "次（数）",
+       "type": "word"
+      },
+      {
+       "k": "L71_answer",
+       "w": "answer",
+       "ph": "/'ɑ:nsə/",
+       "pos": "v.",
+       "zh": "接（电话）",
+       "type": "word"
+      },
+      {
+       "k": "L71_last",
+       "w": "last",
+       "ph": "/lɑ:st/",
+       "pos": "adj.",
+       "zh": "最后的，前一次的",
+       "type": "word"
+      },
+      {
+       "k": "L71_phone",
+       "w": "phone",
+       "ph": "/fəʊn/",
+       "pos": "n.",
+       "zh": "电话",
+       "type": "word"
+      },
+      {
+       "k": "L71_again",
+       "w": "again",
+       "ph": "/ə'gen/",
+       "pos": "adv.",
+       "zh": "又一次地",
+       "type": "word"
+      },
+      {
+       "k": "L71_say",
+       "w": "say",
+       "ph": "/seɪ/",
+       "pos": "",
+       "zh": "说",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L73",
+     "title": "L73-74",
+     "words": [
+      {
+       "k": "L73_week",
+       "w": "week",
+       "ph": "/wi:k/",
+       "pos": "n.",
+       "zh": "周",
+       "type": "word"
+      },
+      {
+       "k": "L73_London",
+       "w": "London",
+       "ph": "/'lʌndən/",
+       "pos": "n.",
+       "zh": "伦敦",
+       "type": "word"
+      },
+      {
+       "k": "L73_suddenly",
+       "w": "suddenly",
+       "ph": "/'sʌdnli/",
+       "pos": "adv.",
+       "zh": "突然地",
+       "type": "word"
+      },
+      {
+       "k": "L73_bus stop",
+       "w": "bus stop",
+       "ph": "/'bʌs-stɒp/",
+       "pos": "",
+       "zh": "公共汽车站",
+       "type": "phrase"
+      },
+      {
+       "k": "L73_smile",
+       "w": "smile",
+       "ph": "/smaɪl/",
+       "pos": "v.",
+       "zh": "微笑",
+       "type": "word"
+      },
+      {
+       "k": "L73_pleasantly",
+       "w": "pleasantly",
+       "ph": "/'plezəntli/",
+       "pos": "adv.",
+       "zh": "愉快地",
+       "type": "word"
+      },
+      {
+       "k": "L73_understand",
+       "w": "understand",
+       "ph": "/ˌʌndə'stænd/",
+       "pos": "",
+       "zh": "懂，明白",
+       "type": "word"
+      },
+      {
+       "k": "L73_speak",
+       "w": "speak",
+       "ph": "/spi:k/",
+       "pos": "",
+       "zh": "讲，说",
+       "type": "word"
+      },
+      {
+       "k": "L73_hand",
+       "w": "hand",
+       "ph": "/hænd/",
+       "pos": "n.",
+       "zh": "手",
+       "type": "word"
+      },
+      {
+       "k": "L73_pocket",
+       "w": "pocket",
+       "ph": "/'pɒkɪt/",
+       "pos": "n.",
+       "zh": "衣袋",
+       "type": "word"
+      },
+      {
+       "k": "L73_phrasebook",
+       "w": "phrasebook",
+       "ph": "/'freɪzbʊk/",
+       "pos": "n.",
+       "zh": "短语手册，常用语手册",
+       "type": "word"
+      },
+      {
+       "k": "L73_phrase",
+       "w": "phrase",
+       "ph": "/freɪz/",
+       "pos": "n.",
+       "zh": "短语",
+       "type": "word"
+      },
+      {
+       "k": "L73_slowly",
+       "w": "slowly",
+       "ph": "/'sləʊli/",
+       "pos": "adv.",
+       "zh": "缓慢地",
+       "type": "word"
+      },
+      {
+       "k": "L73_hurriedly",
+       "w": "hurriedly",
+       "ph": "/'hʌridli/",
+       "pos": "adv.",
+       "zh": "匆忙地",
+       "type": "word"
+      },
+      {
+       "k": "L73_cut",
+       "w": "cut",
+       "ph": "/kʌt/",
+       "pos": "",
+       "zh": "割，切",
+       "type": "word"
+      },
+      {
+       "k": "L73_thirstily",
+       "w": "thirstily",
+       "ph": "/'θɜ:stili/",
+       "pos": "adv.",
+       "zh": "口渴地",
+       "type": "word"
+      },
+      {
+       "k": "L73_go",
+       "w": "go",
+       "ph": "/gəʊ/",
+       "pos": "",
+       "zh": "走",
+       "type": "word"
+      },
+      {
+       "k": "L73_greet",
+       "w": "greet",
+       "ph": "/gri:t/",
+       "pos": "v.",
+       "zh": "问候，打招呼",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L75",
+     "title": "L75-76",
+     "words": [
+      {
+       "k": "L75_ago",
+       "w": "ago",
+       "ph": "/ə'gəʊ/",
+       "pos": "adv.",
+       "zh": "以前",
+       "type": "word"
+      },
+      {
+       "k": "L75_buy",
+       "w": "buy",
+       "ph": "/baɪ/",
+       "pos": "",
+       "zh": "买",
+       "type": "word"
+      },
+      {
+       "k": "L75_pair",
+       "w": "pair",
+       "ph": "/peə/",
+       "pos": "n.",
+       "zh": "双，对",
+       "type": "word"
+      },
+      {
+       "k": "L75_fashion",
+       "w": "fashion",
+       "ph": "/'fæʃən/",
+       "pos": "n.",
+       "zh": "（服装的）流行式样",
+       "type": "word"
+      },
+      {
+       "k": "L75_uncomfortable",
+       "w": "uncomfortable",
+       "ph": "/ʌn'kʌmftəbəl/",
+       "pos": "adj.",
+       "zh": "不舒服的",
+       "type": "word"
+      },
+      {
+       "k": "L75_wear",
+       "w": "wear",
+       "ph": "/weə/",
+       "pos": "",
+       "zh": "穿着",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L77",
+     "title": "L77-78",
+     "words": [
+      {
+       "k": "L77_appointment",
+       "w": "appointment",
+       "ph": "/ə'pɔɪntmənt/",
+       "pos": "n.",
+       "zh": "约会，预约",
+       "type": "word"
+      },
+      {
+       "k": "L77_urgent",
+       "w": "urgent",
+       "ph": "/'ɜ:dʒənt/",
+       "pos": "adj.",
+       "zh": "紧急的，急迫的",
+       "type": "word"
+      },
+      {
+       "k": "L77_till",
+       "w": "till",
+       "ph": "/tɪl/",
+       "pos": "prep.",
+       "zh": "直到……为止",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L79",
+     "title": "L79-80",
+     "words": [
+      {
+       "k": "L79_shopping",
+       "w": "shopping",
+       "ph": "/'ʃɒpɪŋ/",
+       "pos": "n.",
+       "zh": "购物",
+       "type": "word"
+      },
+      {
+       "k": "L79_list",
+       "w": "list",
+       "ph": "/lɪst/",
+       "pos": "n.",
+       "zh": "单子",
+       "type": "word"
+      },
+      {
+       "k": "L79_vegetable",
+       "w": "vegetable",
+       "ph": "/'vedʒtəbəl/",
+       "pos": "n.",
+       "zh": "蔬菜",
+       "type": "word"
+      },
+      {
+       "k": "L79_need",
+       "w": "need",
+       "ph": "/ni:d/",
+       "pos": "v.",
+       "zh": "需要",
+       "type": "word"
+      },
+      {
+       "k": "L79_hope",
+       "w": "hope",
+       "ph": "/həʊp/",
+       "pos": "v.",
+       "zh": "希望",
+       "type": "word"
+      },
+      {
+       "k": "L79_thing",
+       "w": "thing",
+       "ph": "/θɪŋ/",
+       "pos": "n.",
+       "zh": "事情",
+       "type": "word"
+      },
+      {
+       "k": "L79_money",
+       "w": "money",
+       "ph": "/'mʌni/",
+       "pos": "n.",
+       "zh": "钱",
+       "type": "word"
+      },
+      {
+       "k": "L79_groceries",
+       "w": "groceries",
+       "ph": "/'grəʊsəriz/",
+       "pos": "n.",
+       "zh": "食品杂货",
+       "type": "word"
+      },
+      {
+       "k": "L79_fruit",
+       "w": "fruit",
+       "ph": "/fru:t/",
+       "pos": "n.",
+       "zh": "水果",
+       "type": "word"
+      },
+      {
+       "k": "L79_stationery",
+       "w": "stationery",
+       "ph": "/'steɪʃənəri/",
+       "pos": "n.",
+       "zh": "文具",
+       "type": "word"
+      },
+      {
+       "k": "L79_newsagent",
+       "w": "newsagent",
+       "ph": "/'nju:z,eɪdʒənt/",
+       "pos": "n.",
+       "zh": "报刊零售人",
+       "type": "word"
+      },
+      {
+       "k": "L79_chemist",
+       "w": "chemist",
+       "ph": "/'kemɪst/",
+       "pos": "n.",
+       "zh": "药剂师，化学家",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L81",
+     "title": "L81-82",
+     "words": [
+      {
+       "k": "L81_bath",
+       "w": "bath",
+       "ph": "/bɑ:θ/",
+       "pos": "n.",
+       "zh": "洗澡",
+       "type": "word"
+      },
+      {
+       "k": "L81_nearly",
+       "w": "nearly",
+       "ph": "/'nɪəli/",
+       "pos": "adv.",
+       "zh": "几乎，将近",
+       "type": "word"
+      },
+      {
+       "k": "L81_ready",
+       "w": "ready",
+       "ph": "/'redi/",
+       "pos": "adj.",
+       "zh": "准备好的，完好的",
+       "type": "word"
+      },
+      {
+       "k": "L81_dinner",
+       "w": "dinner",
+       "ph": "/'dɪnə/",
+       "pos": "n.",
+       "zh": "正餐，晚餐",
+       "type": "word"
+      },
+      {
+       "k": "L81_restaurant",
+       "w": "restaurant",
+       "ph": "/'restərɒnt/",
+       "pos": "n.",
+       "zh": "饭馆，餐馆",
+       "type": "word"
+      },
+      {
+       "k": "L81_roast",
+       "w": "roast",
+       "ph": "/rəʊst/",
+       "pos": "adj.",
+       "zh": "烤的",
+       "type": "word"
+      },
+      {
+       "k": "L81_breakfast",
+       "w": "breakfast",
+       "ph": "/'brekfəst/",
+       "pos": "n.",
+       "zh": "早饭",
+       "type": "word"
+      },
+      {
+       "k": "L81_haircut",
+       "w": "haircut",
+       "ph": "/'heəkʌt/",
+       "pos": "n.",
+       "zh": "理发",
+       "type": "word"
+      },
+      {
+       "k": "L81_party",
+       "w": "party",
+       "ph": "/'pɑ:ti/",
+       "pos": "n.",
+       "zh": "聚会",
+       "type": "word"
+      },
+      {
+       "k": "L81_holiday",
+       "w": "holiday",
+       "ph": "/'hɒlɪdi/",
+       "pos": "n.",
+       "zh": "假日",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "name": "阶段三 · 提高 L83-116",
+   "units": [
+    {
+     "id": "L83",
+     "title": "L83-84",
+     "words": [
+      {
+       "k": "L83_mess",
+       "w": "mess",
+       "ph": "/mes/",
+       "pos": "n.",
+       "zh": "杂乱，凌乱",
+       "type": "word"
+      },
+      {
+       "k": "L83_pack",
+       "w": "pack",
+       "ph": "/pæk/",
+       "pos": "v.",
+       "zh": "包装，打包，装箱",
+       "type": "word"
+      },
+      {
+       "k": "L83_suitcase",
+       "w": "suitcase",
+       "ph": "/'su:tkeɪs/",
+       "pos": "n.",
+       "zh": "手提箱",
+       "type": "word"
+      },
+      {
+       "k": "L83_leave",
+       "w": "leave",
+       "ph": "/li:v/",
+       "pos": "",
+       "zh": "离开",
+       "type": "word"
+      },
+      {
+       "k": "L83_already",
+       "w": "already",
+       "ph": "/ɔ:l'redi/",
+       "pos": "adv.",
+       "zh": "已经",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L85",
+     "title": "L85-86",
+     "words": [
+      {
+       "k": "L85_Paris",
+       "w": "Paris",
+       "ph": "/'pærɪs/",
+       "pos": "n.",
+       "zh": "巴黎",
+       "type": "word"
+      },
+      {
+       "k": "L85_cinema",
+       "w": "cinema",
+       "ph": "/'sɪnɪmə/",
+       "pos": "n.",
+       "zh": "电影院",
+       "type": "word"
+      },
+      {
+       "k": "L85_film",
+       "w": "film",
+       "ph": "/fɪlm/",
+       "pos": "n.",
+       "zh": "电影",
+       "type": "word"
+      },
+      {
+       "k": "L85_beautiful",
+       "w": "beautiful",
+       "ph": "/'bju:tɪfəl/",
+       "pos": "adj.",
+       "zh": "漂亮的",
+       "type": "word"
+      },
+      {
+       "k": "L85_city",
+       "w": "city",
+       "ph": "/'sɪti/",
+       "pos": "n.",
+       "zh": "城市",
+       "type": "word"
+      },
+      {
+       "k": "L85_never",
+       "w": "never",
+       "ph": "/'nevə/",
+       "pos": "adv.",
+       "zh": "从来没有",
+       "type": "word"
+      },
+      {
+       "k": "L85_ever",
+       "w": "ever",
+       "ph": "/'evə/",
+       "pos": "adv.",
+       "zh": "在任何时候",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L87",
+     "title": "L87-88",
+     "words": [
+      {
+       "k": "L87_attendant",
+       "w": "attendant",
+       "ph": "/ə'tendənt/",
+       "pos": "n.",
+       "zh": "接待员",
+       "type": "word"
+      },
+      {
+       "k": "L87_bring",
+       "w": "bring",
+       "ph": "/brɪŋ/",
+       "pos": "",
+       "zh": "带来，送来",
+       "type": "word"
+      },
+      {
+       "k": "L87_garage",
+       "w": "garage",
+       "ph": "/'gærɑ:ʒ/",
+       "pos": "n.",
+       "zh": "车库，汽车修理厂",
+       "type": "word"
+      },
+      {
+       "k": "L87_crash",
+       "w": "crash",
+       "ph": "/kræʃ/",
+       "pos": "n.",
+       "zh": "碰撞",
+       "type": "word"
+      },
+      {
+       "k": "L87_lamp-post",
+       "w": "lamp-post",
+       "ph": "/'læmp-pəʊst/",
+       "pos": "",
+       "zh": "灯杆",
+       "type": "word"
+      },
+      {
+       "k": "L87_repair",
+       "w": "repair",
+       "ph": "/rɪ'peə/",
+       "pos": "v.",
+       "zh": "修理",
+       "type": "word"
+      },
+      {
+       "k": "L87_try",
+       "w": "try",
+       "ph": "/traɪ/",
+       "pos": "v.",
+       "zh": "努力，设法",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L89",
+     "title": "L89-90",
+     "words": [
+      {
+       "k": "L89_believe",
+       "w": "believe",
+       "ph": "/bɪ'liːv/",
+       "pos": "v.",
+       "zh": "相信，认为",
+       "type": "word"
+      },
+      {
+       "k": "L89_may",
+       "w": "may",
+       "ph": "/meɪ/",
+       "pos": "modal v.",
+       "zh": "(用于请求许可) 可以",
+       "type": "word"
+      },
+      {
+       "k": "L89_since",
+       "w": "since",
+       "ph": "/sɪns/",
+       "pos": "prep.",
+       "zh": "自从",
+       "type": "word"
+      },
+      {
+       "k": "L89_why",
+       "w": "why",
+       "ph": "/waɪ/",
+       "pos": "adv.",
+       "zh": "为什么",
+       "type": "word"
+      },
+      {
+       "k": "L89_sell",
+       "w": "sell",
+       "ph": "/sel/",
+       "pos": "",
+       "zh": "卖，出售",
+       "type": "word"
+      },
+      {
+       "k": "L89_because",
+       "w": "because",
+       "ph": "/bɪ'kɒz/",
+       "pos": "conj.",
+       "zh": "因为",
+       "type": "word"
+      },
+      {
+       "k": "L89_retire",
+       "w": "retire",
+       "ph": "/rɪ'taɪə/",
+       "pos": "v.",
+       "zh": "退休",
+       "type": "word"
+      },
+      {
+       "k": "L89_cost",
+       "w": "cost",
+       "ph": "/kɒst/",
+       "pos": "",
+       "zh": "花费",
+       "type": "word"
+      },
+      {
+       "k": "L89_pound",
+       "w": "pound",
+       "ph": "/paʊnd/",
+       "pos": "n.",
+       "zh": "英镑 (£)",
+       "type": "word"
+      },
+      {
+       "k": "L89_worth",
+       "w": "worth",
+       "ph": "/wɜːθ/",
+       "pos": "prep.",
+       "zh": "值……钱",
+       "type": "word"
+      },
+      {
+       "k": "L89_penny",
+       "w": "penny",
+       "ph": "/'peni/",
+       "pos": "n.",
+       "zh": "便士",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L91",
+     "title": "L91-92",
+     "words": [
+      {
+       "k": "L91_still",
+       "w": "still",
+       "ph": "/stɪl/",
+       "pos": "adv.",
+       "zh": "还，仍旧",
+       "type": "word"
+      },
+      {
+       "k": "L91_move",
+       "w": "move",
+       "ph": "/muːv/",
+       "pos": "v.",
+       "zh": "搬家",
+       "type": "word"
+      },
+      {
+       "k": "L91_miss",
+       "w": "miss",
+       "ph": "/mɪs/",
+       "pos": "v.",
+       "zh": "想念，思念",
+       "type": "word"
+      },
+      {
+       "k": "L91_neighbour",
+       "w": "neighbour",
+       "ph": "/'neɪbə/",
+       "pos": "n.",
+       "zh": "邻居",
+       "type": "word"
+      },
+      {
+       "k": "L91_person",
+       "w": "person",
+       "ph": "/'pɜːsn/",
+       "pos": "n.",
+       "zh": "人",
+       "type": "word"
+      },
+      {
+       "k": "L91_people",
+       "w": "people",
+       "ph": "/'piːpl/",
+       "pos": "n.",
+       "zh": "人们",
+       "type": "word"
+      },
+      {
+       "k": "L91_poor",
+       "w": "poor",
+       "ph": "/pʊə/",
+       "pos": "adj.",
+       "zh": "可怜的",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L93",
+     "title": "L93-94",
+     "words": [
+      {
+       "k": "L93_pilot",
+       "w": "pilot",
+       "ph": "/'paɪlət/",
+       "pos": "n.",
+       "zh": "飞行员",
+       "type": "word"
+      },
+      {
+       "k": "L93_return",
+       "w": "return",
+       "ph": "/rɪ'tɜːn/",
+       "pos": "v.",
+       "zh": "返回",
+       "type": "word"
+      },
+      {
+       "k": "L93_New York",
+       "w": "New York",
+       "ph": "/'njuː-'jɔːk/",
+       "pos": "n.",
+       "zh": "纽约",
+       "type": "phrase"
+      },
+      {
+       "k": "L93_Tokyo",
+       "w": "Tokyo",
+       "ph": "/'təʊkjəʊ/",
+       "pos": "n.",
+       "zh": "东京",
+       "type": "word"
+      },
+      {
+       "k": "L93_Madrid",
+       "w": "Madrid",
+       "ph": "/mə'drɪd/",
+       "pos": "n.",
+       "zh": "马德里",
+       "type": "word"
+      },
+      {
+       "k": "L93_fly",
+       "w": "fly",
+       "ph": "/flaɪ/",
+       "pos": "",
+       "zh": "飞行",
+       "type": "word"
+      },
+      {
+       "k": "L93_Athens",
+       "w": "Athens",
+       "ph": "/'æθɪnz/",
+       "pos": "n.",
+       "zh": "雅典",
+       "type": "word"
+      },
+      {
+       "k": "L93_Berlin",
+       "w": "Berlin",
+       "ph": "/bɜː'lɪn/",
+       "pos": "n.",
+       "zh": "柏林",
+       "type": "word"
+      },
+      {
+       "k": "L93_Bombay",
+       "w": "Bombay",
+       "ph": "/bɒm'beɪ/",
+       "pos": "n.",
+       "zh": "孟买",
+       "type": "word"
+      },
+      {
+       "k": "L93_Geneva",
+       "w": "Geneva",
+       "ph": "/dʒɪ'niːvə/",
+       "pos": "n.",
+       "zh": "日内瓦",
+       "type": "word"
+      },
+      {
+       "k": "L93_Moscow",
+       "w": "Moscow",
+       "ph": "/'mɒskəʊ/",
+       "pos": "n.",
+       "zh": "莫斯科",
+       "type": "word"
+      },
+      {
+       "k": "L93_Rome",
+       "w": "Rome",
+       "ph": "/rəʊm/",
+       "pos": "n.",
+       "zh": "罗马",
+       "type": "word"
+      },
+      {
+       "k": "L93_Seoul",
+       "w": "Seoul",
+       "ph": "/səʊl/",
+       "pos": "n.",
+       "zh": "汉城",
+       "type": "word"
+      },
+      {
+       "k": "L93_Stockholm",
+       "w": "Stockholm",
+       "ph": "/'stɒkhəʊm/",
+       "pos": "n.",
+       "zh": "斯德哥尔摩",
+       "type": "word"
+      },
+      {
+       "k": "L93_Sydney",
+       "w": "Sydney",
+       "ph": "/'sɪdni/",
+       "pos": "n.",
+       "zh": "悉尼",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L95",
+     "title": "L95-96",
+     "words": [
+      {
+       "k": "L95_return",
+       "w": "return",
+       "ph": "/rɪ'tɜːn/",
+       "pos": "n.",
+       "zh": "往返",
+       "type": "word"
+      },
+      {
+       "k": "L95_train",
+       "w": "train",
+       "ph": "/treɪn/",
+       "pos": "n.",
+       "zh": "火车",
+       "type": "word"
+      },
+      {
+       "k": "L95_platform",
+       "w": "platform",
+       "ph": "/'plætfɔːm/",
+       "pos": "n.",
+       "zh": "站台",
+       "type": "word"
+      },
+      {
+       "k": "L95_plenty",
+       "w": "plenty",
+       "ph": "/'plenti/",
+       "pos": "n.",
+       "zh": "大量",
+       "type": "word"
+      },
+      {
+       "k": "L95_bar",
+       "w": "bar",
+       "ph": "/bɑː/",
+       "pos": "n.",
+       "zh": "酒吧",
+       "type": "word"
+      },
+      {
+       "k": "L95_station",
+       "w": "station",
+       "ph": "/'steɪʃən/",
+       "pos": "n.",
+       "zh": "车站，火车站",
+       "type": "word"
+      },
+      {
+       "k": "L95_porter",
+       "w": "porter",
+       "ph": "/'pɔːtə/",
+       "pos": "n.",
+       "zh": "收票员",
+       "type": "word"
+      },
+      {
+       "k": "L95_catch",
+       "w": "catch",
+       "ph": "/kætʃ/",
+       "pos": "",
+       "zh": "赶上",
+       "type": "word"
+      },
+      {
+       "k": "L95_miss",
+       "w": "miss",
+       "ph": "/mɪs/",
+       "pos": "v.",
+       "zh": "错过",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L97",
+     "title": "L97-98",
+     "words": [
+      {
+       "k": "L97_leave",
+       "w": "leave",
+       "ph": "/liːv/",
+       "pos": "",
+       "zh": "遗留",
+       "type": "word"
+      },
+      {
+       "k": "L97_describe",
+       "w": "describe",
+       "ph": "/dɪ'skraɪb/",
+       "pos": "v.",
+       "zh": "描述",
+       "type": "word"
+      },
+      {
+       "k": "L97_zip",
+       "w": "zip",
+       "ph": "/zɪp/",
+       "pos": "n.",
+       "zh": "拉链",
+       "type": "word"
+      },
+      {
+       "k": "L97_label",
+       "w": "label",
+       "ph": "/'leɪbəl/",
+       "pos": "n.",
+       "zh": "标签",
+       "type": "word"
+      },
+      {
+       "k": "L97_handle",
+       "w": "handle",
+       "ph": "/'hændl/",
+       "pos": "n.",
+       "zh": "提手，把手",
+       "type": "word"
+      },
+      {
+       "k": "L97_address",
+       "w": "address",
+       "ph": "/ə'dres/",
+       "pos": "n.",
+       "zh": "地址",
+       "type": "word"
+      },
+      {
+       "k": "L97_pence",
+       "w": "pence",
+       "ph": "/pens/",
+       "pos": "n.",
+       "zh": "penny 的复数形式",
+       "type": "word"
+      },
+      {
+       "k": "L97_belong",
+       "w": "belong",
+       "ph": "/bɪ'lɒŋ/",
+       "pos": "v.",
+       "zh": "属于",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L99",
+     "title": "L99-100",
+     "words": [
+      {
+       "k": "L99_ow",
+       "w": "ow",
+       "ph": "/aʊ/",
+       "pos": "int.",
+       "zh": "哎哟",
+       "type": "word"
+      },
+      {
+       "k": "L99_slip",
+       "w": "slip",
+       "ph": "/slɪp/",
+       "pos": "v.",
+       "zh": "滑倒，滑了一脚",
+       "type": "word"
+      },
+      {
+       "k": "L99_fall",
+       "w": "fall",
+       "ph": "/fɔːl/",
+       "pos": "",
+       "zh": "落下，跌倒",
+       "type": "word"
+      },
+      {
+       "k": "L99_downstairs",
+       "w": "downstairs",
+       "ph": "/ˌdaʊn'steəz/",
+       "pos": "adv.",
+       "zh": "下楼",
+       "type": "word"
+      },
+      {
+       "k": "L99_hurt",
+       "w": "hurt",
+       "ph": "/hɜːt/",
+       "pos": "",
+       "zh": "伤，伤害，疼痛",
+       "type": "word"
+      },
+      {
+       "k": "L99_back",
+       "w": "back",
+       "ph": "/bæk/",
+       "pos": "n.",
+       "zh": "背",
+       "type": "word"
+      },
+      {
+       "k": "L99_stand up",
+       "w": "stand up",
+       "ph": "/'stænd-'ʌp/",
+       "pos": "",
+       "zh": "起立，站起来",
+       "type": "phrase"
+      },
+      {
+       "k": "L99_help",
+       "w": "help",
+       "ph": "/help/",
+       "pos": "v.",
+       "zh": "帮助",
+       "type": "word"
+      },
+      {
+       "k": "L99_sure",
+       "w": "sure",
+       "ph": "/ʃʊə/",
+       "pos": "adj.",
+       "zh": "一定的，确信的",
+       "type": "word"
+      },
+      {
+       "k": "L99_X-ray",
+       "w": "X-ray",
+       "ph": "/'eks-reɪ/",
+       "pos": "n.",
+       "zh": "X光透视",
+       "type": "word"
+      },
+      {
+       "k": "L99_licence",
+       "w": "licence",
+       "ph": "/'laɪsəns/",
+       "pos": "n.",
+       "zh": "执照",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L101",
+     "title": "L101-102",
+     "words": [
+      {
+       "k": "L101_Scotland",
+       "w": "Scotland",
+       "ph": "/'skɒtlənd/",
+       "pos": "n.",
+       "zh": "苏格兰（英国）",
+       "type": "word"
+      },
+      {
+       "k": "L101_card",
+       "w": "card",
+       "ph": "/kɑːd/",
+       "pos": "n.",
+       "zh": "明信片",
+       "type": "word"
+      },
+      {
+       "k": "L101_youth",
+       "w": "youth",
+       "ph": "/juːθ/",
+       "pos": "n.",
+       "zh": "青年",
+       "type": "word"
+      },
+      {
+       "k": "L101_hostel",
+       "w": "hostel",
+       "ph": "/'hɒstl/",
+       "pos": "n.",
+       "zh": "招待所，旅馆",
+       "type": "word"
+      },
+      {
+       "k": "L101_association",
+       "w": "association",
+       "ph": "/əˌsəʊsi'eɪʃən/",
+       "pos": "n.",
+       "zh": "协会",
+       "type": "word"
+      },
+      {
+       "k": "L101_soon",
+       "w": "soon",
+       "ph": "/suːn/",
+       "pos": "adv.",
+       "zh": "不久",
+       "type": "word"
+      },
+      {
+       "k": "L101_write",
+       "w": "write",
+       "ph": "/raɪt/ (wrote, written)",
+       "pos": "v.",
+       "zh": "写",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "GRANDMOTHER: Read Jimmy's card to me please, Penny",
+       "zh": "祖母：请把吉米的明信片念给我听听，彭妮。"
+      },
+      {
+       "en": "PENNY: 'I have just arrived in Scotland and I'm staying at a Youth Hostel.'",
+       "zh": "彭妮：\"我刚到苏格兰，我现住在一家青年招待所。\""
+      },
+      {
+       "en": "GRANDMOTHER: Eh",
+       "zh": "祖母：什么？"
+      },
+      {
+       "en": "PENNY: The Y.H.A., Mum. The Youth Hostels Association",
+       "zh": "祖母：什么？"
+      },
+      {
+       "en": "GRANDMOTHER: What else does he say",
+       "zh": "彭妮：\"青招协\"，妈妈。青年招待所协会。"
+      },
+      {
+       "en": "PENNY: 'I'll write a letter soon. I hope you are all well.'",
+       "zh": "祖母：他还说了些什么？"
+      },
+      {
+       "en": "GRANDMOTHER: What",
+       "zh": "彭妮：\"我很快会写信的。祝你们大家身体都好。\""
+      },
+      {
+       "en": "PENNY: Speak up, Penny. I'm afraid I can't hear you",
+       "zh": "祖母：什么？彭妮，大声一点。我可听不见你念的。"
+      },
+      {
+       "en": "PENNY: He says he'll write a letter soon. He hopes we are all well. 'Love, Jimmy.'",
+       "zh": "彭妮：他说他很快会写信的。他祝我们大家身体好。\"谨此问候，吉米。\""
+      },
+      {
+       "en": "GRANDMOTHER: Is that all? He doesn't say very much, does he",
+       "zh": "祖母：就这些吗？他没写许多，是吗？"
+      },
+      {
+       "en": "PENNY: He can't write very much on a card, Mum",
+       "zh": "彭妮：在明信片上他写不了很多，妈妈。"
+      }
+     ]
+    },
+    {
+     "id": "L103",
+     "title": "L103-104",
+     "words": [
+      {
+       "k": "L103_exam",
+       "w": "exam",
+       "ph": "/ɪg'zæm/",
+       "pos": "n.",
+       "zh": "考试",
+       "type": "word"
+      },
+      {
+       "k": "L103_pass",
+       "w": "pass",
+       "ph": "/pɑːs/",
+       "pos": "v.",
+       "zh": "及格，通过",
+       "type": "word"
+      },
+      {
+       "k": "L103_mathematics",
+       "w": "mathematics",
+       "ph": "/ˌmæθə'mætɪks/ (maths缩写)",
+       "pos": "n.",
+       "zh": "数学",
+       "type": "word"
+      },
+      {
+       "k": "L103_question",
+       "w": "question",
+       "ph": "/'kwestʃən/",
+       "pos": "n.",
+       "zh": "问题",
+       "type": "word"
+      },
+      {
+       "k": "L103_easy",
+       "w": "easy",
+       "ph": "/'iːzi/",
+       "pos": "adj.",
+       "zh": "容易的",
+       "type": "word"
+      },
+      {
+       "k": "L103_enough",
+       "w": "enough",
+       "ph": "/ɪ'nʌf/",
+       "pos": "adv.",
+       "zh": "足够地",
+       "type": "word"
+      },
+      {
+       "k": "L103_paper",
+       "w": "paper",
+       "ph": "/'peɪpə/",
+       "pos": "n.",
+       "zh": "考卷",
+       "type": "word"
+      },
+      {
+       "k": "L103_fail",
+       "w": "fail",
+       "ph": "/feɪl/",
+       "pos": "v.",
+       "zh": "未及格，失败",
+       "type": "word"
+      },
+      {
+       "k": "L103_answer",
+       "w": "answer",
+       "ph": "/'ɑːnsə/",
+       "pos": "v.",
+       "zh": "回答",
+       "type": "word"
+      },
+      {
+       "k": "L103_mark",
+       "w": "mark",
+       "ph": "/mɑːk/",
+       "pos": "n.",
+       "zh": "分数",
+       "type": "word"
+      },
+      {
+       "k": "L103_rest",
+       "w": "rest",
+       "ph": "/rest/",
+       "pos": "n.",
+       "zh": "其他的东西",
+       "type": "word"
+      },
+      {
+       "k": "L103_difficult",
+       "w": "difficult",
+       "ph": "/'dɪfɪkəlt/",
+       "pos": "adj.",
+       "zh": "困难的",
+       "type": "word"
+      },
+      {
+       "k": "L103_hate",
+       "w": "hate",
+       "ph": "/heɪt/",
+       "pos": "v.",
+       "zh": "讨厌",
+       "type": "word"
+      },
+      {
+       "k": "L103_low",
+       "w": "low",
+       "ph": "/ləʊ/",
+       "pos": "adj.",
+       "zh": "低的",
+       "type": "word"
+      },
+      {
+       "k": "L103_cheer",
+       "w": "cheer",
+       "ph": "/tʃɪə/",
+       "pos": "v.",
+       "zh": "振作，振奋",
+       "type": "word"
+      },
+      {
+       "k": "L103_guy",
+       "w": "guy",
+       "ph": "/gaɪ/",
+       "pos": "n.",
+       "zh": "家伙，人",
+       "type": "word"
+      },
+      {
+       "k": "L103_top",
+       "w": "top",
+       "ph": "/tɒp/",
+       "pos": "n.",
+       "zh": "上方，顶部",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L105",
+     "title": "L105-106",
+     "words": [
+      {
+       "k": "L105_spell",
+       "w": "spell",
+       "ph": "/spel/ (spelt, spelt)",
+       "pos": "v.",
+       "zh": "拼写",
+       "type": "word"
+      },
+      {
+       "k": "L105_intelligent",
+       "w": "intelligent",
+       "ph": "/ɪn'telɪdʒənt/",
+       "pos": "adj.",
+       "zh": "聪明的，有智慧的",
+       "type": "word"
+      },
+      {
+       "k": "L105_mistake",
+       "w": "mistake",
+       "ph": "/mɪ'steɪk/",
+       "pos": "n.",
+       "zh": "错误",
+       "type": "word"
+      },
+      {
+       "k": "L105_present",
+       "w": "present",
+       "ph": "/'prezənt/",
+       "pos": "n.",
+       "zh": "礼物",
+       "type": "word"
+      },
+      {
+       "k": "L105_dictionary",
+       "w": "dictionary",
+       "ph": "/'dɪkʃənəri/",
+       "pos": "n.",
+       "zh": "词典",
+       "type": "word"
+      },
+      {
+       "k": "L105_carry",
+       "w": "carry",
+       "ph": "/'kæri/",
+       "pos": "v.",
+       "zh": "携带",
+       "type": "word"
+      },
+      {
+       "k": "L105_correct",
+       "w": "correct",
+       "ph": "/kə'rekt/",
+       "pos": "v.",
+       "zh": "改正，纠正",
+       "type": "word"
+      },
+      {
+       "k": "L105_keep",
+       "w": "keep",
+       "ph": "/kiːp/",
+       "pos": "v.",
+       "zh": "保存，保留",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "THE BOSS: Where's Sandra, Bob? I want her",
+       "zh": "老板：鲍勃，桑德拉在哪儿？我要找她。"
+      },
+      {
+       "en": "BOB: Do you want to speak to her",
+       "zh": "鲍勃：您要同她谈话吗？"
+      },
+      {
+       "en": "THE BOSS: Yes, I do. I want her to come to my office. Tell her to come at once",
+       "zh": "老板：是的，我要她到我的办公室来。叫她马上就来。"
+      },
+      {
+       "en": "SANDRA: Did you want to see me",
+       "zh": "桑德拉：您找我吗？"
+      },
+      {
+       "en": "THE BOSS: Ah, yes, Sandra. How do you spell 'intelligent'? Can you tell me",
+       "zh": "老板：啊，是的，桑德拉。\"intelligent\" 怎样拼写？你能告诉我吗？"
+      },
+      {
+       "en": "SANDRA: I-N-T-E-L-L-I-G-E-N-T",
+       "zh": "桑德拉：I—N—T—E—L—L—I—G—E—N—T。"
+      },
+      {
+       "en": "SANDRA: Yes, I'll do that. I'm sorry about that",
+       "zh": "桑德拉：是，我重打。对此我感到很抱歉。"
+      },
+      {
+       "en": "THE BOSS: And here's a little present for you",
+       "zh": "老板：这里有一件小礼物送你。"
+      },
+      {
+       "en": "SANDRA: What is it",
+       "zh": "桑德拉：是什么？"
+      },
+      {
+       "en": "THE BOSS: It's a dictionary. I hope it'll help you",
+       "zh": "老板：是本词典。我希望它能对你有所帮助。"
+      }
+     ]
+    },
+    {
+     "id": "L107",
+     "title": "L107-108",
+     "words": [
+      {
+       "k": "L107_madam",
+       "w": "madam",
+       "ph": "/'mædəm/",
+       "pos": "n.",
+       "zh": "夫人，女士",
+       "type": "word"
+      },
+      {
+       "k": "L107_smart",
+       "w": "smart",
+       "ph": "/smɑːt/",
+       "pos": "adj.",
+       "zh": "漂亮的",
+       "type": "word"
+      },
+      {
+       "k": "L107_as well",
+       "w": "as well",
+       "ph": "/əz-'wel/",
+       "pos": "",
+       "zh": "同样",
+       "type": "phrase"
+      },
+      {
+       "k": "L107_suit",
+       "w": "suit",
+       "ph": "/suːt/",
+       "pos": "v.",
+       "zh": "适于",
+       "type": "word"
+      },
+      {
+       "k": "L107_pretty",
+       "w": "pretty",
+       "ph": "/'prɪti/",
+       "pos": "adj.",
+       "zh": "漂亮的",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L109",
+     "title": "L109-110",
+     "words": [
+      {
+       "k": "L109_idea",
+       "w": "idea",
+       "ph": "/aɪ'dɪə/",
+       "pos": "n.",
+       "zh": "主意",
+       "type": "word"
+      },
+      {
+       "k": "L109_a little",
+       "w": "a little",
+       "ph": "",
+       "pos": "",
+       "zh": "少许（不可数名词前）",
+       "type": "phrase"
+      },
+      {
+       "k": "L109_teaspoonful",
+       "w": "teaspoonful",
+       "ph": "/'tiːspuːnfʊl/",
+       "pos": "n.",
+       "zh": "一满茶匙",
+       "type": "word"
+      },
+      {
+       "k": "L109_less",
+       "w": "less",
+       "ph": "/les/",
+       "pos": "adj.",
+       "zh": "较少的，更小的",
+       "type": "word"
+      },
+      {
+       "k": "L109_a few",
+       "w": "a few",
+       "ph": "/ə-'fjuː/",
+       "pos": "",
+       "zh": "几个（可数名词前）",
+       "type": "phrase"
+      },
+      {
+       "k": "L109_pity",
+       "w": "pity",
+       "ph": "/'pɪti/",
+       "pos": "n.",
+       "zh": "遗憾",
+       "type": "word"
+      },
+      {
+       "k": "L109_instead",
+       "w": "instead",
+       "ph": "/ɪn'sted/",
+       "pos": "adv.",
+       "zh": "代替",
+       "type": "word"
+      },
+      {
+       "k": "L109_advice",
+       "w": "advice",
+       "ph": "/əd'vaɪs/",
+       "pos": "n.",
+       "zh": "建议，忠告",
+       "type": "word"
+      },
+      {
+       "k": "L109_most",
+       "w": "most",
+       "ph": "/məʊst/",
+       "pos": "adj.",
+       "zh": "最多的",
+       "type": "word"
+      },
+      {
+       "k": "L109_least",
+       "w": "least",
+       "ph": "/liːst/",
+       "pos": "adj.",
+       "zh": "最小的，最少的",
+       "type": "word"
+      },
+      {
+       "k": "L109_best",
+       "w": "best",
+       "ph": "/best/",
+       "pos": "adj.",
+       "zh": "最好的",
+       "type": "word"
+      },
+      {
+       "k": "L109_worse",
+       "w": "worse",
+       "ph": "/wɜːs/",
+       "pos": "adj.",
+       "zh": "更坏的",
+       "type": "word"
+      },
+      {
+       "k": "L109_worst",
+       "w": "worst",
+       "ph": "/wɜːst/",
+       "pos": "adj.",
+       "zh": "最坏的",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "CHARLOTTE: Shall I make some coffee, Jane",
+       "zh": "夏洛特：我来煮点咖啡好吗，简？"
+      },
+      {
+       "en": "JANE: That's a good idea, Charlotte",
+       "zh": "简：这是个好主意，夏洛特。"
+      },
+      {
+       "en": "CHARLOTTE: It's ready. Do you want any milk",
+       "zh": "夏洛特：咖啡好了，你要放点奶吗？"
+      },
+      {
+       "en": "JANE: Just a little, please",
+       "zh": "简：请稍加一点。"
+      },
+      {
+       "en": "CHARLOTTE: What about some sugar? Two teaspoonfuls",
+       "zh": "夏洛特：加些糖怎么样？两茶匙行吗？"
+      },
+      {
+       "en": "JANE: No, less than that. One and a half teaspoonfuls, please. That's enough for me",
+       "zh": "简：不，再少一些。请放一勺儿半。那对我已足够了。"
+      },
+      {
+       "en": "JANE: That was very nice",
+       "zh": "简：太好了。"
+      },
+      {
+       "en": "CHARLOTTE: Would you like some more",
+       "zh": "夏洛特：你再来点吗？"
+      },
+      {
+       "en": "JANE: Yes, please",
+       "zh": "简：好的，请再来一点。"
+      },
+      {
+       "en": "JANE: I'd like a cigarette, too. May I have one",
+       "zh": "简：我还想抽枝烟。可以给我一枝吗？"
+      },
+      {
+       "en": "CHARLOTTE: Of course. I think there are a few in that box",
+       "zh": "夏洛特：当然可以。我想那个盒子里有一些。"
+      },
+      {
+       "en": "JANE: I'm afraid it's empty",
+       "zh": "简：恐怕盒子是空的。"
+      },
+      {
+       "en": "CHARLOTTE: What a pity",
+       "zh": "夏洛特：真遗憾！"
+      },
+      {
+       "en": "JANE: It doesn't matter",
+       "zh": "简：没关系。"
+      },
+      {
+       "en": "CHARLOTTE: Have a biscuit instead. Eat more and smoke less",
+       "zh": "夏洛特：那就吃块饼干吧。多吃点，少抽点！"
+      },
+      {
+       "en": "JANE: That's very good advice",
+       "zh": "简：这是极好的忠告啊！"
+      }
+     ]
+    },
+    {
+     "id": "L111",
+     "title": "L111-112",
+     "words": [
+      {
+       "k": "L111_model",
+       "w": "model",
+       "ph": "/'mɒdl/",
+       "pos": "n.",
+       "zh": "型号，式样",
+       "type": "word"
+      },
+      {
+       "k": "L111_afford",
+       "w": "afford",
+       "ph": "/ə'fɔːd/",
+       "pos": "v.",
+       "zh": "付得起（钱）",
+       "type": "word"
+      },
+      {
+       "k": "L111_deposit",
+       "w": "deposit",
+       "ph": "/dɪ'pɒzɪt/",
+       "pos": "n.",
+       "zh": "预付定金",
+       "type": "word"
+      },
+      {
+       "k": "L111_instalment",
+       "w": "instalment",
+       "ph": "/ɪn'stɔːlmənt/",
+       "pos": "n.",
+       "zh": "分期付款",
+       "type": "word"
+      },
+      {
+       "k": "L111_price",
+       "w": "price",
+       "ph": "/praɪs/",
+       "pos": "n.",
+       "zh": "价格",
+       "type": "word"
+      },
+      {
+       "k": "L111_millionaire",
+       "w": "millionaire",
+       "ph": "/ˌmɪljə'neə/",
+       "pos": "n.",
+       "zh": "百万富翁",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L113",
+     "title": "L113-114",
+     "words": [
+      {
+       "k": "L113_conductor",
+       "w": "conductor",
+       "ph": "/kən'dʌktə/",
+       "pos": "n.",
+       "zh": "售票员",
+       "type": "word"
+      },
+      {
+       "k": "L113_fare",
+       "w": "fare",
+       "ph": "/feə/",
+       "pos": "n.",
+       "zh": "车费，车票",
+       "type": "word"
+      },
+      {
+       "k": "L113_change",
+       "w": "change",
+       "ph": "/tʃeɪndʒ/",
+       "pos": "v.",
+       "zh": "兑换（钱）",
+       "type": "word"
+      },
+      {
+       "k": "L113_note",
+       "w": "note",
+       "ph": "/nəʊt/",
+       "pos": "n.",
+       "zh": "纸币",
+       "type": "word"
+      },
+      {
+       "k": "L113_passenger",
+       "w": "passenger",
+       "ph": "/'pæsɪndʒə/",
+       "pos": "n.",
+       "zh": "乘客",
+       "type": "word"
+      },
+      {
+       "k": "L113_none",
+       "w": "none",
+       "ph": "/nʌn/",
+       "pos": "pron.",
+       "zh": "没有任何东西",
+       "type": "word"
+      },
+      {
+       "k": "L113_neither",
+       "w": "neither",
+       "ph": "/'naɪðə/",
+       "pos": "adv.",
+       "zh": "也不",
+       "type": "word"
+      },
+      {
+       "k": "L113_get off",
+       "w": "get off",
+       "ph": "",
+       "pos": "",
+       "zh": "下车",
+       "type": "phrase"
+      },
+      {
+       "k": "L113_tramp",
+       "w": "tramp",
+       "ph": "/træmp/",
+       "pos": "n.",
+       "zh": "流浪汉",
+       "type": "word"
+      },
+      {
+       "k": "L113_except",
+       "w": "except",
+       "ph": "/ɪk'sept/",
+       "pos": "prep.",
+       "zh": "除……外",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L115",
+     "title": "L115-116",
+     "words": [
+      {
+       "k": "L115_anyone",
+       "w": "anyone",
+       "ph": "/'eniwʌn/",
+       "pos": "pron.",
+       "zh": "任何人（疑问/否定）",
+       "type": "word"
+      },
+      {
+       "k": "L115_knock",
+       "w": "knock",
+       "ph": "/nɒk/",
+       "pos": "v.",
+       "zh": "敲，打",
+       "type": "word"
+      },
+      {
+       "k": "L115_everything",
+       "w": "everything",
+       "ph": "/'evriθɪŋ/",
+       "pos": "pron.",
+       "zh": "一切事物",
+       "type": "word"
+      },
+      {
+       "k": "L115_quiet",
+       "w": "quiet",
+       "ph": "/'kwaɪət/",
+       "pos": "adj.",
+       "zh": "宁静的，安静的",
+       "type": "word"
+      },
+      {
+       "k": "L115_impossible",
+       "w": "impossible",
+       "ph": "/ɪm'pɒsɪbəl/",
+       "pos": "adj.",
+       "zh": "不可能的",
+       "type": "word"
+      },
+      {
+       "k": "L115_invite",
+       "w": "invite",
+       "ph": "/ɪn'vaɪt/",
+       "pos": "v.",
+       "zh": "邀请",
+       "type": "word"
+      },
+      {
+       "k": "L115_anything",
+       "w": "anything",
+       "ph": "/'eniθɪŋ/",
+       "pos": "pron.",
+       "zh": "任何东西",
+       "type": "word"
+      },
+      {
+       "k": "L115_nothing",
+       "w": "nothing",
+       "ph": "/'nʌθɪŋ/",
+       "pos": "pron.",
+       "zh": "什么也没有",
+       "type": "word"
+      },
+      {
+       "k": "L115_lemonade",
+       "w": "lemonade",
+       "ph": "/ˌlemə'neɪd/",
+       "pos": "n.",
+       "zh": "柠檬水",
+       "type": "word"
+      },
+      {
+       "k": "L115_joke",
+       "w": "joke",
+       "ph": "/dʒəʊk/",
+       "pos": "v.",
+       "zh": "开玩笑",
+       "type": "word"
+      },
+      {
+       "k": "L115_asleep",
+       "w": "asleep",
+       "ph": "/ə'sliːp/",
+       "pos": "adj.",
+       "zh": "睡觉，睡着（表语）",
+       "type": "word"
+      },
+      {
+       "k": "L115_glasses",
+       "w": "glasses",
+       "ph": "/'glɑːsɪz/",
+       "pos": "n.",
+       "zh": "眼镜",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "HELEN: Isn't there anyone at home",
+       "zh": "海伦：家里没有人吗？"
+      },
+      {
+       "en": "JIM: I'll knock again, Helen. Everything's very quiet. I'm sure there's no one at home",
+       "zh": "吉姆：海伦，我再敲一次。毫无动静，肯定家里没有人。"
+      },
+      {
+       "en": "HELEN: But that's impossible. Carol and Tom invited us to lunch. Look through the window",
+       "zh": "海伦：但这是不可能的。卡罗尔和汤姆请我们来吃午饭。从窗子往里看看。"
+      },
+      {
+       "en": "HELEN: Can you see anything",
+       "zh": "海伦：你能看见什么吗？"
+      },
+      {
+       "en": "JIM: Nothing at all",
+       "zh": "吉姆：什么也看不见。"
+      },
+      {
+       "en": "HELEN: Let's try the back door",
+       "zh": "海伦：让我们到后门去试试。"
+      },
+      {
+       "en": "JIM: Look! Everyone's in the garden",
+       "zh": "吉姆：瞧！大家都在花园里。"
+      },
+      {
+       "en": "CAROL: Hello, Helen. Hello, Jim",
+       "zh": "卡罗尔：你好，海伦。你好，吉姆。"
+      },
+      {
+       "en": "TOM: Everybody wants to have lunch in the garden. It's nice and warm out here",
+       "zh": "汤姆：大家都想在花园里吃午饭。这外面挺暖和。"
+      },
+      {
+       "en": "CAROL: Come and have something to drink",
+       "zh": "卡罗尔：来喝点什么。"
+      },
+      {
+       "en": "JIM: Thanks, Carol. May I have a glass of beer please",
+       "zh": "吉姆：谢谢，卡罗尔。给我一杯啤酒好吗？"
+      },
+      {
+       "en": "CAROL: Beer? There's none left. You can have some lemonade",
+       "zh": "卡罗尔：啤酒？一点都不剩了。你可以喝点柠檬水。"
+      },
+      {
+       "en": "JIM: Lemonade",
+       "zh": "吉姆：柠檬水！"
+      },
+      {
+       "en": "TOM: Don't believe her, Jim. She's only joking. Have some beer",
+       "zh": "汤姆：吉姆，别信她的。她只是在开玩笑。喝点啤酒吧！"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "name": "阶段四 · 冲刺 L117-144",
+   "units": [
+    {
+     "id": "L117",
+     "title": "L117-118",
+     "words": [
+      {
+       "k": "L117_dining room",
+       "w": "dining room",
+       "ph": "",
+       "pos": "",
+       "zh": "饭厅",
+       "type": "phrase"
+      },
+      {
+       "k": "L117_coin",
+       "w": "coin",
+       "ph": "/kɔɪn/",
+       "pos": "n.",
+       "zh": "硬币",
+       "type": "word"
+      },
+      {
+       "k": "L117_mouth",
+       "w": "mouth",
+       "ph": "/maʊθ/",
+       "pos": "n.",
+       "zh": "嘴",
+       "type": "word"
+      },
+      {
+       "k": "L117_swallow",
+       "w": "swallow",
+       "ph": "/'swɒləʊ/",
+       "pos": "v.",
+       "zh": "吞下；n. 燕子",
+       "type": "word"
+      },
+      {
+       "k": "L117_later",
+       "w": "later",
+       "ph": "/'leɪtə/",
+       "pos": "adv.",
+       "zh": "后来",
+       "type": "word"
+      },
+      {
+       "k": "L117_toilet",
+       "w": "toilet",
+       "ph": "/'tɔɪlɪt/",
+       "pos": "n.",
+       "zh": "厕所，盥洗室",
+       "type": "word"
+      },
+      {
+       "k": "L117_ring",
+       "w": "ring",
+       "ph": "/rɪŋ/ (rang, rung)",
+       "pos": "v.",
+       "zh": "响",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "When my husband was going into the dining room this morning, he dropped some coins on the floor",
+       "zh": "今天早晨我丈夫走进饭厅时，把一些硬币掉在地上了。"
+      },
+      {
+       "en": "There were coins everywhere. We looked for them, but we could not find them all",
+       "zh": "到处都是硬币。我们虽然找了，但没能把它们全部找到。"
+      },
+      {
+       "en": "While we were having breakfast, our little boy, Tommy, found two small coins on the floor",
+       "zh": "正当我们吃早饭时，我们的小男孩汤米在地上找到了两枚小硬币。"
+      },
+      {
+       "en": "Later that morning, when I was doing the housework, my husband phoned me from the office",
+       "zh": "那天上午的晚些时候，当我正做家务时，我丈夫从办公室打来电话。"
+      },
+      {
+       "en": "'How's Tommy?' he asked",
+       "zh": "\"汤米怎么样？\"他问。"
+      },
+      {
+       "en": "'I don't know,' I answered",
+       "zh": "\"我不知道，\"我回答说。"
+      },
+      {
+       "en": "'Tommy's been to the toilet three times this morning, but I haven't had any change yet!'",
+       "zh": "\"今天上午汤米去了3次厕所了，但我还没看到硬币！\""
+      }
+     ]
+    },
+    {
+     "id": "L119",
+     "title": "L119-120",
+     "words": [
+      {
+       "k": "L119_story",
+       "w": "story",
+       "ph": "/'stɔ:ri/",
+       "pos": "n.",
+       "zh": "故事",
+       "type": "word"
+      },
+      {
+       "k": "L119_happen",
+       "w": "happen",
+       "ph": "/'hæpən/",
+       "pos": "v.",
+       "zh": "发生",
+       "type": "word"
+      },
+      {
+       "k": "L119_thief",
+       "w": "thief",
+       "ph": "/θi:f/ (复数thieves)",
+       "pos": "n.",
+       "zh": "贼",
+       "type": "word"
+      },
+      {
+       "k": "L119_enter",
+       "w": "enter",
+       "ph": "/'entə/",
+       "pos": "v.",
+       "zh": "进入",
+       "type": "word"
+      },
+      {
+       "k": "L119_dark",
+       "w": "dark",
+       "ph": "/dɑ:k/",
+       "pos": "adj.",
+       "zh": "黑暗的",
+       "type": "word"
+      },
+      {
+       "k": "L119_torch",
+       "w": "torch",
+       "ph": "/tɔ:tʃ/",
+       "pos": "n.",
+       "zh": "手电筒",
+       "type": "word"
+      },
+      {
+       "k": "L119_voice",
+       "w": "voice",
+       "ph": "/vɔɪs/",
+       "pos": "n.",
+       "zh": "（说话的）声音",
+       "type": "word"
+      },
+      {
+       "k": "L119_parrot",
+       "w": "parrot",
+       "ph": "/'pærət/",
+       "pos": "n.",
+       "zh": "鹦鹉",
+       "type": "word"
+      },
+      {
+       "k": "L119_exercise book",
+       "w": "exercise book",
+       "ph": "/'eksəsaɪz-bʊk/",
+       "pos": "n.",
+       "zh": "练习本",
+       "type": "phrase"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L121",
+     "title": "L121-122",
+     "words": [
+      {
+       "k": "L121_customer",
+       "w": "customer",
+       "ph": "/'kʌstəmə/",
+       "pos": "n.",
+       "zh": "顾客",
+       "type": "word"
+      },
+      {
+       "k": "L121_forget",
+       "w": "forget",
+       "ph": "/fə'get/ (forgot, forgotten)",
+       "pos": "v.",
+       "zh": "忘记",
+       "type": "word"
+      },
+      {
+       "k": "L121_manager",
+       "w": "manager",
+       "ph": "/'mænɪdʒə/",
+       "pos": "n.",
+       "zh": "经理",
+       "type": "word"
+      },
+      {
+       "k": "L121_serve",
+       "w": "serve",
+       "ph": "/sɜ:v/",
+       "pos": "v.",
+       "zh": "照应，服务，接待",
+       "type": "word"
+      },
+      {
+       "k": "L121_counter",
+       "w": "counter",
+       "ph": "/'kaʊntə/",
+       "pos": "n.",
+       "zh": "柜台",
+       "type": "word"
+      },
+      {
+       "k": "L121_recognize",
+       "w": "recognize",
+       "ph": "/'rekəgnaɪz/",
+       "pos": "v.",
+       "zh": "认出",
+       "type": "word"
+      },
+      {
+       "k": "L121_road",
+       "w": "road",
+       "ph": "/rəʊd/",
+       "pos": "n.",
+       "zh": "路",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "MANAGER: Who served you, sir",
+       "zh": "经理：是谁接待您的，先生？"
+      },
+      {
+       "en": "CUSTOMER: The lady who is standing behind the counter",
+       "zh": "顾客：站在柜台后面的那位女士。"
+      },
+      {
+       "en": "MANAGER: Which books did you buy",
+       "zh": "经理：您买的是两本什么书？"
+      },
+      {
+       "en": "CUSTOMER: The books which are on the counter",
+       "zh": "顾客：就是柜台上的那两本。"
+      },
+      {
+       "en": "CAROLINE: I can't remember. The man who I served was wearing a hat",
+       "zh": "卡罗琳：我记不起来了。我接待的那个人戴着一顶帽子。"
+      },
+      {
+       "en": "MANAGER: Have you got a hat, sir",
+       "zh": "经理：先生，您有帽子吗？"
+      },
+      {
+       "en": "CUSTOMER: Yes, I have",
+       "zh": "顾客：有的，我有帽子。"
+      },
+      {
+       "en": "MANAGER: Would you put it on, please",
+       "zh": "经理：请您把帽子戴上好吗？"
+      },
+      {
+       "en": "CUSTOMER: All right",
+       "zh": "顾客：好吧。"
+      },
+      {
+       "en": "MANAGER: Is this the man that you served, Caroline",
+       "zh": "经理：卡罗琳，这就是你接待过的那个人吗？"
+      },
+      {
+       "en": "CAROLINE: Yes. I recognize him now",
+       "zh": "卡罗琳：是他。我现在认出他来了。"
+      }
+     ]
+    },
+    {
+     "id": "L123",
+     "title": "L123-124",
+     "words": [
+      {
+       "k": "L123_during",
+       "w": "during",
+       "ph": "/'djʊərɪŋ/",
+       "pos": "prep.",
+       "zh": "在……期间",
+       "type": "word"
+      },
+      {
+       "k": "L123_trip",
+       "w": "trip",
+       "ph": "/trɪp/",
+       "pos": "n.",
+       "zh": "旅行",
+       "type": "word"
+      },
+      {
+       "k": "L123_travel",
+       "w": "travel",
+       "ph": "/'trævəl/",
+       "pos": "v.",
+       "zh": "旅行",
+       "type": "word"
+      },
+      {
+       "k": "L123_offer",
+       "w": "offer",
+       "ph": "/'ɒfə/",
+       "pos": "v.",
+       "zh": "提供",
+       "type": "word"
+      },
+      {
+       "k": "L123_job",
+       "w": "job",
+       "ph": "/dʒɒb/",
+       "pos": "n.",
+       "zh": "工作",
+       "type": "word"
+      },
+      {
+       "k": "L123_guess",
+       "w": "guess",
+       "ph": "/ges/",
+       "pos": "v.",
+       "zh": "猜；n. 猜测",
+       "type": "word"
+      },
+      {
+       "k": "L123_grow",
+       "w": "grow",
+       "ph": "/grəʊ/ (grew, grown)",
+       "pos": "v.",
+       "zh": "长，让……生长",
+       "type": "word"
+      },
+      {
+       "k": "L123_beard",
+       "w": "beard",
+       "ph": "/bɪəd/",
+       "pos": "n.",
+       "zh": "（下巴上的）胡子，络腮胡子",
+       "type": "word"
+      },
+      {
+       "k": "L123_kitten",
+       "w": "kitten",
+       "ph": "/'kɪtn/",
+       "pos": "n.",
+       "zh": "小猫",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "MIKE: Look, Scott. This is a photograph I took during my trip to Australia",
+       "zh": "迈克：看，这是我到澳大利亚旅行时拍的一张照片。"
+      },
+      {
+       "en": "SCOTT: Let me see it, Mike",
+       "zh": "斯科特：让我看看，迈克。"
+      },
+      {
+       "en": "SCOTT: This is a good photograph. Who are these people",
+       "zh": "斯科特：这是一张很好的照片。这些人是谁？"
+      },
+      {
+       "en": "MIKE: They're people I met during the trip",
+       "zh": "迈克：他们是我旅行时认识的人。"
+      },
+      {
+       "en": "MIKE: That's the ship we travelled on",
+       "zh": "迈克：这是我们所乘的那条船。"
+      },
+      {
+       "en": "SCOTT: What a beautiful ship",
+       "zh": "斯科特：多漂亮的船啊！"
+      },
+      {
+       "en": "SCOTT: Who's this",
+       "zh": "斯科特：这是谁？"
+      },
+      {
+       "en": "MIKE: That's the man I told you about. Remember",
+       "zh": "迈克：这就是我跟你说过的那个人。还记得吗？"
+      },
+      {
+       "en": "SCOTT: Ah yes. The one who offered you a job in Australia",
+       "zh": "斯科特：啊，记得。就是在澳大利亚给你工作做的那个人。"
+      },
+      {
+       "en": "MIKE: That's right",
+       "zh": "迈克：对。"
+      },
+      {
+       "en": "SCOTT: Who's this",
+       "zh": "斯科特：这是谁？"
+      },
+      {
+       "en": "MIKE: Guess",
+       "zh": "迈克：你猜！"
+      },
+      {
+       "en": "SCOTT: It's not you, is it",
+       "zh": "斯科特：这不是你，对吗？"
+      },
+      {
+       "en": "MIKE: That's right",
+       "zh": "迈克：不，是我。"
+      },
+      {
+       "en": "MIKE: I grew a beard during the trip, but I shaved it off when I came home",
+       "zh": "迈克：我在旅行时留了胡子，但我回到家时就把它刮了。"
+      },
+      {
+       "en": "SCOTT: Why did you shave it off",
+       "zh": "斯科特：你为什么把它刮了？"
+      },
+      {
+       "en": "MIKE: My wife didn't like it",
+       "zh": "迈克：我妻子不喜欢！"
+      }
+     ]
+    },
+    {
+     "id": "L125",
+     "title": "L125-126",
+     "words": [
+      {
+       "k": "L125_water",
+       "w": "water",
+       "ph": "/'wɔ:tə/",
+       "pos": "v.",
+       "zh": "浇水",
+       "type": "word"
+      },
+      {
+       "k": "L125_terribly",
+       "w": "terribly",
+       "ph": "/'terəbli/",
+       "pos": "adv.",
+       "zh": "非常",
+       "type": "word"
+      },
+      {
+       "k": "L125_dry",
+       "w": "dry",
+       "ph": "/draɪ/",
+       "pos": "adj.",
+       "zh": "干燥的，干的",
+       "type": "word"
+      },
+      {
+       "k": "L125_nuisance",
+       "w": "nuisance",
+       "ph": "/'nju:səns/",
+       "pos": "n.",
+       "zh": "讨厌的东西或人",
+       "type": "word"
+      },
+      {
+       "k": "L125_mean",
+       "w": "mean",
+       "ph": "/mi:n/ (meant, meant)",
+       "pos": "v.",
+       "zh": "意味着，意思是",
+       "type": "word"
+      },
+      {
+       "k": "L125_surprise",
+       "w": "surprise",
+       "ph": "/sə'praɪz/",
+       "pos": "n.",
+       "zh": "惊奇，意外的事",
+       "type": "word"
+      },
+      {
+       "k": "L125_immediately",
+       "w": "immediately",
+       "ph": "/ɪ'mi:diətli/",
+       "pos": "adv.",
+       "zh": "立即地",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "SUSAN: Can't you come in and have tea now, Peter",
+       "zh": "苏珊：彼得，你现在能进来喝茶吗？"
+      },
+      {
+       "en": "PETER: Not yet. I must water the garden first",
+       "zh": "彼得：还不能。我得先给花园浇水。"
+      },
+      {
+       "en": "SUSAN: Do you have to water it now",
+       "zh": "苏珊：你一定得现在浇吗？"
+      },
+      {
+       "en": "PETER: I'm afraid I must. Look at it! It's terribly dry",
+       "zh": "彼得：恐怕我得现在浇。你看看，干得厉害。"
+      },
+      {
+       "en": "SUSAN: What a nuisance",
+       "zh": "苏珊：真讨厌！"
+      },
+      {
+       "en": "PETER: Last summer it was very dry, too. Don't you remember? I had to water it every day",
+       "zh": "彼得：去年夏天也是干得很。你不记得了吗？我不得不每天浇水。"
+      },
+      {
+       "en": "SUSAN: Well, I'll have tea by myself",
+       "zh": "苏珊：好吧，我一个人喝茶了。"
+      },
+      {
+       "en": "SUSAN: That was quick! Have you finished already",
+       "zh": "苏珊：好快啊！你已经浇完了？"
+      },
+      {
+       "en": "PETER: Yes. Look out of the window",
+       "zh": "彼得：是的。你看看窗外。"
+      },
+      {
+       "en": "SUSAN: It's raining! That means you don't need to water the garden",
+       "zh": "苏珊：下雨了！这就是说，你不必给花园浇水了。"
+      },
+      {
+       "en": "PETER: That was a pleasant surprise. It means I can have tea, instead",
+       "zh": "彼得：这是意想不到的好事。这意味着我反倒可以喝茶了。"
+      }
+     ]
+    },
+    {
+     "id": "L127",
+     "title": "L127-128",
+     "words": [
+      {
+       "k": "L127_famous",
+       "w": "famous",
+       "ph": "/'feɪməs/",
+       "pos": "adj.",
+       "zh": "著名的",
+       "type": "word"
+      },
+      {
+       "k": "L127_actress",
+       "w": "actress",
+       "ph": "/'æktrɪs/",
+       "pos": "n.",
+       "zh": "女演员",
+       "type": "word"
+      },
+      {
+       "k": "L127_at least",
+       "w": "at least",
+       "ph": "/ət-li:st/",
+       "pos": "",
+       "zh": "至少",
+       "type": "phrase"
+      },
+      {
+       "k": "L127_actor",
+       "w": "actor",
+       "ph": "/'æktə/",
+       "pos": "n.",
+       "zh": "男演员",
+       "type": "word"
+      },
+      {
+       "k": "L127_read",
+       "w": "read",
+       "ph": "/ri:d/ (read /red/, read)",
+       "pos": "v.",
+       "zh": "通过阅读得知",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L129",
+     "title": "L129-130",
+     "words": [
+      {
+       "k": "L129_wave",
+       "w": "wave",
+       "ph": "/weɪv/",
+       "pos": "v.",
+       "zh": "招手",
+       "type": "word"
+      },
+      {
+       "k": "L129_track",
+       "w": "track",
+       "ph": "/træk/",
+       "pos": "n.",
+       "zh": "跑道",
+       "type": "word"
+      },
+      {
+       "k": "L129_mile",
+       "w": "mile",
+       "ph": "/maɪl/",
+       "pos": "n.",
+       "zh": "英里",
+       "type": "word"
+      },
+      {
+       "k": "L129_overtake",
+       "w": "overtake",
+       "ph": "/,əʊvə'teɪk/ (overtook, overtaken)",
+       "pos": "v.",
+       "zh": "从后面超越，超车",
+       "type": "word"
+      },
+      {
+       "k": "L129_speed limit",
+       "w": "speed limit",
+       "ph": "/'spi:d ,lɪmɪt/",
+       "pos": "",
+       "zh": "限速",
+       "type": "phrase"
+      },
+      {
+       "k": "L129_dream",
+       "w": "dream",
+       "ph": "/dri:m/",
+       "pos": "v.",
+       "zh": "做梦，思想不集中",
+       "type": "word"
+      },
+      {
+       "k": "L129_sign",
+       "w": "sign",
+       "ph": "/saɪn/",
+       "pos": "n.",
+       "zh": "标记，牌子",
+       "type": "word"
+      },
+      {
+       "k": "L129_driving licence",
+       "w": "driving licence",
+       "ph": "",
+       "pos": "",
+       "zh": "驾驶执照",
+       "type": "phrase"
+      },
+      {
+       "k": "L129_charge",
+       "w": "charge",
+       "ph": "/tʃɑ:dʒ/",
+       "pos": "v.",
+       "zh": "罚款",
+       "type": "word"
+      },
+      {
+       "k": "L129_darling",
+       "w": "darling",
+       "ph": "/'dɑ:lɪŋ/",
+       "pos": "n.",
+       "zh": "亲爱的（称呼）",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "ANN: Look, Gary! That policeman's waving to you. He wants you to stop",
+       "zh": "安：瞧，加里！那个警察正朝你挥手呢。他要你停下来。"
+      },
+      {
+       "en": "GARY: I can't have been",
+       "zh": "加里：我不会开得那样快的。"
+      },
+      {
+       "en": "POLICEMAN: I was doing eighty when I overtook you",
+       "zh": "警察：我是以每小时80英里的速度赶上你的。"
+      },
+      {
+       "en": "POLICEMAN: Didn't you see the speed limit",
+       "zh": "警察：难道你没看见限速牌吗？"
+      },
+      {
+       "en": "GARY: I'm afraid I didn't, officer. I must have been dreaming",
+       "zh": "加里：恐怕我没有看见，警官。我一定是思想开小差了。"
+      },
+      {
+       "en": "ANN: He wasn't dreaming, officer. I was telling him to drive slowly",
+       "zh": "安：警官，他思想没有开小差。我刚才正告诉他开慢点。"
+      },
+      {
+       "en": "GARY: That's why I didn't see the sign",
+       "zh": "加里：所以我才没看见那牌子。"
+      },
+      {
+       "en": "POLICEMAN: Let me see your driving licence",
+       "zh": "警察：让我看一看你的驾驶执照。"
+      },
+      {
+       "en": "POLICEMAN: I won't charge you this time. But you'd better not do it again",
+       "zh": "警察：这次我就不罚你款了。但你最好不要再开得这样快。"
+      },
+      {
+       "en": "GARY: Thank you. I'll certainly be more careful",
+       "zh": "加里：谢谢您。我以后一定会多加注意。"
+      },
+      {
+       "en": "ANN: I told you to drive slowly, Gary",
+       "zh": "安：加里，我刚才叫你开慢点吧。"
+      },
+      {
+       "en": "GARY: You always tell me to drive slowly, darling",
+       "zh": "加里：你总是叫我开慢点，亲爱的。"
+      },
+      {
+       "en": "ANN: Well, next time you'd better take my advice",
+       "zh": "安：好啦，下次你最好还是听从我的劝告吧！"
+      }
+     ]
+    },
+    {
+     "id": "L131",
+     "title": "L131-132",
+     "words": [
+      {
+       "k": "L131_Egypt",
+       "w": "Egypt",
+       "ph": "/'i:dʒɪpt/",
+       "pos": "n.",
+       "zh": "埃及",
+       "type": "word"
+      },
+      {
+       "k": "L131_abroad",
+       "w": "abroad",
+       "ph": "/ə'brɔ:d/",
+       "pos": "adv.",
+       "zh": "国外",
+       "type": "word"
+      },
+      {
+       "k": "L131_worry",
+       "w": "worry",
+       "ph": "/'wʌri/",
+       "pos": "v.",
+       "zh": "担忧",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L133",
+     "title": "L133-134",
+     "words": [
+      {
+       "k": "L133_reporter",
+       "w": "reporter",
+       "ph": "/rɪ'pɔ:tə/",
+       "pos": "n.",
+       "zh": "记者",
+       "type": "word"
+      },
+      {
+       "k": "L133_sensational",
+       "w": "sensational",
+       "ph": "/sen'seɪʃənəl/",
+       "pos": "adj.",
+       "zh": "爆炸性的，耸人听闻的",
+       "type": "word"
+      },
+      {
+       "k": "L133_mink coat",
+       "w": "mink coat",
+       "ph": "/'mɪŋk-kəʊt/",
+       "pos": "",
+       "zh": "貂皮大衣",
+       "type": "phrase"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L135",
+     "title": "L135-136",
+     "words": [
+      {
+       "k": "L135_future",
+       "w": "future",
+       "ph": "/'fju:tʃə/",
+       "pos": "n.",
+       "zh": "未来的",
+       "type": "word"
+      },
+      {
+       "k": "L135_get married",
+       "w": "get married",
+       "ph": "",
+       "pos": "",
+       "zh": "结婚",
+       "type": "phrase"
+      },
+      {
+       "k": "L135_hotel",
+       "w": "hotel",
+       "ph": "/həʊ'tel/",
+       "pos": "n.",
+       "zh": "饭店",
+       "type": "word"
+      },
+      {
+       "k": "L135_latest",
+       "w": "latest",
+       "ph": "/'leɪtɪst/",
+       "pos": "adj.",
+       "zh": "最新的",
+       "type": "word"
+      },
+      {
+       "k": "L135_introduce",
+       "w": "introduce",
+       "ph": "/,ɪntrə'dju:s/",
+       "pos": "v.",
+       "zh": "介绍",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L137",
+     "title": "L137-138",
+     "words": [
+      {
+       "k": "L137_football",
+       "w": "football",
+       "ph": "/'fʊtbɔ:l/",
+       "pos": "n.",
+       "zh": "足球",
+       "type": "word"
+      },
+      {
+       "k": "L137_pool",
+       "w": "pool",
+       "ph": "/pu:l/",
+       "pos": "n.",
+       "zh": "赌注",
+       "type": "word"
+      },
+      {
+       "k": "L137_win",
+       "w": "win",
+       "ph": "/wɪn/ (won, won)",
+       "pos": "v.",
+       "zh": "赢",
+       "type": "word"
+      },
+      {
+       "k": "L137_world",
+       "w": "world",
+       "ph": "/wɜ:ld/",
+       "pos": "n.",
+       "zh": "世界",
+       "type": "word"
+      },
+      {
+       "k": "L137_poor",
+       "w": "poor",
+       "ph": "/pʊə/",
+       "pos": "adj.",
+       "zh": "贫穷的",
+       "type": "word"
+      },
+      {
+       "k": "L137_depend",
+       "w": "depend",
+       "ph": "/dɪ'pend/",
+       "pos": "v.",
+       "zh": "依靠",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "JULIE: Are you doing the football pools, Brian",
+       "zh": "朱莉：布赖恩，你正在下足球赛的赌注吗？"
+      },
+      {
+       "en": "BRIAN: Yes, I've nearly finished, Julie. I'm sure we'll win something this week",
+       "zh": "布赖恩：是的。我这就做完了，朱莉。我敢肯定这星期我们会赢一点的。"
+      },
+      {
+       "en": "JULIE: You always say that, but we never win anything! What will you do if you win a lot of money",
+       "zh": "朱莉：你老是那样说，但是我们从来没赢过！要是你赢了许多钱，你打算做什么呢？"
+      },
+      {
+       "en": "BRIAN: If I win a lot of money I'll buy you a mink coat",
+       "zh": "布赖恩：要是我赢了许多钱，我给你买件貂皮大衣。"
+      },
+      {
+       "en": "JULIE: I don't want a mink coat! I want to see the world",
+       "zh": "朱莉：我不要貂皮大衣。我要去见见世面。"
+      },
+      {
+       "en": "JULIE: But if we spend all that money we'll be poor again. What'll we do then",
+       "zh": "朱莉：但是如果我们把所有钱都花光了，我们又会变穷的。那时我们怎么办呢？"
+      },
+      {
+       "en": "BRIAN: If we spend all the money we'll try and win the football pools again",
+       "zh": "布赖恩：如果我们花光了所有钱，我们设法在足球赛赌注上再赢一次。"
+      },
+      {
+       "en": "JULIE: It's a pleasant dream but everything depends on 'if'",
+       "zh": "朱莉：这是个美好的梦，但一切都取决于\"如果\"！"
+      }
+     ]
+    },
+    {
+     "id": "L139",
+     "title": "L139-140",
+     "words": [
+      {
+       "k": "L139_extra",
+       "w": "extra",
+       "ph": "/'ekstrə/",
+       "pos": "adj.",
+       "zh": "额外的",
+       "type": "word"
+      },
+      {
+       "k": "L139_overseas",
+       "w": "overseas",
+       "ph": "/'əʊvəsi:z/",
+       "pos": "adj.",
+       "zh": "海外的，国外的",
+       "type": "word"
+      },
+      {
+       "k": "L139_engineering",
+       "w": "engineering",
+       "ph": "/,endʒɪ'nɪərɪŋ/",
+       "pos": "n.",
+       "zh": "工程",
+       "type": "word"
+      },
+      {
+       "k": "L139_company",
+       "w": "company",
+       "ph": "/'kʌmpəni/",
+       "pos": "n.",
+       "zh": "公司",
+       "type": "word"
+      },
+      {
+       "k": "L139_line",
+       "w": "line",
+       "ph": "/laɪn/",
+       "pos": "n.",
+       "zh": "线路",
+       "type": "word"
+      }
+     ],
+     "sents": [
+      {
+       "en": "GRAHAM TURNER: Is that you, John",
+       "zh": "格雷厄姆·特纳：是你吗，约翰？"
+      },
+      {
+       "en": "JOHN SMITH: Yes, speaking",
+       "zh": "约翰·史密斯：是我，请讲。"
+      },
+      {
+       "en": "GRAHAM TURNER: Tell Mary we'll be late for dinner this evening",
+       "zh": "格雷厄姆·特纳：你告诉玛丽，今晚吃饭我们将晚到一会儿。"
+      },
+      {
+       "en": "JOHN SMITH: I'm afraid I don't understand",
+       "zh": "约翰·史密斯：恐怕我还不明白您的意思。"
+      },
+      {
+       "en": "JOHN SMITH: I don't know what you're talking about",
+       "zh": "约翰·史密斯：我不知道您在说些什么。"
+      },
+      {
+       "en": "GRAHAM TURNER: That is John Smith, isn't it",
+       "zh": "格雷厄姆·特纳：你是约翰·史密斯，对吗？"
+      },
+      {
+       "en": "JOHN SMITH: Yes, I'm John Smith",
+       "zh": "约翰·史密斯：是的，我是约翰·史密斯。"
+      },
+      {
+       "en": "GRAHAM TURNER: You are John Smith, the engineer, aren't you",
+       "zh": "格雷厄姆·特纳：你是工程师约翰·史密斯，对吗？"
+      },
+      {
+       "en": "JOHN SMITH: That's right",
+       "zh": "约翰·史密斯：对。"
+      },
+      {
+       "en": "GRAHAM TURNER: You work for the Overseas Engineering Company, don't you",
+       "zh": "格雷厄姆·特纳：你在海外工程公司上班，是吗？"
+      }
+     ]
+    },
+    {
+     "id": "L141",
+     "title": "L141-142",
+     "words": [
+      {
+       "k": "L141_excited",
+       "w": "excited",
+       "ph": "/ɪk'saɪtɪd/",
+       "pos": "adj.",
+       "zh": "兴奋的",
+       "type": "word"
+      },
+      {
+       "k": "L141_get on",
+       "w": "get on",
+       "ph": "",
+       "pos": "",
+       "zh": "登上",
+       "type": "phrase"
+      },
+      {
+       "k": "L141_middle-aged",
+       "w": "middle-aged",
+       "ph": "/,mɪdl-'eɪdʒd/",
+       "pos": "adj.",
+       "zh": "中年的",
+       "type": "word"
+      },
+      {
+       "k": "L141_opposite",
+       "w": "opposite",
+       "ph": "/'ɒpəzɪt/",
+       "pos": "prep.",
+       "zh": "在……对面",
+       "type": "word"
+      },
+      {
+       "k": "L141_curiously",
+       "w": "curiously",
+       "ph": "/'kjʊəriəsli/",
+       "pos": "adv.",
+       "zh": "好奇地",
+       "type": "word"
+      },
+      {
+       "k": "L141_funny",
+       "w": "funny",
+       "ph": "/'fʌni/",
+       "pos": "adj.",
+       "zh": "可笑的，滑稽的",
+       "type": "word"
+      },
+      {
+       "k": "L141_powder",
+       "w": "powder",
+       "ph": "/'paʊdə/",
+       "pos": "n.",
+       "zh": "香粉",
+       "type": "word"
+      },
+      {
+       "k": "L141_compact",
+       "w": "compact",
+       "ph": "/'kɒmpækt/",
+       "pos": "n.",
+       "zh": "带镜的化妆盒",
+       "type": "word"
+      },
+      {
+       "k": "L141_kindly",
+       "w": "kindly",
+       "ph": "/'kaɪndli/",
+       "pos": "adv.",
+       "zh": "和蔼地",
+       "type": "word"
+      },
+      {
+       "k": "L141_ugly",
+       "w": "ugly",
+       "ph": "/'ʌgli/",
+       "pos": "adj.",
+       "zh": "丑陋的",
+       "type": "word"
+      },
+      {
+       "k": "L141_amused",
+       "w": "amused",
+       "ph": "/ə'mju:zd/",
+       "pos": "adj.",
+       "zh": "有趣的",
+       "type": "word"
+      },
+      {
+       "k": "L141_smile",
+       "w": "smile",
+       "ph": "/smaɪl/",
+       "pos": "v.",
+       "zh": "微笑",
+       "type": "word"
+      },
+      {
+       "k": "L141_embarrassed",
+       "w": "embarrassed",
+       "ph": "/ɪm'bærəst/",
+       "pos": "adj.",
+       "zh": "尴尬的，窘迫的",
+       "type": "word"
+      },
+      {
+       "k": "L141_worried",
+       "w": "worried",
+       "ph": "/'wʌrid/",
+       "pos": "adj.",
+       "zh": "担心，担忧",
+       "type": "word"
+      },
+      {
+       "k": "L141_regularly",
+       "w": "regularly",
+       "ph": "/'regjʊləli/",
+       "pos": "adv.",
+       "zh": "经常地，定期地",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    },
+    {
+     "id": "L143",
+     "title": "L143-144",
+     "words": [
+      {
+       "k": "L143_surround",
+       "w": "surround",
+       "ph": "/sə'raʊnd/",
+       "pos": "v.",
+       "zh": "包围",
+       "type": "word"
+      },
+      {
+       "k": "L143_wood",
+       "w": "wood",
+       "ph": "/wʊd/",
+       "pos": "n.",
+       "zh": "树林",
+       "type": "word"
+      },
+      {
+       "k": "L143_beauty spot",
+       "w": "beauty spot",
+       "ph": "/'bju:ti-spɒt/",
+       "pos": "",
+       "zh": "风景点",
+       "type": "phrase"
+      },
+      {
+       "k": "L143_hundred",
+       "w": "hundred",
+       "ph": "/'hʌndrɪd/",
+       "pos": "n.",
+       "zh": "百",
+       "type": "word"
+      },
+      {
+       "k": "L143_city",
+       "w": "city",
+       "ph": "/'sɪti/",
+       "pos": "n.",
+       "zh": "城市",
+       "type": "word"
+      },
+      {
+       "k": "L143_through",
+       "w": "through",
+       "ph": "/θru:/",
+       "pos": "prep.",
+       "zh": "穿过",
+       "type": "word"
+      },
+      {
+       "k": "L143_visitor",
+       "w": "visitor",
+       "ph": "/'vɪzɪtə/",
+       "pos": "n.",
+       "zh": "参观者，游客，来访者",
+       "type": "word"
+      },
+      {
+       "k": "L143_tidy",
+       "w": "tidy",
+       "ph": "/'taɪdi/",
+       "pos": "adj.",
+       "zh": "整齐的",
+       "type": "word"
+      },
+      {
+       "k": "L143_litter",
+       "w": "litter",
+       "ph": "/'lɪtə/",
+       "pos": "n.",
+       "zh": "杂乱的东西",
+       "type": "word"
+      },
+      {
+       "k": "L143_litter basket",
+       "w": "litter basket",
+       "ph": "",
+       "pos": "",
+       "zh": "废物筐",
+       "type": "phrase"
+      },
+      {
+       "k": "L143_place",
+       "w": "place",
+       "ph": "/pleɪs/",
+       "pos": "v.",
+       "zh": "放",
+       "type": "word"
+      },
+      {
+       "k": "L143_throw",
+       "w": "throw",
+       "ph": "/θrəʊ/ (threw, thrown)",
+       "pos": "v.",
+       "zh": "扔，抛",
+       "type": "word"
+      },
+      {
+       "k": "L143_rubbish",
+       "w": "rubbish",
+       "ph": "/'rʌbɪʃ/",
+       "pos": "n.",
+       "zh": "垃圾",
+       "type": "word"
+      },
+      {
+       "k": "L143_count",
+       "w": "count",
+       "ph": "/kaʊnt/",
+       "pos": "v.",
+       "zh": "数，点",
+       "type": "word"
+      },
+      {
+       "k": "L143_cover",
+       "w": "cover",
+       "ph": "/'kʌvə/",
+       "pos": "v.",
+       "zh": "覆盖",
+       "type": "word"
+      },
+      {
+       "k": "L143_piece",
+       "w": "piece",
+       "ph": "/pi:s/",
+       "pos": "n.",
+       "zh": "碎片",
+       "type": "word"
+      },
+      {
+       "k": "L143_tyre",
+       "w": "tyre",
+       "ph": "/taɪə/",
+       "pos": "n.",
+       "zh": "轮胎",
+       "type": "word"
+      },
+      {
+       "k": "L143_rusty",
+       "w": "rusty",
+       "ph": "/'rʌsti/",
+       "pos": "adj.",
+       "zh": "生锈的",
+       "type": "word"
+      },
+      {
+       "k": "L143_among",
+       "w": "among",
+       "ph": "/ə'mʌŋ/",
+       "pos": "prep.",
+       "zh": "在……之间",
+       "type": "word"
+      },
+      {
+       "k": "L143_prosecute",
+       "w": "prosecute",
+       "ph": "/'prɒsɪkju:t/",
+       "pos": "v.",
+       "zh": "依法处置",
+       "type": "word"
+      }
+     ],
+     "sents": []
+    }
+   ]
+  }
+ ]
+}
