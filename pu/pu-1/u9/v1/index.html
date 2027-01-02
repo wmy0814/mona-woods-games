@@ -132,6 +132,12 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
 .q-ask{color:var(--muted); margin:.4rem 0 1rem; font-size:.94rem; line-height:1.6;}
 .q-ask.strong{color:var(--ink); font-weight:800; font-size:1rem; margin-top:.2rem;}
 .q-word{font-size:2.6rem; font-weight:800; text-align:center; margin:.25rem 0 .05rem; line-height:1.2; word-break:break-word;}
+.spk{display:inline-flex; align-items:center; justify-content:center; width:2.2rem; height:2.2rem; margin-left:.5rem; border:2px solid var(--teal-dk); border-radius:50%; background:var(--teal-soft); font-size:1.05rem; line-height:1; cursor:pointer; vertical-align:middle; padding:0; flex:none; transition:transform .08s ease, background .12s ease;}
+.spk:hover{background:#CFFBF3;}
+.spk:active{transform:scale(.9);}
+.q-cn-big .spk{width:1.9rem; height:1.9rem; font-size:.95rem;}
+.fb-ans{display:flex; align-items:center; gap:.5rem; flex-wrap:wrap;}
+.fb-ans .spk{width:1.9rem; height:1.9rem; font-size:.95rem;}
 .q-cn{text-align:center; font-size:1.12rem; color:var(--muted); margin-bottom:.55rem;}
 .q-cn-big{font-size:1.5rem; font-weight:800; text-align:center; margin:.25rem 0 .1rem; line-height:1.4;}
 .q-cn-mid{font-size:1.12rem; font-weight:800; text-align:center; margin:.1rem 0 .2rem;}
@@ -309,6 +315,20 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
   }
   function esc(s){
     return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");
+  }
+  /* ---------- 发音（有道词典 dictvoice，type=1 英音 / type=2 美音，需联网） ---------- */
+  let speakAudio = null;
+  function speak(text){
+    try {
+      if (!text || typeof Audio === "undefined") return;
+      if (speakAudio){ try { speakAudio.pause(); } catch(e){} }
+      speakAudio = new Audio("https://dict.youdao.com/dictvoice?type=1&audio=" + encodeURIComponent(text));
+      const p = speakAudio.play();
+      if (p && p.catch) p.catch(function(){});
+    } catch(e){}
+  }
+  function spkBtn(text){
+    return '<button class="spk" data-action="speak" data-say="' + esc(text) + '" aria-label="播放发音" title="点击听发音">🔊</button>';
   }
   function joinTokens(tokens){
     let out = "";
@@ -653,7 +673,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
       + '<div class="hero-badge" aria-hidden="true">' + (SITE && SITE.logo ? '<img src="' + esc(SITE.logo) + '" alt="Mona Woods">' : "🛍️") + '</div>'
       + '<div class="hero-text"><div class="hero-kicker">POWER UP 1 · Unit 9 · 词汇1 · 五关闯关</div>'
       + '<h1>服装大采购</h1>'
-      + '<p class="hero-sub">13 个服装单词 × 拼写 × 单复数 × I\'m wearing / Look at… —— 每关 8 题，' + totalBank + ' 道题库自动换新</p></div></header>';
+      + '<p class="hero-sub">13 个服装单词 × 拼写 × 单复数 × I\'m wearing / Look at… —— 每关 8 题，' + totalBank + ' 道题库自动换新 · 🔊 点击喇叭听发音（英音，需联网）</p></div></header>';
     h += '<div class="toolbar">'
       + '<div class="seg" role="tablist" aria-label="模式切换">'
       + '<button class="seg-btn' + (state.mode === "class" ? " active" : "") + '" data-action="set-mode" data-mode="class">课堂投屏 · 全解锁</button>'
@@ -741,7 +761,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
         return '<button class="opt short' + optState(prep, o, ui.picked) + '" data-action="pick-opt" data-value="' + esc(o) + '"' + (ui.answered ? " disabled" : "") + '>' + esc(o) + '</button>';
       }).join("");
       return '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">' + meta.icon + '</span></div>'
-        + '<div class="q-word eng">' + esc(raw.word) + '</div>'
+        + '<div class="q-word eng">' + esc(raw.word) + spkBtn(raw.word) + '</div>'
         + '<p class="q-ask" style="text-align:center">这个单词是什么意思？</p>'
         + '<div class="opt-row four">' + opts + '</div>';
     }
@@ -756,7 +776,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     }
     if (lv === 3){
       return '<div class="q-top"><span class="q-badge">' + meta.typeLabel + '</span><span class="q-icon" aria-hidden="true">' + meta.icon + '</span></div>'
-        + '<div class="q-cn-big">要拼的单词：' + esc(raw.cn) + '</div>'
+        + '<div class="q-cn-big">要拼的单词：' + esc(raw.cn) + '（先听一听：<button class="spk" data-action="speak" data-say="' + esc(raw.word) + '" aria-label="播放发音" title="点击听发音">🔊</button>）</div>'
         + '<p class="q-ask" style="text-align:center">点字母块按顺序拼出单词 —— 仓库里混了 2 个干扰字母，别点进去！</p>'
         + tileChipsHTML(prep, lv);
     }
@@ -788,7 +808,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     const head = last.correct ? "✅ 答对了！" : (last.head || "❌ 差一点，再看一眼");
     return '<section class="feedback ' + (last.correct ? "ok" : "err") + '" id="feedback">'
       + '<div class="fb-title">' + head + '</div>'
-      + '<div class="fb-ans"><span class="fb-lbl">正确答案</span><span class="fb-val eng">' + esc(last.correctText) + '</span></div>'
+      + '<div class="fb-ans"><span class="fb-lbl">正确答案</span><span class="fb-val eng">' + esc(last.correctText) + '</span>' + spkBtn(prep.level === 1 ? raw.word : last.correctText) + '</div>'
       + (!last.correct && last.userText ? '<div class="fb-yours">你的答案：<span class="eng">' + esc(last.userText) + '</span></div>' : "")
       + '<div class="fb-exp">💡 ' + esc(last.exp) + '</div>'
       + '<button class="btn-primary btn-next" data-action="next">' + (isLast ? "查看本轮成绩 →" : "下一题 →") + '</button>'
@@ -895,6 +915,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     }
     if (action === "go-home"){ ui.view = "home"; render(); scrollTop(); return; }
     if (action === "pick-opt"){ pickOption(target.getAttribute("data-value")); return; }
+    if (action === "speak"){ speak(target.getAttribute("data-say")); return; }
     if (action === "tile-pick"){ tilePick(Number(target.getAttribute("data-chip"))); return; }
     if (action === "tile-unpick"){ tileUnpick(Number(target.getAttribute("data-pos"))); return; }
     if (action === "tile-submit"){ tileSubmit(); return; }
@@ -921,6 +942,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--teal); outline-offs
     totalStarsEarned: totalStarsEarned, seenCountAll: seenCountAll,
     startRound: startRound, retryRound: retryRound, reviewWrong: reviewWrong,
     pickOption: pickOption, tilePick: tilePick, tileUnpick: tileUnpick, tileSubmit: tileSubmit, nextQuestion: nextQuestion,
+    speak: speak,
     viewHome: viewHome, viewLevel: viewLevel, viewResult: viewResult, feedbackHTML: feedbackHTML,
     getState: function(){ return state; },
     setState: function(s){ state = sanitizeState(s); },
